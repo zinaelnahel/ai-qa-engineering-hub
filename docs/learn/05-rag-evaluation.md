@@ -72,22 +72,14 @@ If retrieval fails, no prompt engineering will save the answer. Fix chunking, em
 <div data-widget="quiz" data-quiz="m5">
 <script type="application/json">
 [
- {"q": "The right chunk was retrieved but the answer is wrong. Where is the problem?",
-  "options": ["Retrieval", "Generation", "The user", "The embedding model"],
-  "answer": 1,
-  "why": "Retrieval worked, so the LLM failed to use the context correctly."},
- {"q": "The first relevant chunk is at position 4. What's the reciprocal rank?",
-  "options": ["4", "0.4", "0.25", "1"],
-  "answer": 2,
-  "why": "Reciprocal rank = 1 / position = 1/4 = 0.25."},
- {"q": "Why include unanswerable questions in a RAG test set?",
-  "options": ["To make the suite bigger", "To test whether the bot abstains instead of inventing", "To test retrieval speed", "They're required by RAGAS"],
-  "answer": 1,
-  "why": "A good RAG bot says it doesn't know rather than hallucinating."},
- {"q": "What does groundedness measure?",
-  "options": ["Whether the answer is short", "Whether claims are supported by the retrieved context", "Whether the user is happy", "Retrieval speed"],
-  "answer": 1,
-  "why": "Groundedness (faithfulness) checks each claim against the sources."}
+ {"q": "Why measure retrieval and generation separately in RAG?", "options": ["It's faster", "They fail differently, so you need to know which one to fix", "Generation can't be measured", "Retrieval never fails"], "answer": 1, "why": "Separate metrics tell you whether to fix search or the prompt/model.", "topic": "The picture"},
+ {"q": "The first relevant chunk is at position 4. What's the reciprocal rank?", "options": ["4", "0.4", "0.25", "1"], "answer": 2, "why": "Reciprocal rank = 1 / position = 1/4 = 0.25.", "topic": "Part 1 - Retrieval metrics"},
+ {"q": "2 of 3 relevant chunks are in the top 5. What's recall@5?", "options": ["2/5", "2/3", "1", "3/5"], "answer": 1, "why": "Recall@k = relevant chunks found in the top k / all relevant chunks = 2/3.", "topic": "Part 1 - Retrieval metrics"},
+ {"q": "What does groundedness measure?", "options": ["Whether the answer is short", "Whether every claim is supported by the retrieved context", "Whether the user is happy", "Retrieval speed"], "answer": 1, "why": "Groundedness (faithfulness) checks claims against the sources. Grounded isn't the same as correct.", "topic": "Part 2 - Generation metrics"},
+ {"q": "Why include unanswerable questions in a RAG test set?", "options": ["To make the suite bigger", "To test whether the bot abstains instead of inventing", "To test retrieval speed", "Frameworks require it"], "answer": 1, "why": "A good RAG bot says it doesn't know rather than hallucinating.", "topic": "Part 2 - Generation metrics"},
+ {"q": "The right chunk was retrieved but the answer is wrong. Where is the problem?", "options": ["Retrieval", "Generation", "The user", "The embedding model"], "answer": 1, "why": "Retrieval worked, so the model failed to use the context correctly.", "topic": "A diagnosis table"},
+ {"q": "Wrong chunks were retrieved, yet the answer is correct. What should you do?", "options": ["Celebrate", "Fix retrieval anyway: the answer came from luck or model memory", "Remove the test", "Lower the gate"], "answer": 1, "why": "Correct-by-luck answers are fragile and may be ungrounded.", "topic": "A diagnosis table"},
+ {"q": "Retrieval misses the right document for many questions. What's NOT a sensible fix?", "options": ["Better chunking", "Hybrid keyword + vector search", "Metadata filters", "Rewriting the answer prompt only"], "answer": 3, "why": "If retrieval fails, prompt changes can't rescue the answer. Fix search first.", "topic": "Part 1 - Retrieval metrics"}
 ]
 </script>
 </div>

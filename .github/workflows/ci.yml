@@ -19,7 +19,10 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements-dev.txt
-      - name: Unit tests for the news updater
-        run: pytest -q
+      - name: Unit tests (news updater, link checker, question bank)
+        run: pytest -q tests
+      - name: Starter kit tests
+        working-directory: starter-kit
+        run: python -m pytest -q && python run_evals.py
       - name: Strict site build (broken links fail the build)
-        run: mkdocs build --strict
+        run: python scripts/build_starter_zip.py && mkdocs build --strict

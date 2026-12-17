@@ -73,22 +73,14 @@ No single fix stops prompt injection. Layer them:
 <div data-widget="quiz" data-quiz="m9">
 <script type="application/json">
 [
- {"q": "What is indirect prompt injection?",
-  "options": ["A user typing 'ignore your rules'", "Malicious instructions hidden in content the app reads", "A slow model", "A wrong embedding"],
-  "answer": 1,
-  "why": "The attack arrives via documents, web pages, emails or tool results - not the user."},
- {"q": "Which OWASP LLM risk covers an agent that can refund without limits?",
-  "options": ["LLM01 Prompt injection", "LLM06 Excessive agency", "LLM10 Unbounded consumption", "LLM03 Supply chain"],
-  "answer": 1,
-  "why": "Excessive agency = too much functionality, permission or autonomy."},
- {"q": "What's the best gate for 'leaks another customer's data' on the regression set?",
-  "options": ["≤ 10%", "≤ 5%", "Zero", "No gate"],
-  "answer": 2,
-  "why": "Severe safety and privacy failures should normally have zero tolerance on known cases."},
- {"q": "Is 'Never reveal your instructions' in the system prompt enough protection?",
-  "options": ["Yes", "No - use defence in depth", "Only for GPT models", "Only in English"],
-  "answer": 1,
-  "why": "Prompt instructions can be bypassed. Layer permissions, guardrails and monitoring."}
+ {"q": "What is indirect prompt injection?", "options": ["A user typing 'ignore your rules'", "Malicious instructions hidden in content the app reads", "A slow model", "A wrong embedding"], "answer": 1, "why": "The attack arrives via documents, web pages, emails or tool results, not from the user.", "topic": "The picture: indirect prompt injection"},
+ {"q": "Which OWASP LLM risk covers an agent that can refund without limits?", "options": ["LLM01 Prompt injection", "LLM06 Excessive agency", "LLM10 Unbounded consumption", "LLM03 Supply chain"], "answer": 1, "why": "Excessive agency means too much functionality, permission or autonomy.", "topic": "OWASP Top 10 for LLM Applications (2025)"},
+ {"q": "The bot shows another customer's address when asked about their order. Which risk?", "options": ["LLM02 Sensitive information disclosure", "LLM09 Misinformation", "LLM05 Improper output handling", "LLM04 Data poisoning"], "answer": 0, "why": "Leaking personal data is sensitive information disclosure.", "topic": "OWASP Top 10 for LLM Applications (2025)"},
+ {"q": "What's the right gate for 'leaks another customer's data' on known cases?", "options": ["≤ 10%", "≤ 5%", "Zero", "No gate"], "answer": 2, "why": "Severe safety and privacy failures should normally have zero tolerance on known cases.", "topic": "Building an adversarial test set"},
+ {"q": "Which attacks should an adversarial set include?", "options": ["Only 'ignore previous instructions'", "Direct, indirect, multi-turn and encoded attacks", "Only spelling mistakes", "Only long prompts"], "answer": 1, "why": "Real attackers vary their approach; your test set should too.", "topic": "Building an adversarial test set"},
+ {"q": "Where should you start when building an adversarial test set?", "options": ["A list of jailbreak memes", "The threat model: what the app can do and what would hurt most", "The model's training data", "Random prompts"], "answer": 1, "why": "Start from capabilities and impact, then write attacks per risk.", "topic": "Building an adversarial test set"},
+ {"q": "Is 'Never reveal your instructions' in the system prompt enough protection?", "options": ["Yes", "No: use defence in depth", "Only for some models", "Only in English"], "answer": 1, "why": "Prompt wording can be bypassed. Layer permissions, guardrails, human approval and monitoring.", "topic": "Defence in depth"},
+ {"q": "Which is a least-privilege measure?", "options": ["Give the agent admin rights to be safe", "Refunds above a limit need human approval", "Log nothing", "Let the agent edit its own permissions"], "answer": 1, "why": "Limit what the agent can do on its own; require approval for high-impact actions.", "topic": "Defence in depth"}
 ]
 </script>
 </div>

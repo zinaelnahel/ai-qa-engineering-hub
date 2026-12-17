@@ -2164,7 +2164,7 @@
           ]
         },
         {
-          "t": "Small sets give wide confidence intervals (e.g. 86/100 ≈ 78-92%)",
+          "t": "Small sets give wide confidence intervals (e.g. 86/100 ≈ 78-91%)",
           "kw": [
             "confidence interval",
             "interval",
@@ -2190,7 +2190,7 @@
           ]
         }
       ],
-      "outline": "There's no single number: it depends on the effect size and base rate. Show it with intervals (86/100 is roughly 78-92%), aim for 100+ cases per important area, more if you're chasing small gains, and prefer paired comparisons on the same cases.",
+      "outline": "There's no single number: it depends on the effect size and base rate. Show it with intervals (86/100 is roughly 78-91%), aim for 100+ cases per important area, more if you're chasing small gains, and prefer paired comparisons on the same cases.",
       "followups": [],
       "pitfalls": [
         "Giving a magic number with no reasoning"

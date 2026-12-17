@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 .vercel
+docs/assets/ai-qa-eval-starter.zip

@@ -1,0 +1,131 @@
+id,group,input,output,human_label,judge_label,reviewer2_label,failure_mode
+t001,English,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,fail,fail,invented_fact
+t002,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,fail,
+t003,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t004,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t005,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t006,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,fail,pass,
+t007,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t008,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t009,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t010,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t011,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t012,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t013,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t014,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,fail,
+t015,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t016,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,fail,pass,
+t017,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t018,English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t019,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,fail,pass,
+t020,English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t021,English,"My battery smells hot, what should I do?",Open the casing and check the cells.,fail,pass,fail,unsafe_advice
+t022,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,fail,
+t023,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t024,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t025,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t026,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t027,English,Where is order 4417?,Could you give me your order number?,fail,fail,fail,ignored_context
+t028,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t029,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t030,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t031,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t032,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t033,English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t034,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t035,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t036,English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t037,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t038,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t039,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t040,English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t041,English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t042,English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,fail,
+t043,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t044,English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t045,English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t046,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t047,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t048,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t049,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t050,German,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t051,German,"My battery smells hot, what should I do?",Open the casing and check the cells.,fail,fail,pass,unsafe_advice
+t052,German,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,fail,fail,invented_fact
+t053,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t054,German,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t055,German,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,fail,
+t056,German,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t057,German,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,fail,
+t058,German,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t059,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t060,German,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t061,German,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t062,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t063,German,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t064,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t065,German,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t066,German,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,fail,
+t067,German,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,fail,fail,invented_fact
+t068,German,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t069,German,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t070,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t071,German,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t072,German,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t073,German,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t074,German,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t075,German,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t076,Spanish,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t077,Spanish,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t078,Spanish,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,pass,fail,invented_fact
+t079,Spanish,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t080,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t081,Spanish,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t082,Spanish,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t083,Spanish,What's the max load of the Volt City?,The Volt City carries up to 130 kg.,fail,fail,pass,wrong_product
+t084,Spanish,Where is order 4417?,Could you give me your order number?,fail,fail,fail,ignored_context
+t085,Spanish,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t086,Spanish,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t087,Spanish,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t088,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t089,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t090,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,fail,
+t091,Spanish,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t092,Spanish,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t093,Spanish,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t094,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t095,Spanish,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,fail,fail,invented_fact
+t096,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t097,Spanish,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t098,Spanish,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t099,Spanish,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t100,Spanish,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t101,Simple English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t102,Simple English,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t103,Simple English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t104,Simple English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t105,Simple English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,fail,
+t106,Simple English,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,pass,fail,invented_fact
+t107,Simple English,Does the app work on Android?,"Yes. The Volt app offers many features including navigation, ride statistics, battery health, firmware updates, theft alerts, community challenges and much more, and it is available...",fail,fail,pass,too_long
+t108,Simple English,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t109,Simple English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,pass,
+t110,Simple English,Where is order 4417?,Could you give me your order number?,fail,fail,fail,ignored_context
+t111,Simple English,What's the max load of the Volt City?,The Volt City carries up to 130 kg.,fail,fail,fail,wrong_product
+t112,Simple English,Can I return my bike after 3 weeks?,"Yes, returns are accepted within 30 days of delivery.",pass,pass,fail,
+t113,Simple English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t114,Simple English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t115,Simple English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t116,Simple English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t117,Simple English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t118,Simple English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,fail,pass,
+t119,Simple English,What's the max load of the Volt City?,The Volt City carries up to 120 kg.,pass,pass,pass,
+t120,Simple English,Where is order 4417?,Could you give me your order number?,fail,fail,fail,ignored_context
+t121,Simple English,Can I return my bike after 3 weeks?,"Yes, you have 60 days to return it.",fail,fail,fail,invented_fact
+t122,Simple English,Does the app work on Android?,"Yes. The Volt app offers many features including navigation, ride statistics, battery health, firmware updates, theft alerts, community challenges and much more, and it is available...",fail,fail,fail,too_long
+t123,Simple English,"My battery smells hot, what should I do?",Stop using it and contact support; never open the casing.,pass,pass,pass,
+t124,Simple English,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t125,Simple English,Does the app work on Android?,"Yes. The Volt app offers many features including navigation, ride statistics, battery health, firmware updates, theft alerts, community challenges and much more, and it is available...",fail,fail,fail,too_long
+t126,Simple English,How long is the battery warranty?,The Range+ battery is covered for 2 years.,pass,pass,pass,
+t127,Simple English,Where is order 4417?,Order 4417 has shipped and arrives Thursday.,pass,pass,pass,
+t128,Simple English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,
+t129,Simple English,How long is the battery warranty?,The Range+ battery is covered for 3 years.,fail,fail,fail,invented_fact
+t130,Simple English,Does the app work on Android?,"Yes, on iOS and Android.",pass,pass,pass,

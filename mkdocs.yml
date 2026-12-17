@@ -66,11 +66,14 @@ nav:
       - 9. Red-teaming & safety: learn/09-red-teaming-and-safety.md
       - 10. Regulation & governance: learn/10-regulation-and-governance.md
       - 11. Fairness & responsible AI: learn/11-fairness-and-responsible-ai.md
-  - Play:
+  - Practice:
       - play/index.md
+      - Bug-bash the bot: play/bug-bash.md
+      - Eval data lab: play/data-lab.md
+      - Starter kit & guided projects: play/starter-kit.md
       - Spot the failure: play/spot-the-failure.md
       - Eval calculators: play/calculators.md
-      - Final boss quiz: play/final-quiz.md
+      - Final quiz: play/final-quiz.md
   - Toolbox:
       - toolbox/index.md
       - Eval tools compared: toolbox/tools.md

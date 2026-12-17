@@ -73,22 +73,14 @@ An international **management system standard** for AI - like ISO 27001 for secu
 <div data-widget="quiz" data-quiz="m10">
 <script type="application/json">
 [
- {"q": "Under the EU AI Act, an AI used to screen job applicants is usually…",
-  "options": ["Minimal risk", "High risk", "Banned", "Not covered"],
-  "answer": 1,
-  "why": "Employment and recruitment uses are listed as high-risk."},
- {"q": "A customer-service chatbot must at least…",
-  "options": ["Be certified by the EU", "Tell users they're talking to an AI", "Be open source", "Run in the EU"],
-  "answer": 1,
-  "why": "Chatbots fall under transparency obligations."},
- {"q": "Which NIST AI RMF function covers testing and evaluation?",
-  "options": ["Govern", "Map", "Measure", "Manage"],
-  "answer": 2,
-  "why": "MEASURE covers analysing, assessing, benchmarking and monitoring AI risk."},
- {"q": "What is ISO/IEC 42001?",
-  "options": ["A model benchmark", "An AI management system standard", "A testing framework", "An EU law"],
-  "answer": 1,
-  "why": "It defines requirements for an AI management system and can be certified."}
+ {"q": "Under the EU AI Act, an AI used to screen job applicants is usually…", "options": ["Minimal risk", "High risk", "Banned", "Not covered"], "answer": 1, "why": "Employment and recruitment uses are listed as high-risk.", "topic": "EU AI Act - risk-based pyramid"},
+ {"q": "A customer-service chatbot must at least…", "options": ["Be certified by the EU", "Tell users they're talking to an AI", "Be open source", "Run in the EU"], "answer": 1, "why": "Chatbots fall under transparency obligations.", "topic": "EU AI Act - risk-based pyramid"},
+ {"q": "Which is an example of a banned (unacceptable-risk) practice?", "options": ["A spam filter", "Social scoring", "A grammar checker", "Game AI"], "answer": 1, "why": "Social scoring is among the prohibited practices.", "topic": "EU AI Act - risk-based pyramid"},
+ {"q": "Which QA artefact supports the 'accuracy, robustness, cybersecurity' requirement?", "options": ["A marketing deck", "Accuracy metrics plus robustness and adversarial test results", "The org chart", "A logo"], "answer": 1, "why": "Eval results and adversarial tests are the evidence.", "topic": "Where QA fits in high-risk requirements"},
+ {"q": "Which QA activity supports post-market monitoring?", "options": ["Writing a press release", "Production sampling, drift monitoring and incident tracking", "Deleting old logs", "Freezing the model forever"], "answer": 1, "why": "Monitoring after release is the evidence for post-market monitoring.", "topic": "Where QA fits in high-risk requirements"},
+ {"q": "Which NIST AI RMF function covers testing and evaluation?", "options": ["Govern", "Map", "Measure", "Manage"], "answer": 2, "why": "MEASURE covers analysing, assessing, benchmarking and monitoring AI risk.", "topic": "NIST AI Risk Management Framework"},
+ {"q": "What is ISO/IEC 42001?", "options": ["A model benchmark", "An AI management system standard that can be certified", "A testing framework", "An EU law"], "answer": 1, "why": "It defines requirements for an AI management system.", "topic": "ISO/IEC 42001"},
+ {"q": "Which makes your evaluation evidence reproducible?", "options": ["Screenshots", "Pinned versions, stored datasets and scripts in git", "A good memory", "Running it once"], "answer": 1, "why": "Reproducible pipelines turn test results into credible evidence.", "topic": "Practical takeaway for testers"}
 ]
 </script>
 </div>

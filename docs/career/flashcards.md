@@ -22,7 +22,7 @@ Short definitions you should be able to say in one breath. Tap a card to flip it
  {"tag": "Statistics", "front": "pass@k", "back": "Probability that at least one of k attempts succeeds. Fits 'human picks the best' use cases."},
  {"tag": "Statistics", "front": "pass^k", "back": "Probability that all k attempts succeed: a reliability measure for customer-facing apps. Measure from repeated runs per question."},
  {"tag": "Statistics", "front": "McNemar's test", "back": "A paired test for pass/fail results on the same cases. Uses only the cases that flipped (fixed vs broken)."},
- {"tag": "Statistics", "front": "Confidence interval", "back": "A range for the true rate. 86/100 passing is roughly 78-92%, so small differences on small sets may be noise."},
+ {"tag": "Statistics", "front": "Confidence interval", "back": "A range for the true rate. 86/100 passing is roughly 78-91%, so small differences on small sets may be noise."},
  {"tag": "LLM judges", "front": "LLM-as-a-judge", "back": "Using an LLM with a rubric prompt to grade outputs. Must be validated against human labels before you trust it."},
  {"tag": "LLM judges", "front": "TPR (for a judge)", "back": "Of the answers humans label PASS, the share the judge also passes."},
  {"tag": "LLM judges", "front": "TNR (for a judge)", "back": "Of the answers humans label FAIL, the share the judge also fails. Low TNR means real failures slip through."},

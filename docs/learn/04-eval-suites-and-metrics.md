@@ -75,7 +75,7 @@ With 4 fixed and 0 broken, p ≈ 0.125 - it could still be luck. You'd need more
 !!! tip "Practical rules"
     - Aim for **100+ cases** per important area before claiming small improvements.
     - Always compare on the **same** cases (paired), with the **same** model version pinned.
-    - Report a **confidence interval**, not just a percentage: 86/100 is roughly 78-92%.
+    - Report a **confidence interval**, not just a percentage: 86/100 is roughly 78-91%.
 
 !!! warning "Common mistakes"
     - Using an LLM judge for something a regex could check.
@@ -88,22 +88,14 @@ With 4 fixed and 0 broken, p ≈ 0.125 - it could still be luck. You'd need more
 <div data-widget="quiz" data-quiz="m4">
 <script type="application/json">
 [
- {"q": "A SQL-generating bot - what's the best first check?",
-  "options": ["An LLM judge rating the SQL", "Run the SQL and compare the result to the expected result", "Count tokens", "Ask users"],
-  "answer": 1,
-  "why": "If code can decide correctness, use code. It's cheap, fast and reliable."},
- {"q": "Your support bot is correct 80% of the time per run. Roughly what's pass^3?",
-  "options": ["99%", "80%", "51%", "20%"],
-  "answer": 2,
-  "why": "0.8 × 0.8 × 0.8 ≈ 0.51 - only half the time are three answers in a row correct."},
- {"q": "When comparing two prompt versions on the same 100 cases, which cases matter for the significance test?",
-  "options": ["All 100", "Only the ones that changed result (flipped)", "Only the failures", "Only the passes"],
-  "answer": 1,
-  "why": "McNemar's test uses discordant pairs - cases fixed vs cases broken."},
- {"q": "Why keep a separate check per failure mode instead of one overall score?",
-  "options": ["It's faster", "An overall score can hide a serious problem in one area", "Frameworks require it", "It uses fewer tokens"],
-  "answer": 1,
-  "why": "Separate checks show exactly what got worse and can each have their own gate."}
+ {"q": "A SQL-generating bot: what's the best first check?", "options": ["An LLM judge rating the SQL", "Run the SQL and compare the result to the expected result", "Count tokens", "Ask users"], "answer": 1, "why": "If code can decide correctness, use code: it's cheap, fast and reliable.", "topic": "Which check should I use?"},
+ {"q": "You must check tone and empathy in support answers. What's the right order?", "options": ["Use an LLM judge immediately", "Humans label a sample with a rubric first, then automate with a judge validated against them", "Use regex for empathy", "Skip it"], "answer": 1, "why": "Subjective qualities start with human labels; a judge comes after it's been validated.", "topic": "Which check should I use?"},
+ {"q": "What is a regression set?", "options": ["Random new questions", "Cases that once failed and were fixed, kept to make sure they stay fixed", "Questions users like", "The training data"], "answer": 1, "why": "Every fixed failure becomes a regression case.", "topic": "Building blocks of an eval suite"},
+ {"q": "Why keep a separate check per failure mode instead of one overall score?", "options": ["It's faster", "An overall score can hide a serious problem in one area", "Frameworks require it", "It uses fewer tokens"], "answer": 1, "why": "Separate checks show what got worse and can each have their own gate.", "topic": "Building blocks of an eval suite"},
+ {"q": "A support bot is correct 80% of the time per run. Roughly what's pass^3, if runs are independent?", "options": ["99%", "80%", "51%", "20%"], "answer": 2, "why": "0.8 × 0.8 × 0.8 ≈ 0.51: only about half the time are three answers in a row correct.", "topic": "Reliability: pass@k vs pass^k"},
+ {"q": "Why is p^k only an approximation of real pass^k?", "options": ["It's always exact", "Real failures cluster on specific questions, so runs aren't independent", "k must be 1", "LLMs never repeat"], "answer": 1, "why": "Measure pass^k from repeated runs per question; clustered failures change the picture.", "topic": "Reliability: pass@k vs pass^k"},
+ {"q": "Comparing two prompt versions on the same 100 cases: which cases matter for the significance test?", "options": ["All 100", "Only the ones that changed result (flipped)", "Only the failures", "Only the passes"], "answer": 1, "why": "McNemar's test uses the discordant pairs: cases fixed vs cases broken.", "topic": "Comparing two versions honestly"},
+ {"q": "Version B fixes 4 cases and breaks 0 (p ≈ 0.125). What do you report?", "options": ["B is clearly better", "Promising but could be luck: add cases before claiming improvement", "B is worse", "Nothing changed"], "answer": 1, "why": "p ≈ 0.125 isn't strong evidence; more cases or flips are needed.", "topic": "Comparing two versions honestly"}
 ]
 </script>
 </div>

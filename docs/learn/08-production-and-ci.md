@@ -80,22 +80,14 @@ Then estimate production failure rates with judge correction (module 6), and tra
 <div data-widget="quiz" data-quiz="m8">
 <script type="application/json">
 [
- {"q": "Which evals belong in a fast per-PR check?",
-  "options": ["Everything, every time", "Cheap code checks and a small golden set", "Only human review", "None"],
-  "answer": 1,
-  "why": "Fast checks keep feedback quick; heavy suites run nightly or pre-release."},
- {"q": "Why pin the model version?",
-  "options": ["It's cheaper", "Providers can change model behaviour under the same name", "It's faster", "For marketing"],
-  "answer": 1,
-  "why": "Unpinned models make results unexplainable and unreproducible."},
- {"q": "What should happen to a failure found in production?",
-  "options": ["Ignore it if rare", "Add it as a regression case", "Retrain the model", "Delete the trace"],
-  "answer": 1,
-  "why": "That's the flywheel - production teaches your test suite."},
- {"q": "Why combine random and targeted sampling?",
-  "options": ["Random gives unbiased rates; targeted finds problems faster", "Targeted is required by law", "Random is free", "No reason"],
-  "answer": 0,
-  "why": "Each answers a different question - overall quality vs finding failures."}
+ {"q": "What should happen to a failure found in production?", "options": ["Ignore it if rare", "Add it as a regression case", "Retrain the model", "Delete the trace"], "answer": 1, "why": "That's the flywheel: production teaches your test suite.", "topic": "The flywheel"},
+ {"q": "Which evals belong in a fast per-PR check?", "options": ["Everything, every time", "Cheap code checks and a small golden set", "Only human review", "None"], "answer": 1, "why": "Fast checks keep feedback quick; heavy suites run nightly or pre-release.", "topic": "Quality gates"},
+ {"q": "What should a quality gate compare against?", "options": ["A number chosen once months ago", "The current production baseline, per failure mode", "Competitors' marketing", "Nothing"], "answer": 1, "why": "Gates per failure mode against the current baseline stay meaningful as the product changes.", "topic": "Quality gates"},
+ {"q": "Why pin the model version?", "options": ["It's cheaper", "Providers can change behaviour under the same model name", "It's faster", "For marketing"], "answer": 1, "why": "Unpinned models make results unexplainable and unreproducible.", "topic": "Pin everything"},
+ {"q": "Besides the model, what else should you pin and log?", "options": ["Only the model", "Prompt, retrieval index, and judge model/prompt versions", "The tester's name", "The weather"], "answer": 1, "why": "Any of these can change results; log them with every run.", "topic": "Pin everything"},
+ {"q": "Why store full traces, not only final answers?", "options": ["Storage is free", "Without traces you can't do error analysis or find where things broke", "Regulators ban answers", "Traces are faster"], "answer": 1, "why": "Traces show retrieved chunks, tool calls and versions: the evidence for diagnosis.", "topic": "Tracing"},
+ {"q": "Why combine random and targeted sampling?", "options": ["Random gives unbiased rates; targeted finds problems faster", "Targeted is required by law", "Random is free", "No reason"], "answer": 0, "why": "They answer different questions: overall quality vs finding failures.", "topic": "Sampling production"},
+ {"q": "Users start asking about a new product line you never tested. What is this?", "options": ["Latency", "Drift", "Over-refusal", "Position bias"], "answer": 1, "why": "Drift: production inputs move away from what your test set covers.", "topic": "Things to monitor"}
 ]
 </script>
 </div>

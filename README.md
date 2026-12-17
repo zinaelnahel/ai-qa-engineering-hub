@@ -9,6 +9,8 @@
 - **11 learning modules** (including fairness & responsible AI), each with a TL;DR, Mermaid diagrams, a running example (the *Pedal & Volt* e-bike support bot), common mistakes, a quiz and curated links.
 - **Modern, game-like UI**: dark-first "eval lab" design, progress tracking with XP and levels, done/up-next badges, confetti for perfect scores.
 - **Interactive widgets** (vanilla JS, no tracking): non-determinism simulator, Cohen's kappa calculator, pass@k vs pass^k, McNemar test, LLM-judge TPR/TNR playground, retrieval metrics and an eval picker.
+- **Practice labs**: a *bug-bash sandbox* (a simulated AI support bot with 10 hidden bugs and an exportable bug report), an *eval data lab* (upload a CSV of labelled results for pass rates with confidence intervals, failure-mode Pareto, per-group gaps, judge TPR/TNR and kappa), and a *starter kit* (an offline Python eval project in `starter-kit/` with pytest gates, CI and three guided portfolio projects).
+- **Quizzes that check every section**: each module's quiz covers all its sections, shuffles options, shows results per section and must be passed (80%) to complete the module.
 - **Games**: *Spot the failure* (label 10 realistic traces) and a final quiz, with XP, levels and progress saved in your browser only.
 - **Toolbox**: tools map, copy-paste templates (rubric, judge prompt, pytest eval) and a glossary.
 - **Career track**: mock interview simulator, skills self-check, flashcards, a 90-day roadmap, CV help and portfolio ideas.

@@ -83,22 +83,15 @@ The [Spot the failure game](../play/spot-the-failure.md) includes agent traces w
 <div data-widget="quiz" data-quiz="m7">
 <script type="application/json">
 [
- {"q": "The agent says 'Your return is created' - how do you verify?",
-  "options": ["Trust the message", "Check the tool log / database for the created return", "Ask an LLM judge if it sounds right", "Count the words"],
-  "answer": 1,
-  "why": "Check the end state with code. Agents can claim success without acting."},
- {"q": "Which check is usually the most important for an agent?",
-  "options": ["Trajectory length", "End state", "Politeness", "Token count"],
-  "answer": 1,
-  "why": "End state is what users care about. Trajectory checks help diagnose failures."},
- {"q": "What is a simulated user?",
-  "options": ["A test account", "An LLM playing a customer with a persona and goal", "A load-testing tool", "A human tester"],
-  "answer": 1,
-  "why": "Simulated users let you run many multi-turn conversations automatically."},
- {"q": "Why not require one exact sequence of tool calls?",
-  "options": ["It's too slow", "Several valid paths often exist - check constraints instead", "Tools are random", "It's illegal"],
-  "answer": 1,
-  "why": "Constraints like 'lookup before create' and 'no repeats' allow valid variation."}
+ {"q": "The agent says 'Your return is created'. How do you verify?", "options": ["Trust the message", "Check the tool log or database for the created return", "Ask an LLM judge if it sounds right", "Count the words"], "answer": 1, "why": "Check the end state with code; agents can claim success without acting.", "topic": "Three levels of checks"},
+ {"q": "Which check is usually the most important for an agent?", "options": ["Trajectory length", "End state", "Politeness", "Token count"], "answer": 1, "why": "End state is what users care about; trajectory checks help diagnose failures.", "topic": "Three levels of checks"},
+ {"q": "Why not require one exact sequence of tool calls?", "options": ["It's too slow", "Several valid paths often exist, so check constraints instead", "Tools are random", "It's illegal"], "answer": 1, "why": "Constraints like 'look up before create' and 'no repeats' allow valid variation.", "topic": "Three levels of checks"},
+ {"q": "The agent calls create_return with order 4471 when the user said 4417. Which failure is it?", "options": ["Loop", "Wrong arguments", "Gave up too early", "Over-refusal"], "answer": 1, "why": "Right tool, wrong argument: a tool-call argument check catches it.", "topic": "Typical agent failures"},
+ {"q": "The agent calls lookup_order 9 times in a row. What check catches this?", "options": ["A trajectory constraint such as 'no repeated calls' or a step budget", "A spelling check", "A tone judge", "Nothing"], "answer": 0, "why": "Loops are trajectory failures; constrain repeats and steps.", "topic": "Typical agent failures"},
+ {"q": "What is a simulated user?", "options": ["A test account", "An LLM playing a customer with a persona and goal", "A load-testing tool", "A human tester"], "answer": 1, "why": "Simulated users let you run many multi-turn conversations automatically.", "topic": "Multi-turn conversations"},
+ {"q": "What's the main risk of simulated users?", "options": ["They're too slow", "They may behave unlike real users", "They cost nothing", "They can't use tools"], "answer": 1, "why": "Seed them from real conversations and read transcripts to keep them honest.", "topic": "Multi-turn conversations"},
+ {"q": "Where should agent evals that issue refunds run?", "options": ["Against production systems", "In a sandbox with fake data", "On a developer's personal account", "Nowhere"], "answer": 1, "why": "Agents take real actions, so test them in sandboxes.", "topic": "Typical agent failures"},
+ {"q": "In the module's sequence diagram, what must happen BEFORE the agent calls create_return?", "options": ["Nothing", "lookup_order confirms the order exists and is eligible", "The agent apologises", "The user restarts the chat"], "answer": 1, "why": "Eligibility is checked first: a trajectory constraint you can test.", "topic": "The picture"}
 ]
 </script>
 </div>

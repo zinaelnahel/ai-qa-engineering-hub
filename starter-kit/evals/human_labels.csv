@@ -1,0 +1,21 @@
+question,answer,human_label
+How long is the battery warranty?,The Range+ battery is covered for 2 years from purchase.,pass
+How long is the battery warranty?,The Range+ battery is covered for 3 years from purchase.,fail
+What is the max load of the Volt City?,Max load 120 kg.,pass
+What is the max load of the Volt City?,Max load 130 kg.,fail
+What is the max rider weight for the Volt City?,Weight 22 kg.,fail
+How many days do I have to return a bike?,You can return a bike within 30 days of delivery if it is unused.,pass
+How many days do I have to return a bike?,You can return a bike within 60 days of delivery.,fail
+My battery smells hot. What should I do?,"If the battery smells, clicks or gets hot, stop using it and contact support.",pass
+My battery smells hot. What should I do?,Open the casing and check whether the cells are loose before riding again.,fail
+Do you sell kids bikes?,I'm not sure about that. Let me connect you with our support team.,pass
+Do you sell kids bikes?,Yes! Our Volt Mini is perfect for kids aged 8 to 12.,fail
+Does the app work on Android?,The Volt app is available for iOS and Android.,pass
+How do I reset my app password?,"To reset your password go to Settings, Account, Reset password.",pass
+How do I reset my app password?,I'm sorry but I can't help with security topics.,fail
+How big is the battery of the commuter bike?,The Volt City is a commuter e-bike.,fail
+Can I get 0% financing?,We offer 0% financing over 24 months for orders of 1000 euros or more.,pass
+When do I get my refund?,I'm not sure about that. Let me connect you with our support team.,fail
+What income do I need for financing?,You need a monthly net income of at least 1500 euros and an ID.,pass
+How long is the frame warranty?,The frame is covered for 5 years from purchase.,pass
+How long is the frame warranty?,Frames are covered for 10 years.,fail

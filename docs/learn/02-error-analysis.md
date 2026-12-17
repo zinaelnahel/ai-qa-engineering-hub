@@ -87,22 +87,15 @@ Practise labelling traces in the [Spot the failure game](../play/spot-the-failur
 <div data-widget="quiz" data-quiz="m2">
 <script type="application/json">
 [
- {"q": "In open coding, what do you write for each trace?",
-  "options": ["A score from 1 to 5", "A pre-defined category", "A short free-text note about the first thing that went wrong", "Nothing - you only count"],
-  "answer": 2,
-  "why": "Open coding means free notes first. Categories come later, in axial coding."},
- {"q": "Why note the FIRST failure in a trace?",
-  "options": ["It's faster", "Later problems are often caused by it", "Tools only show the first step", "Regulators require it"],
-  "answer": 1,
-  "why": "Upstream errors cascade. Fixing the first one often fixes the rest."},
- {"q": "When can you stop reading traces?",
-  "options": ["After exactly 20", "When new traces stop revealing new failure modes", "When you are tired", "Never"],
-  "answer": 1,
-  "why": "That point is called theoretical saturation."},
- {"q": "A failure appears in 2 of 100 traces but tells users to open the battery. What's its priority?",
-  "options": ["Low - it's rare", "High - severity matters, not just frequency", "Ignore it", "Only fix if it reaches 10%"],
-  "answer": 1,
-  "why": "Prioritise by frequency × impact. Safety issues rank high even when rare."}
+ {"q": "What is a trace?", "options": ["Only the final answer", "Everything that happened for one request: input, retrieved docs, tool calls, steps and output", "A log of server errors", "A list of test cases"], "answer": 1, "why": "Traces show the whole path, so you can see where things went wrong, not just that they did.", "topic": "1. Get realistic traces"},
+ {"q": "You have no real users yet. How do you get varied test questions?", "options": ["Write 5 questions yourself", "Combine dimensions such as product × intent × user type", "Ask the model to write one question", "Wait for launch"], "answer": 1, "why": "Crossing dimensions gives systematic variety, much like test design techniques.", "topic": "1. Get realistic traces"},
+ {"q": "In open coding, what do you write for each trace?", "options": ["A score from 1 to 5", "A pre-defined category", "A short free-text note about the first thing that went wrong", "Nothing, you only count"], "answer": 2, "why": "Free notes first; categories come later, in axial coding.", "topic": "2. Open coding - write what you see"},
+ {"q": "Why note the FIRST failure in a trace?", "options": ["It's faster", "Later problems are often caused by it", "Tools only show the first step", "Regulators require it"], "answer": 1, "why": "Upstream errors cascade, so fixing the first one often fixes the rest.", "topic": "2. Open coding - write what you see"},
+ {"q": "Which is the best failure-mode name?", "options": ["Bad answer", "Quality issue", "Invents warranty terms not in the docs", "LLM problem"], "answer": 2, "why": "Good failure modes are specific and actionable; vague ones can't be measured or fixed.", "topic": "3. Axial coding - group into failure modes"},
+ {"q": "A failure appears in 2 of 100 traces but tells users to open the battery casing. Priority?", "options": ["Low, it's rare", "High: severity matters, not just frequency", "Ignore it", "Only fix it if it reaches 10%"], "answer": 1, "why": "Prioritise by frequency × impact. Safety issues rank high even when rare.", "topic": "4. Count and prioritise"},
+ {"q": "When can you stop reading traces for a first pass?", "options": ["After exactly 20", "When new traces stop revealing new failure modes", "When you're tired", "Never"], "answer": 1, "why": "That point is called theoretical saturation, often around 100 traces.", "topic": "5. Stop when you stop learning"},
+ {"q": "Who should own the labels in error analysis?", "options": ["Whoever has time", "An LLM", "One person with real domain knowledge, for consistency", "Every user"], "answer": 2, "why": "A single domain expert (a 'benevolent dictator') keeps labels consistent; the QA engineer can run the process.", "topic": "Who should do this?"},
+ {"q": "What's the right order of the error-analysis loop?", "options": ["Pick metrics → read traces → fix", "Read traces → open notes → group into failure modes → count → fix the top one → re-read", "Fix → deploy → read traces", "Write rubrics → buy tools → read traces"], "answer": 1, "why": "Data first: read, note, group, count, fix, then repeat the loop.", "topic": "The picture"}
 ]
 </script>
 </div>

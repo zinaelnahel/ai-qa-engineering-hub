@@ -1,5 +1,8 @@
 # 🧪 Portfolio projects
 
+!!! tip "Fastest start"
+    Download the [starter kit](../play/starter-kit.md): a complete offline eval project with three guided projects that become portfolio pieces.
+
 Each project proves specific skills. Do 2-3 well rather than 10 half-finished.
 
 | Project | Proves | Size |

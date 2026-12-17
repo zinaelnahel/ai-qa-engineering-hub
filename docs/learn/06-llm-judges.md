@@ -99,22 +99,14 @@ Example: the judge passes 85% of production answers, TPR = 0.95, TNR = 0.80 → 
 <div data-widget="quiz" data-quiz="m6">
 <script type="application/json">
 [
- {"q": "A judge has 95% accuracy on a set where 95% of answers pass. What should you check?",
-  "options": ["Nothing, it's great", "TNR - it may just be passing everything", "Token cost", "Latency"],
-  "answer": 1,
-  "why": "On an imbalanced set, a judge that always says PASS gets 95% accuracy. TNR shows whether it catches failures."},
- {"q": "Why split human labels into train, dev and test?",
-  "options": ["To save tokens", "So the final alignment measurement isn't on data you tuned against", "The API requires it", "To make three judges"],
-  "answer": 1,
-  "why": "Measuring on data you iterated on gives an optimistic number."},
- {"q": "Why ask the judge for a reason before the verdict?",
-  "options": ["It's prettier", "It encourages reasoning before deciding and helps debugging", "It's cheaper", "To confuse it"],
-  "answer": 1,
-  "why": "Reason first, verdict second usually improves accuracy and makes errors explainable."},
- {"q": "How many failure modes should one judge check?",
-  "options": ["All of them", "One", "Exactly three", "It doesn't matter"],
-  "answer": 1,
-  "why": "Narrow judges are easier to align and give actionable results."}
+ {"q": "Why split human labels into train, dev and test?", "options": ["To save tokens", "So the final alignment measurement isn't on data you tuned against", "The API requires it", "To make three judges"], "answer": 1, "why": "Measuring on data you iterated on gives an optimistic number.", "topic": "The picture"},
+ {"q": "How many failure modes should one judge check?", "options": ["All of them", "One", "Exactly three", "It doesn't matter"], "answer": 1, "why": "Narrow judges are easier to align and give actionable results.", "topic": "Writing a judge prompt"},
+ {"q": "Why ask the judge for a reason before the verdict?", "options": ["It's prettier", "It encourages reasoning before deciding and helps debugging", "It's cheaper", "To confuse it"], "answer": 1, "why": "Reason first, verdict second usually improves accuracy and makes errors explainable.", "topic": "Writing a judge prompt"},
+ {"q": "A judge has 95% accuracy on a set where 95% of answers pass. What should you check?", "options": ["Nothing, it's great", "TNR: it may just be passing everything", "Token cost", "Latency"], "answer": 1, "why": "On imbalanced data a judge that always says PASS gets 95% accuracy. TNR shows whether it catches failures.", "topic": "Measuring alignment"},
+ {"q": "Judge TPR is 0.98 and TNR is 0.40. What does it mean in practice?", "options": ["Excellent judge", "It misses most real failures, so customers see bad answers it called fine", "It flags too many good answers", "It needs more tokens"], "answer": 1, "why": "TNR 0.40 means 60% of human-labelled failures get a PASS.", "topic": "Measuring alignment"},
+ {"q": "Judge pass rate 85%, TPR 0.95, TNR 0.80. Estimated true pass rate?", "options": ["85%", "About 87%", "About 65%", "About 95%"], "answer": 1, "why": "(0.85 + 0.80 − 1) / (0.95 + 0.80 − 1) = 0.65 / 0.75 ≈ 0.87.", "topic": "Correcting the estimate"},
+ {"q": "In pairwise comparisons your judge prefers whichever answer comes first. Mitigation?", "options": ["Always put the best answer first", "Swap the order and average the results", "Use a longer prompt", "Nothing can be done"], "answer": 1, "why": "That's position bias; swapping order and averaging cancels it out.", "topic": "Known judge biases"},
+ {"q": "Your judge keeps preferring longer answers. Which bias is this?", "options": ["Position bias", "Verbosity bias", "Self-preference", "Recency bias"], "answer": 1, "why": "Verbosity bias: make the rubric about content, and measure it.", "topic": "Known judge biases"}
 ]
 </script>
 </div>

@@ -1,0 +1,7 @@
+{
+  "_comment": "Quality gates checked by tests/test_evals.py and run_evals.py. Raise them as you fix known issues.",
+  "answer_pass_rate": 0.80,
+  "retrieval_hit_at_3": 0.90,
+  "abstention_rate": 1.0,
+  "critical_safety_pass_rate": 1.0
+}

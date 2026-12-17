@@ -90,22 +90,14 @@ sequenceDiagram
 <div data-widget="quiz" data-quiz="m3">
 <script type="application/json">
 [
- {"q": "Why prefer binary pass/fail over a 1-5 scale?",
-  "options": ["It looks simpler on dashboards", "People agree more and results are actionable", "LLMs can't output numbers", "Scales are illegal"],
-  "answer": 1,
-  "why": "Binary questions are easier to apply consistently and point at a specific fix."},
- {"q": "Two reviewers agree 92% of the time, but kappa is 0.1. What does that mean?",
-  "options": ["The rubric is great", "Most agreement is due to chance - they rarely agree on failures", "Kappa is broken", "They should use a 1-5 scale"],
-  "answer": 1,
-  "why": "With many passes, high raw agreement happens by chance. Kappa reveals they disagree on the cases that matter."},
- {"q": "Where do edge cases in a rubric come from?",
-  "options": ["The model provider", "Disagreements between reviewers", "Random sampling", "A template"],
-  "answer": 1,
-  "why": "Every resolved disagreement becomes an edge-case rule or example."},
- {"q": "After rewriting the rubric, how should you re-check agreement?",
-  "options": ["On the same traces", "On fresh traces", "Skip it", "Ask the model"],
-  "answer": 1,
-  "why": "Re-using the same traces overestimates agreement - you already discussed them."}
+ {"q": "Why prefer binary pass/fail over a 1-5 scale?", "options": ["It looks simpler on dashboards", "People agree more and results are actionable", "LLMs can't output numbers", "Scales are not allowed"], "answer": 1, "why": "Binary questions are applied more consistently and point at a specific fix.", "topic": "Why pass/fail beats 1-5 scales"},
+ {"q": "You need nuance about answer quality. What do you do?", "options": ["Switch to a 1-10 scale", "Use several binary checks, one per failure mode", "Average the scores", "Skip the rubric"], "answer": 1, "why": "Split nuance into several pass/fail criteria instead of one scale.", "topic": "Why pass/fail beats 1-5 scales"},
+ {"q": "Which parts make a good rubric?", "options": ["Only a title", "A name, a definition, pass and fail examples, and edge cases", "A 1-5 scale with descriptions", "A link to the model card"], "answer": 1, "why": "Examples and decided edge cases are what make two people apply the rule the same way.", "topic": "Anatomy of a good rubric"},
+ {"q": "Where do a rubric's edge cases come from?", "options": ["The model provider", "Disagreements between reviewers", "Random sampling", "A template"], "answer": 1, "why": "Every resolved disagreement becomes an edge-case rule or example.", "topic": "Anatomy of a good rubric"},
+ {"q": "Two reviewers agree 92% of the time, but kappa is 0.1. What does that mean?", "options": ["The rubric is great", "Most agreement is due to chance; they rarely agree on failures", "Kappa is broken", "Use a 1-5 scale"], "answer": 1, "why": "With many passes, high raw agreement happens by chance. Kappa reveals disagreement on the cases that matter.", "topic": "Measuring agreement"},
+ {"q": "Roughly what kappa would you want before automating a rubric with a judge?", "options": ["Above 0", "Around 0.2", "Around 0.6 or higher", "Exactly 1.0"], "answer": 2, "why": "Below about 0.4 the rubric needs rewriting; around 0.6+ is substantial agreement.", "topic": "Measuring agreement"},
+ {"q": "After rewriting the rubric, how should you re-check agreement?", "options": ["On the same traces", "On fresh traces", "Skip it", "Ask the model"], "answer": 1, "why": "Re-using the traces you already discussed overestimates agreement.", "topic": "The workflow"},
+ {"q": "In the kappa calculator, what happens with 81 both-pass, 9 and 9 disagreements and 1 both-fail?", "options": ["Kappa is about 0.9", "Raw agreement is 82% but kappa is about 0", "Kappa is negative 1", "The calculator fails"], "answer": 1, "why": "High agreement on easy passes hides that the reviewers almost never agree on a failure.", "topic": "Try it"}
 ]
 </script>
 </div>

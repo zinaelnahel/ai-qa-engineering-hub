@@ -30,7 +30,7 @@ jobs:
       - name: Check the site still builds
         run: |
           pip install -r requirements.txt
-          mkdocs build --strict
+          python scripts/build_starter_zip.py && mkdocs build --strict
 
       - name: Commit and push if anything changed
         run: |

@@ -10,11 +10,11 @@ description: "Free, hands-on learning material on AI evals, quality, security an
   <div>
     <span class="aiqa-kicker"><span class="dot"></span> Evals · Quality · Security · Responsible AI</span>
     <h1>Learn to <span class="grad">test AI</span><br>like a pro</h1>
-    <p class="aiqa-lead">Free, hands-on learning material on AI evals, quality, security and responsible AI.</p>
+    <p class="aiqa-lead">Free, hands-on learning material and practice labs on AI evals, quality, security and responsible AI.</p>
     <p>Written for <strong>QA engineers moving into AI QA</strong> and anyone curious. AI apps fail in ways normal software never does; learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons, each linked to its sources.</p>
     <p>
       <a class="md-button md-button--primary" data-continue href="start/">🚀 Start learning</a>
-      <a class="md-button" href="play/spot-the-failure/">🎮 Play a game</a>
+      <a class="md-button" href="play/bug-bash/">🐞 Bug-bash a bot</a>
       <a class="md-button" href="career/interview-simulator/">🎙️ Mock interview</a>
     </p>
   </div>
@@ -36,9 +36,17 @@ description: "Free, hands-on learning material on AI evals, quality, security an
 
 <div class="aiqa-stats">
   <div class="aiqa-stat-card"><b>11</b><span>hands-on modules</span></div>
-  <div class="aiqa-stat-card"><b>8</b><span>live calculators & simulators</span></div>
+  <div class="aiqa-stat-card"><b>3</b><span>hands-on labs + a starter kit</span></div>
   <div class="aiqa-stat-card"><b>100+</b><span>quiz, game & interview questions</span></div>
   <div class="aiqa-stat-card"><b>Daily</b><span>news from trusted sources</span></div>
+</div>
+
+## Three ways to use the hub
+
+<div class="aiqa-paths">
+  <a class="aiqa-path" href="learn/"><span class="step">1</span><strong>📚 Learn</strong><span>11 modules, from error analysis to fairness testing. Each ends with a quiz you must pass, and every module links to its sources.</span><em>Start module 1 →</em></a>
+  <a class="aiqa-path" href="play/"><span class="step">2</span><strong>🛠️ Practice</strong><span>Bug-bash an AI bot, analyse your own eval data, and build a real eval project with the starter kit.</span><em>Open the labs →</em></a>
+  <a class="aiqa-path" href="career/"><span class="step">3</span><strong>🎯 Get hired</strong><span>Mock interviews, a skills self-check, a 90-day roadmap and help turning QA experience into AI QA.</span><em>Go to career →</em></a>
 </div>
 
 ## The learning path
@@ -55,15 +63,6 @@ description: "Free, hands-on learning material on AI evals, quality, security an
   <a class="aiqa-tile" data-module="m9" href="learn/09-red-teaming-and-safety/"><span class="num">09</span><span class="emoji-big">🛡️</span><strong>Red-teaming & safety</strong><span class="aiqa-muted">Prompt injection, jailbreaks, guardrails</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Advanced</span></span></a>
   <a class="aiqa-tile" data-module="m10" href="learn/10-regulation-and-governance/"><span class="num">10</span><span class="emoji-big">🏛️</span><strong>Regulation & governance</strong><span class="aiqa-muted">EU AI Act, NIST AI RMF, ISO/IEC 42001</span><span class="aiqa-tile-meta"><span class="chip">⏱ 30 min</span><span class="chip">Beginner</span></span></a>
   <a class="aiqa-tile" data-module="m11" href="learn/11-fairness-and-responsible-ai/"><span class="num">11</span><span class="emoji-big">⚖️</span><strong>Fairness & responsible AI</strong><span class="aiqa-muted">Bias testing, per-group results, transparency</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Intermediate</span></span></a>
-</div>
-
-## Getting ready for an AI QA job?
-
-<div class="aiqa-cards">
-  <a class="aiqa-tile" href="career/interview-simulator/"><span class="emoji-big">🎙️</span><strong>Mock interview simulator</strong><span class="aiqa-muted">Realistic AI QA questions with a timer, voice answers and a scorecard</span></a>
-  <a class="aiqa-tile" href="career/skills-check/"><span class="emoji-big">🧭</span><strong>Skills self-check</strong><span class="aiqa-muted">Find your gaps and get your next 3 steps</span></a>
-  <a class="aiqa-tile" href="career/roadmap/"><span class="emoji-big">🗺️</span><strong>QA → AI QA in 90 days</strong><span class="aiqa-muted">Roles, keywords and a week-by-week plan</span></a>
-  <a class="aiqa-tile" href="career/translate-your-experience/"><span class="emoji-big">🔁</span><strong>Translate your experience</strong><span class="aiqa-muted">CV bullets, headline and the "no AI experience" question</span></a>
 </div>
 
 ## The eval loop in one picture
