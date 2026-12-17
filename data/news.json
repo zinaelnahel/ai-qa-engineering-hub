@@ -1,4 +1,1481 @@
 {
- "updated": "2026-12-17 16:49 UTC",
- "items": []
+ "updated": "2026-12-17 16:51 UTC",
+ "items": [
+  {
+   "title": "Langfuse v4.100.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+   "date": "2026-12-17",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 20,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "date": "2026-12-17",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 14,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+   "url": "https://arxiv.org/abs/2612.26127v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+   "url": "https://arxiv.org/abs/2612.26947v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "RoboQuiz 1.0: Towards General Physical Agents",
+   "url": "https://arxiv.org/abs/2612.25717v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.298",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
+   "date": "2026-12-16",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+   "url": "https://arxiv.org/abs/2612.25888v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.1.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0",
+   "date": "2026-12-16",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+   "url": "https://arxiv.org/abs/2612.25579v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+   "url": "https://arxiv.org/abs/2612.25066v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+   "url": "https://arxiv.org/abs/2612.23993v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.99.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0",
+   "date": "2026-12-15",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+   "url": "https://arxiv.org/abs/2612.25451v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
+   "url": "https://arxiv.org/abs/2612.24087v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+   "url": "https://arxiv.org/abs/2612.25475v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-sqlean: v0.2.3",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
+   "date": "2026-12-15",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+   "url": "https://arxiv.org/abs/2612.24307v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches",
+   "url": "https://arxiv.org/abs/2612.23351v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+   "url": "https://arxiv.org/abs/2612.22542v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education",
+   "url": "https://arxiv.org/abs/2612.21374v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.21936v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+   "url": "https://arxiv.org/abs/2612.21307v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+   "url": "https://arxiv.org/abs/2612.23283v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+   "url": "https://arxiv.org/abs/2612.23098v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://arxiv.org/abs/2612.21487v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
+   "url": "https://arxiv.org/abs/2612.22646v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+   "url": "https://arxiv.org/abs/2612.23265v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+   "url": "https://arxiv.org/abs/2612.23378v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
+   "url": "https://arxiv.org/abs/2612.21772v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Prenomen: Conditioning a Local LLM on Name-Gender Dictionaries to Infer Author Gender",
+   "url": "https://arxiv.org/abs/2612.21792v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.128.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+   "date": "2026-12-13",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 15,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
+   "url": "https://arxiv.org/abs/2612.20962v1",
+   "date": "2026-12-13",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+   "url": "https://arxiv.org/abs/2612.21080v1",
+   "date": "2026-12-13",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
+   "url": "https://arxiv.org/abs/2612.20632v1",
+   "date": "2026-12-13",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
+   "url": "https://arxiv.org/abs/2612.20907v1",
+   "date": "2026-12-13",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AI Agent Governance with Formal Verification",
+   "url": "https://arxiv.org/abs/2612.19882v1",
+   "date": "2026-12-12",
+   "source": "arXiv",
+   "category": "research",
+   "score": 15,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "date": "2026-12-12",
+   "source": "Eugene Yan",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.0.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0",
+   "date": "2026-12-12",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.98.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.98.0",
+   "date": "2026-12-11",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 16,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems",
+   "url": "https://arxiv.org/abs/2612.19492v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 15,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+   "url": "https://arxiv.org/abs/2612.18849v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 13,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+   "url": "https://arxiv.org/abs/2612.18611v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+   "url": "https://arxiv.org/abs/2612.19281v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Automating Auditing Games of Sandbagging",
+   "url": "https://arxiv.org/abs/2612.19345v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
+   "url": "https://arxiv.org/abs/2612.18702v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
+   "url": "https://arxiv.org/abs/2612.18826v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Text Preprocessing for Red Teaming of Large Language Models",
+   "url": "https://arxiv.org/abs/2612.18946v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+   "url": "https://arxiv.org/abs/2612.19294v1",
+   "date": "2026-12-11",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.0.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0",
+   "date": "2026-12-11",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-client: v5.0.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.0.0",
+   "date": "2026-12-11",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.96.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.96.0",
+   "date": "2026-12-10",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 14,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-client: v4.0.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v4.0.0",
+   "date": "2026-12-10",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.97.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.97.0",
+   "date": "2026-12-10",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "2026-12-10",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v4.0.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v4.0.0",
+   "date": "2026-12-09",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.297",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297",
+   "date": "2026-12-09",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v22.3.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.3.0",
+   "date": "2026-12-09",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.95.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
+   "date": "2026-12-08",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 15,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix @arizeai/phoenix-evals@2.9.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.9.0",
+   "date": "2026-12-08",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Arize Phoenix @arizeai/phoenix-client@8.1.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.1.0",
+   "date": "2026-12-08",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.296",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296",
+   "date": "2026-12-08",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.94.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
+   "date": "2026-12-04",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.295",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295",
+   "date": "2026-12-04",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.18.0",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.18.0",
+   "date": "2026-12-04",
+   "source": "garak",
+   "category": "security",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.93.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+   "date": "2026-12-03",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.92.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+   "date": "2026-12-02",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.127.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+   "date": "2026-12-02",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Langfuse v4.91.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.91.0",
+   "date": "2026-12-01",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.293",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293",
+   "date": "2026-12-01",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.294",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294",
+   "date": "2026-12-01",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.7",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+   "date": "2026-12-01",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Lenny's Podcast: Coding is solved—now what do we do?",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "date": "2026-11-29",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "date": "2026-11-28",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "date": "2026-11-26",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.6",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6",
+   "date": "2026-11-25",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.5",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5",
+   "date": "2026-11-24",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.292",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292",
+   "date": "2026-11-23",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "How to build and maintain an agentic evaluation",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "date": "2026-11-23",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+   "url": "https://eugeneyan.com/writing/public-evals",
+   "date": "2026-11-22",
+   "source": "Eugene Yan",
+   "category": "blogs",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.126.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.126.0",
+   "date": "2026-11-18",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo code-scan-action: 0.2.3",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3",
+   "date": "2026-11-18",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.291",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291",
+   "date": "2026-11-17",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.290",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290",
+   "date": "2026-11-14",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Ragas v0.4.4",
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
+   "date": "2026-11-14",
+   "source": "Ragas",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Ragas v0.4.4rc1",
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4rc1",
+   "date": "2026-11-13",
+   "source": "Ragas",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval typescript-v0.9.26",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/typescript-v0.9.26",
+   "date": "2026-11-11",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.4",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.4",
+   "date": "2026-11-11",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Inspect AI v0.3.289",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.289",
+   "date": "2026-11-10",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval typescript-v0.9.25",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/typescript-v0.9.25",
+   "date": "2026-11-04",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.3",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.3",
+   "date": "2026-11-04",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval typescript-v0.9.24",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/typescript-v0.9.24",
+   "date": "2026-10-27",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "DeepEval python-v4.3.2",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.2",
+   "date": "2026-10-27",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.125.1",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.125.1",
+   "date": "2026-10-25",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.125.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.125.0",
+   "date": "2026-10-23",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 13,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "How To Use Decision Models for Evals",
+   "url": "https://hamel.dev/blog/posts/decision-model-evals/",
+   "date": "2026-10-20",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 17,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.17.1",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.17.1",
+   "date": "2026-10-16",
+   "source": "garak",
+   "category": "security",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "typescript-v0.9.23: Merge pull request #3474 from confident-ai/deepeval-setup-script",
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/typescript-v0.9.23",
+   "date": "2026-10-16",
+   "source": "DeepEval",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.124.1",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.124.1",
+   "date": "2026-10-08",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo code-scan-action: 0.2.2",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.2",
+   "date": "2026-10-08",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo 0.124.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.124.0",
+   "date": "2026-10-06",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "promptfoo code-scan-action: 0.2.1",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.1",
+   "date": "2026-10-06",
+   "source": "promptfoo",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Claude’s new auto eval tool",
+   "url": "https://hamel.dev/blog/posts/claude-auto-evals/",
+   "date": "2026-09-30",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+   "url": "https://huggingface.co/blog/open-tts-leaderboard",
+   "date": "2026-09-30",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Jev introduces a new shape of LLM - System One, aka Decision Models",
+   "url": "https://simonwillison.net/2026/Sep/21/jev/",
+   "date": "2026-09-21",
+   "source": "Simon Willison",
+   "category": "blogs",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AI Evals: Everything You Need to Know",
+   "url": "https://hamel.dev/blog/posts/evals-faq/",
+   "date": "2026-09-18",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 29,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Self-generated prompt injections in compaction summaries",
+   "url": "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+   "date": "2026-09-17",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.17.0",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.17.0",
+   "date": "2026-09-09",
+   "source": "garak",
+   "category": "security",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "lm-evaluation-harness v0.4.13",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.13",
+   "date": "2026-08-31",
+   "source": "lm-evaluation-harness",
+   "category": "tools",
+   "score": 13,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Breaking Claude Code Opus 5 Auto Mode",
+   "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+   "date": "2026-08-27",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AI Product Engineering Notes",
+   "url": "https://hamel.dev/",
+   "date": "2026-08-12",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Stealing Reasoning Traces from Proprietary LLM APIs",
+   "url": "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+   "date": "2026-08-11",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Auto mode is now the default in Claude Code for Pro, Max, and Team plans",
+   "url": "https://simonwillison.net/2026/Aug/8/auto-mode/",
+   "date": "2026-08-08",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 13,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Incident Report: unsanctioned agent behaviour during cyber testing",
+   "url": "https://simonwillison.net/2026/Aug/5/incident-report/",
+   "date": "2026-08-05",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.16.0",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.16.0",
+   "date": "2026-08-04",
+   "source": "garak",
+   "category": "security",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "smevals - a small eval suite for evaluating models, prompts, and harnesses",
+   "url": "https://simonwillison.net/2026/Jul/31/smevals/",
+   "date": "2026-07-31",
+   "source": "Simon Willison",
+   "category": "blogs",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison AI Worming through Word",
+   "url": "https://simonwillison.net/2026/Jul/29/ai-worming-through-word/",
+   "date": "2026-07-29",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Jul/25/boris-cherny/",
+   "date": "2026-07-25",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Are AI labs pelicanmaxxing?",
+   "url": "https://simonwillison.net/2026/Jul/22/are-ai-labs-pelicanmaxxing/",
+   "date": "2026-07-22",
+   "source": "Simon Willison",
+   "category": "blogs",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison How I tricked Claude into leaking your deepest, darkest secrets",
+   "url": "https://simonwillison.net/2026/Jul/15/claude-web-fetch-exfiltration/",
+   "date": "2026-07-15",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 1,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "LeRobot v0.6.0: Imagine, Evaluate, Improve",
+   "url": "https://huggingface.co/blog/lerobot-release-v060",
+   "date": "2026-07-07",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Using DSPy to evaluate and improve Datasette Agent's SQL system prompts",
+   "url": "https://simonwillison.net/2026/Jul/2/dspy-datasette-agent-prompts/",
+   "date": "2026-07-02",
+   "source": "Simon Willison",
+   "category": "blogs",
+   "score": 9,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration",
+   "url": "https://huggingface.co/blog/ibm-research/scarfbench",
+   "date": "2026-06-30",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Featuring Every Eval Ever Results on Hugging Face Model Pages",
+   "url": "https://huggingface.co/blog/eee-community-evals",
+   "date": "2026-06-30",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "“It’s Hard to Eval” Is a Product Smell",
+   "url": "https://hamel.dev/blog/posts/eval-smell/",
+   "date": "2026-06-29",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison What happened after 2,000 people tried to hack my AI assistant",
+   "url": "https://simonwillison.net/2026/Jun/26/hack-my-ai-assistant/",
+   "date": "2026-06-26",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Incident Report: CVE-2026-LGTM",
+   "url": "https://simonwillison.net/2026/Jun/26/incident-report/",
+   "date": "2026-06-26",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 1,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Prompt Injection as Role Confusion",
+   "url": "https://simonwillison.net/2026/Jun/22/prompt-injection-as-role-confusion/",
+   "date": "2026-06-22",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Patterns for Building Cybersecurity Evals",
+   "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+   "date": "2026-06-21",
+   "source": "Eugene Yan",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+   "url": "https://huggingface.co/blog/is-it-agentic-enough",
+   "date": "2026-06-18",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Claude Fable is relentlessly proactive",
+   "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
+   "date": "2026-06-11",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison OpenAI Help: Lockdown Mode",
+   "url": "https://simonwillison.net/2026/Jun/5/openai-help-lockdown-mode/",
+   "date": "2026-06-05",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.15.1",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.15.1",
+   "date": "2026-06-05",
+   "source": "garak",
+   "category": "security",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Hackers Simply Asked Meta AI to Give Them Access to High-Profile Instagram Accounts. It Worked",
+   "url": "https://simonwillison.net/2026/Jun/1/hackers-simply-asked-meta-ai/",
+   "date": "2026-06-01",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Microsoft Copilot Cowork Exfiltrates Files",
+   "url": "https://simonwillison.net/2026/May/26/copilot-cowork-exfiltrates-files/",
+   "date": "2026-05-26",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Google I/O, Gemini Spark, Antigravity",
+   "url": "https://simonwillison.net/2026/May/20/google-io/",
+   "date": "2026-05-20",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "lm-evaluation-harness v0.4.12",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.12",
+   "date": "2026-05-11",
+   "source": "lm-evaluation-harness",
+   "category": "tools",
+   "score": 14,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "lm-evaluation-harness v0.5.0.dev1",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.5.0.dev1",
+   "date": "2026-05-11",
+   "source": "lm-evaluation-harness",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.15.0",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.15.0",
+   "date": "2026-05-01",
+   "source": "garak",
+   "category": "security",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.14.1",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.14.1",
+   "date": "2026-04-03",
+   "source": "garak",
+   "category": "security",
+   "score": 13,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "The Revenge of the Data Scientist",
+   "url": "https://hamel.dev/blog/posts/revenge/",
+   "date": "2026-03-26",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 20,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Auto mode for Claude Code",
+   "url": "https://simonwillison.net/2026/Mar/24/auto-mode-for-claude-code/",
+   "date": "2026-03-24",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 11,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "A New Framework for Evaluating Voice Agents (EVA)",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva",
+   "date": "2026-03-24",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Snowflake Cortex AI Escapes Sandbox and Executes Malware",
+   "url": "https://simonwillison.net/2026/Mar/18/snowflake-cortex-ai/",
+   "date": "2026-03-18",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison My fireside chat about agentic engineering at the Pragmatic Summit",
+   "url": "https://simonwillison.net/2026/Mar/14/pragmatic-summit/",
+   "date": "2026-03-14",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Clinejection — Compromising Cline's Production Releases just by Prompting an Issue Triager",
+   "url": "https://simonwillison.net/2026/Mar/6/clinejection/",
+   "date": "2026-03-06",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Evals Skills for Coding Agents",
+   "url": "https://hamel.dev/blog/posts/evals-skills/",
+   "date": "2026-03-02",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 17,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "lm-evaluation-harness v0.4.11",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.11",
+   "date": "2026-02-13",
+   "source": "lm-evaluation-harness",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "OpenEnv in Practice: Evaluating Tool-Using Agents in Real-World Environments",
+   "url": "https://huggingface.co/blog/openenv-turing",
+   "date": "2026-02-12",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "garak v0.14.0",
+   "url": "https://github.com/NVIDIA/garak/releases/tag/v0.14.0",
+   "date": "2026-02-04",
+   "source": "garak",
+   "category": "security",
+   "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Community Evals: Because we're done trusting black-box leaderboards over the community",
+   "url": "https://huggingface.co/blog/community-evals",
+   "date": "2026-02-04",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Moltbook is the most interesting place on the internet right now",
+   "url": "https://simonwillison.net/2026/Jan/30/moltbook/",
+   "date": "2026-01-30",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 7,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "lm-evaluation-harness v0.4.10",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.10",
+   "date": "2026-01-27",
+   "source": "lm-evaluation-harness",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Alyah ⭐️: Toward Robust Evaluation of Emirati Dialect Capabilities in Arabic LLMs",
+   "url": "https://huggingface.co/blog/tiiuae/emirati-benchmarks",
+   "date": "2026-01-27",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality",
+   "url": "https://huggingface.co/blog/ibm-research/assetopsbench-playground-on-hugging-face",
+   "date": "2026-01-21",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Why I Stopped Using nbdev",
+   "url": "https://hamel.dev/blog/posts/ai-stack/",
+   "date": "2026-01-18",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Claude Cowork Exfiltrates Files",
+   "url": "https://simonwillison.net/2026/Jan/14/claude-cowork-exfiltrates-files/",
+   "date": "2026-01-14",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Ragas v0.4.3",
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.3",
+   "date": "2026-01-13",
+   "source": "Ragas",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison First impressions of Claude Cowork, Anthropic's general agent",
+   "url": "https://simonwillison.net/2026/Jan/12/claude-cowork/",
+   "date": "2026-01-12",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Superhuman AI Exfiltrates Emails",
+   "url": "https://simonwillison.net/2026/Jan/12/superhuman-ai-exfiltrates-emails/",
+   "date": "2026-01-12",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Ragas v0.4.2",
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.2",
+   "date": "2025-12-23",
+   "source": "Ragas",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AprielGuard: A Guardrail for Safety and Adversarial Robustness in Modern LLM Systems",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/aprielguard",
+   "date": "2025-12-23",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 4,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Simon Willison Using Claude in Chrome to navigate out the Cloudflare dashboard",
+   "url": "https://simonwillison.net/2025/Dec/22/claude-chrome-cloudflare/",
+   "date": "2025-12-22",
+   "source": "Simon Willison",
+   "category": "security",
+   "score": 5,
+   "first_seen": "2026-12-17"
+  }
+ ]
 }

@@ -1,5 +1,246 @@
 {
- "updated": "2026-12-17 16:49 UTC",
- "total": 0,
- "items": []
+ "updated": "2026-12-17 16:51 UTC",
+ "total": 164,
+ "items": [
+  {
+   "title": "Langfuse v4.100.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
+   "date": "2026-12-17",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 20,
+   "first_seen": "2026-12-17",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "date": "2026-12-17",
+   "source": "Hamel Husain",
+   "category": "blogs",
+   "score": 14,
+   "first_seen": "2026-12-17",
+   "category_label": "Article"
+  },
+  {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17",
+   "source": "Hugging Face",
+   "category": "blogs",
+   "score": 3,
+   "first_seen": "2026-12-17",
+   "category_label": "Article"
+  },
+  {
+   "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+   "url": "https://arxiv.org/abs/2612.26127v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+   "url": "https://arxiv.org/abs/2612.26947v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "RoboQuiz 1.0: Towards General Physical Agents",
+   "url": "https://arxiv.org/abs/2612.25717v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Inspect AI v0.3.298",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
+   "date": "2026-12-16",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 7,
+   "first_seen": "2026-12-17",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+   "url": "https://arxiv.org/abs/2612.25888v1",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.1.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0",
+   "date": "2026-12-16",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-17",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+   "url": "https://arxiv.org/abs/2612.25579v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+   "url": "https://arxiv.org/abs/2612.25066v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+   "url": "https://arxiv.org/abs/2612.23993v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Langfuse v4.99.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0",
+   "date": "2026-12-15",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-17",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+   "url": "https://arxiv.org/abs/2612.25451v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
+   "url": "https://arxiv.org/abs/2612.24087v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+   "url": "https://arxiv.org/abs/2612.25475v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-sqlean: v0.2.3",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
+   "date": "2026-12-15",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-17",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+   "url": "https://arxiv.org/abs/2612.24307v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches",
+   "url": "https://arxiv.org/abs/2612.23351v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+   "url": "https://arxiv.org/abs/2612.22542v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education",
+   "url": "https://arxiv.org/abs/2612.21374v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.21936v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+   "url": "https://arxiv.org/abs/2612.21307v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+   "url": "https://arxiv.org/abs/2612.23283v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  }
+ ]
 }
