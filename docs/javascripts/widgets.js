@@ -214,6 +214,7 @@
           class: "aiqa-option", type: "button", onclick: (ev) => {
             if (answered) return;
             answered = true;
+            [...options.children].forEach((b) => b.setAttribute("aria-disabled", "true"));
             const right = idx === q.answer;
             if (right) score++;
             results.push({ topic: q.topic || "", right });
@@ -915,7 +916,7 @@
         };
         put(foot, 
           h("button", { class: "bb-act", type: "button", onclick: () => { traceBox.style.display = traceBox.style.display === "none" ? "block" : "none"; } }, "🔎 Trace"),
-          h("button", { class: "bb-act report", type: "button", onclick: () => { picker.style.display = picker.style.display === "none" ? "flex" : "none"; } }, "🐞 Report bug"));
+          h("button", { class: "bb-act report", type: "button", onclick: () => { const open = picker.style.display === "none"; picker.style.display = open ? "flex" : "none"; if (open) picker.scrollIntoView({ behavior: "smooth", block: "nearest" }); } }, "🐞 Report bug"));
         put(row, foot, traceBox, picker, verdict);
       }
       put(chat, row);
@@ -1211,6 +1212,13 @@
     decorateTiles();
   }
 
+  function externalLinksNewTab() {
+    document.querySelectorAll('.md-content a[href^="http"]:not([target])').forEach((a) => {
+      if (a.host === location.host) return;
+      a.target = "_blank";
+      a.rel = "noopener";
+    });
+  }
   function mountAll() {
     document.querySelectorAll("[data-widget]").forEach((el) => {
       if (el.dataset.mounted) return;
@@ -1221,6 +1229,12 @@
       try { fn(el); } catch (e) { console.error("Widget failed", el.dataset.widget, e); }
     });
     setupChrome();
+    externalLinksNewTab();
+    const content = document.querySelector(".md-content");
+    if (content && !content.dataset.linkObserver) {
+      content.dataset.linkObserver = "1";
+      new MutationObserver(externalLinksNewTab).observe(content, { childList: true, subtree: true });
+    }
   }
   if (window.document$ && window.document$.subscribe) window.document$.subscribe(mountAll);
   else document.addEventListener("DOMContentLoaded", mountAll);

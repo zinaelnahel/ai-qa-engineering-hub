@@ -575,3 +575,16 @@
 .md-typeset .aiqa-topics ul { list-style: none; margin: .4rem 0 0 !important; padding: 0 !important; }
 .md-typeset .aiqa-topics li { margin: .2rem 0 !important; }
 .aiqa-locked { display: inline-block; padding: .6rem 1rem; border-radius: 12px; font-size: .8rem; font-weight: 600; border: 1px dashed var(--aiqa-border); color: var(--aiqa-text-soft); }
+
+/* Keyboard focus: visible ring on every interactive widget control */
+.aiqa-widget button:focus-visible, .aiqa-widget a:focus-visible, .aiqa-widget [role="button"]:focus-visible,
+.md-typeset .md-button:focus-visible {
+  outline: 2px solid var(--aiqa-violet); outline-offset: 2px;
+}
+/* Answered quiz options stay readable but no longer look clickable */
+.aiqa-option[aria-disabled="true"] { cursor: default; }
+.aiqa-option[aria-disabled="true"]:not(.right):not(.wrong) { opacity: .7; }
+/* 404 page */
+.aiqa-404 { text-align: center; padding: 2rem 0 3rem; }
+.aiqa-404 .big { font-size: 4rem; line-height: 1; margin: 0 0 .5rem; }
+.aiqa-404 .links { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin-top: 1.4rem; }
