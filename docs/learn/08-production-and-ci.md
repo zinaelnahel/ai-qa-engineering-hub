@@ -23,8 +23,8 @@ flowchart LR
     TRC --> SMP[Sample & review<br/>weekly]
     SMP --> NEW[New failure modes<br/>& regression cases]
     NEW --> CI
-    style CI fill:#2e7d32,color:#fff
-    style SMP fill:#ffc107,color:#311b92
+    style CI fill:#047857,stroke:#34d399,color:#fff
+    style SMP fill:#3f6212,stroke:#a3e635,color:#fff
 ```
 
 ## Quality gates

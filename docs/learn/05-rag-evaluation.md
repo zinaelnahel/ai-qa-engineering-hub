@@ -23,8 +23,8 @@ flowchart LR
     LLM --> A[Answer + citations]
     TOP -.->|Retrieval metrics| M1[Hit rate · Recall@k<br/>Precision@k · MRR]
     A -.->|Generation metrics| M2[Groundedness · Answer<br/>correctness · Abstention]
-    style M1 fill:#ffc107,color:#311b92
-    style M2 fill:#7e57c2,color:#fff
+    style M1 fill:#3f6212,stroke:#a3e635,color:#fff
+    style M2 fill:#0f766e,stroke:#5eead4,color:#fff
 ```
 
 ## Part 1 - Retrieval metrics

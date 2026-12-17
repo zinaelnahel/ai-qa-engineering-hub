@@ -25,8 +25,8 @@ flowchart LR
     J --> M[Measure TPR & TNR on test]
     M -->|Good enough| P[Use it at scale<br/>+ correct the estimate]
     M -->|Not good| J
-    style J fill:#7e57c2,color:#fff
-    style TEST fill:#ffc107,color:#311b92
+    style J fill:#0f766e,stroke:#5eead4,color:#fff
+    style TEST fill:#3f6212,stroke:#a3e635,color:#fff
 ```
 
 ## Writing a judge prompt

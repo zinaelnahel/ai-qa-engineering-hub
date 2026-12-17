@@ -66,8 +66,8 @@ flowchart LR
     F --> G[Gate in CI &<br/>monitor production]
     G --> H[Fix one thing,<br/>re-run, compare]
     H --> B
-    style C fill:#fbbf24,color:#1e1b4b,stroke:#fbbf24
-    style F fill:#8b5cf6,color:#fff,stroke:#8b5cf6
+    style C fill:#3f6212,stroke:#a3e635,color:#fff
+    style F fill:#0f766e,stroke:#5eead4,color:#fff
 ```
 
 Everything on this site is one part of that loop. If you only remember one thing: **look at your data before you write metrics.**

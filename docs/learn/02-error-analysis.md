@@ -22,8 +22,8 @@ flowchart LR
     C --> P[Fix the top one]
     P --> R[Re-run & re-read]
     R -.-> T
-    style O fill:#ffc107,color:#311b92
-    style A fill:#7e57c2,color:#fff
+    style O fill:#3f6212,stroke:#a3e635,color:#fff
+    style A fill:#0f766e,stroke:#5eead4,color:#fff
 ```
 
 ## Step by step

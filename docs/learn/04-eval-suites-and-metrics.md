@@ -22,9 +22,9 @@ flowchart TB
     Q -->|No| R{Is there a<br/>reference answer?}
     R -->|Yes| RF[Reference-based check<br/>+ spot checks]
     R -->|No| J[LLM judge<br/>validated against<br/>human labels]
-    style C fill:#2e7d32,color:#fff
-    style RF fill:#ffc107,color:#311b92
-    style J fill:#7e57c2,color:#fff
+    style C fill:#047857,stroke:#34d399,color:#fff
+    style RF fill:#3f6212,stroke:#a3e635,color:#fff
+    style J fill:#0f766e,stroke:#5eead4,color:#fff
 ```
 
 ## Building blocks of an eval suite

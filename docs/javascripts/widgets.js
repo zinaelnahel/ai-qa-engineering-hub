@@ -75,7 +75,7 @@
   const levelFor = (points) => LEVELS.filter(([min]) => points >= min).pop()[1];
   const confetti = (n = 90) => {
     if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const colors = ["#8b5cf6", "#f472b6", "#fbbf24", "#22d3ee", "#34d399"];
+    const colors = ["#14b8a6", "#22d3ee", "#a3e635", "#ecfeff", "#34d399"];
     for (let k = 0; k < n; k++) {
       const c = h("span", { class: "aiqa-confetti" });
       c.style.left = Math.random() * 100 + "vw";

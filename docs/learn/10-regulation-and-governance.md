@@ -26,8 +26,8 @@ flowchart TB
     U --- H --- L --- M
     style U fill:#c62828,color:#fff
     style H fill:#ef6c00,color:#fff
-    style L fill:#ffc107,color:#311b92
-    style M fill:#2e7d32,color:#fff
+    style L fill:#3f6212,stroke:#a3e635,color:#fff
+    style M fill:#047857,stroke:#34d399,color:#fff
 ```
 
 There are separate obligations for providers of **general-purpose AI models** (documentation, copyright policy, and for the most capable models, evaluations and adversarial testing).
