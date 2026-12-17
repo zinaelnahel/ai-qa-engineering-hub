@@ -162,3 +162,34 @@ def test_research_needs_quality_topic_in_title(title, keep):
     src = {"id": "arxiv", "name": "arXiv", "kind": "arxiv", "category": "research", "always_include": False}
     entry = {"title": title, "url": "https://arxiv.org/abs/1", "date": NOW, "summary": "We evaluate LLM agents on a new benchmark with an LLM judge."}
     assert bool(un.to_items(src, [entry], NOW)) is keep
+
+
+# ---- interview question bank ----
+import json as _json  # noqa: E402
+
+BANK = _json.loads((ROOT / "docs" / "assets" / "interview-bank.json").read_text())
+
+
+def test_interview_bank_is_well_formed():
+    ids = [q["id"] for q in BANK["questions"]]
+    assert len(ids) == len(set(ids)) and len(ids) >= 30
+    for q in BANK["questions"]:
+        assert q["cat"] in BANK["categories"], q["id"]
+        assert q["level"] in ("core", "senior") and q["type"] in ("concept", "scenario", "design", "behavioral")
+        assert 3 <= len(q["points"]) <= 6, q["id"]
+        assert all(p["t"] and p["kw"] for p in q["points"]), q["id"]
+        assert q["outline"] and 30 <= q["time"] <= 600
+        for r in q["refs"]:
+            assert r["url"].startswith("https://")
+
+
+def test_interview_bank_module_links_exist():
+    docs = ROOT / "docs"
+    for q in BANK["questions"]:
+        path = q["module"].rstrip("/")
+        assert (docs / (path + ".md")).exists() or (docs / path / "index.md").exists(), q["module"]
+
+
+def test_every_category_has_questions():
+    used = {q["cat"] for q in BANK["questions"]}
+    assert used == set(BANK["categories"])

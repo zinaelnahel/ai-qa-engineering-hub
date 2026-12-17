@@ -1,6 +1,6 @@
 # 🧪 AI QA Engineering Hub
 
-**The free, hands-on AI testing course for QA engineers.** An interactive learning site about **testing and evaluating AI systems**: error analysis, rubrics, LLM judges, RAG and agent evals, CI gates, red-teaming and AI regulation. It updates itself every day with new research, tool releases and articles.
+**Free, hands-on learning material for QA engineers moving into AI QA, with references to the original research and practice.** An interactive learning site about **testing and evaluating AI systems**: error analysis, rubrics, LLM judges, RAG and agent evals, CI gates, red-teaming and AI regulation. It updates itself every day with new research, tool releases and articles.
 
 **Live site:** https://ai-qa-engineering-hub.vercel.app/
 

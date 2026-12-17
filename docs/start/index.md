@@ -20,7 +20,7 @@ Every module has the same shape, so you always know where you are:
 4. **Play with it** - an interactive widget or calculator.
 5. **Common mistakes** - the traps people fall into.
 6. **Quiz** - check yourself and earn XP.
-7. **Go deeper** - the best external resources.
+7. **References & further reading** - the original sources the module draws on.
 
 !!! example "Our running example: Pedal & Volt"
     Throughout the lessons we test the support bot of **Pedal & Volt**, a made-up e-bike shop. It sells the *Volt City* commuter bike, the *Volt Trail* mountain e-bike, a *Range+ battery* and the *Volt app*. The bot answers questions from manuals and policies, and later gets tools to look up orders and start returns. Because we wrote the "docs", it is easy to tell when the bot makes something up.

@@ -110,7 +110,7 @@ With 4 fixed and 0 broken, p ≈ 0.125 - it could still be luck. You'd need more
 
 <div data-widget="complete" data-module="m4"></div>
 
-## Go deeper
+## References & further reading
 
 - [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640) - Evan Miller, statistics for eval results
 - [τ-bench](https://arxiv.org/abs/2406.12045) - the benchmark that popularised pass^k for agents

@@ -112,7 +112,7 @@ sequenceDiagram
 
 <div data-widget="complete" data-module="m3"></div>
 
-## Go deeper
+## References & further reading
 
 - [Creating an LLM-as-a-Judge That Drives Business Results](https://hamel.dev/blog/posts/llm-judge/) - Hamel Husain (critique shadowing)
 - [Interrater reliability: the kappa statistic](https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/) - McHugh, plain-language explanation

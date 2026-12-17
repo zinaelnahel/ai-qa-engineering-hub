@@ -109,7 +109,7 @@ Practise labelling traces in the [Spot the failure game](../play/spot-the-failur
 
 <div data-widget="complete" data-module="m2"></div>
 
-## Go deeper
+## References & further reading
 
 - [LLM Evals: Everything You Need to Know (FAQ)](https://hamel.dev/blog/posts/evals-faq/) - Hamel Husain & Shreya Shankar
 - [Why Do Multi-Agent LLM Systems Fail? (MAST taxonomy)](https://arxiv.org/abs/2503.13657) - a research example of failure-mode taxonomies built from traces

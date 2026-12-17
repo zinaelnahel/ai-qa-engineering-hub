@@ -95,7 +95,7 @@ An international **management system standard** for AI - like ISO 27001 for secu
 
 <div data-widget="complete" data-module="m10"></div>
 
-## Go deeper
+## References & further reading
 
 - [EU AI Act - official text and explorer](https://artificialintelligenceact.eu/)
 - [European Commission: AI Act overview](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)

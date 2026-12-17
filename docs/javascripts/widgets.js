@@ -20,6 +20,7 @@
   const h = (tag, attrs, ...children) => {
     const el = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
       if (k === "class") el.className = v;
       else if (k === "text") el.textContent = v;
       else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
@@ -424,11 +425,286 @@
       .catch(() => { root.innerHTML = ""; root.append(h("p", { class: "aiqa-muted" }, "News could not be loaded right now.")); });
   }
 
+  /* =========================================================
+     CAREER: interview simulator, skills self-check, flashcards
+     ========================================================= */
+  const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const siteUrl = (path) => new URL(path, siteRoot()).href;
+  const STRUCTURE = {
+    concept: "Define it in one sentence → why it matters for testing → how you'd check it → a quick example.",
+    scenario: "Clarify the situation → your approach step by step → risks and trade-offs → the outcome you'd report.",
+    design: "Clarify users, risks and 'good' → test data → failure modes & rubrics → automated checks → CI gates & monitoring → how you'd report.",
+    behavioral: "STAR: Situation → Task → Action → Result. Then connect it to AI QA."
+  };
+
+  function mountSimulator(root) {
+    let bank = null, cats = {}, queue = [], idx = 0, results = [], timerId = null, recog = null;
+    const cfg = { mode: "quick", level: "all", topics: new Set(), timer: true };
+    const box = h("div", { class: "aiqa-sim" });
+    root.append(box);
+    box.append(h("p", { class: "aiqa-muted" }, "Loading questions…"));
+
+    fetch(siteUrl("assets/interview-bank.json")).then((r) => r.json()).then((data) => {
+      bank = data.questions; cats = data.categories;
+      const wanted = decodeURIComponent((location.hash || "").slice(1));
+      if (cats[wanted]) cfg.topics.add(wanted); else Object.keys(cats).forEach((c) => cfg.topics.add(c));
+      renderSetup();
+    }).catch(() => { box.innerHTML = ""; box.append(h("p", {}, "The question bank couldn't be loaded. Please refresh.")); });
+
+    const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
+    const stopMic = () => { try { if (recog) recog.stop(); } catch (e) { /* ignore */ } recog = null; };
+
+    function chipGroup(options, isOn, onToggle) {
+      return h("div", { class: "aiqa-chips" }, options.map(([val, label]) => {
+        const b = h("button", { class: "aiqa-chip" + (isOn(val) ? " on" : ""), type: "button" }, label);
+        b.addEventListener("click", () => { onToggle(val); renderSetup(); });
+        return b;
+      }));
+    }
+
+    function renderSetup() {
+      stopTimer(); stopMic();
+      box.innerHTML = "";
+      const history = store.get("sim_history", []);
+      const avail = bank.filter((q) => cfg.topics.has(q.cat) && (cfg.level === "all" || q.level === cfg.level)).length;
+      box.append(
+        h("div", { class: "aiqa-sim-hero" },
+          h("div", { class: "aiqa-sim-avatar", "aria-hidden": "true" }, "🎙️"),
+          h("div", {}, h("strong", {}, "Your interviewer is ready."),
+            h("div", { class: "aiqa-muted" }, "Answer in writing or out loud. Then compare your answer with the key points a hiring panel listens for. Everything stays in your browser."))),
+        h("div", { class: "aiqa-sim-setup" },
+          h("label", { class: "aiqa-sim-label" }, "Round"),
+          chipGroup([["quick", "⚡ Quick round · 5"], ["full", "🎯 Full mock · 10"], ["drill", "🔁 Drill · all in topic"]], (v) => cfg.mode === v, (v) => { cfg.mode = v; }),
+          h("label", { class: "aiqa-sim-label" }, "Level"),
+          chipGroup([["all", "Mixed"], ["core", "Core / mid-level"], ["senior", "Senior"]], (v) => cfg.level === v, (v) => { cfg.level = v; }),
+          h("label", { class: "aiqa-sim-label" }, "Topics ", h("button", { class: "aiqa-linkbtn", type: "button", onclick: () => { const all = cfg.topics.size === Object.keys(cats).length; cfg.topics = new Set(all ? [] : Object.keys(cats)); renderSetup(); } }, cfg.topics.size === Object.keys(cats).length ? "clear all" : "select all")),
+          chipGroup(Object.entries(cats), (v) => cfg.topics.has(v), (v) => { cfg.topics.has(v) ? cfg.topics.delete(v) : cfg.topics.add(v); }),
+          h("label", { class: "aiqa-sim-toggle" }, (() => { const c = h("input", { type: "checkbox" }); c.checked = cfg.timer; c.addEventListener("change", () => { cfg.timer = c.checked; }); return c; })(), " Interview timer (like the real thing)"),
+          h("div", { class: "aiqa-sim-start" },
+            h("button", { class: "md-button md-button--primary", type: "button", disabled: avail ? null : "true", onclick: start }, "▶ Start interview"),
+            h("span", { class: "aiqa-muted" }, avail + " questions match your choices"))),
+        history.length ? h("div", { class: "aiqa-sim-history" }, h("strong", {}, "Your recent rounds"),
+          h("ul", {}, history.slice(0, 5).map((s) => h("li", {}, s.date + " · " + s.n + " questions · ", h("b", {}, s.score + "%"), s.weak ? "  ·  weakest: " + s.weak : "")))) : null);
+    }
+
+    function start() {
+      let pool = bank.filter((q) => cfg.topics.has(q.cat) && (cfg.level === "all" || q.level === cfg.level));
+      const seen = store.get("sim_seen", {});
+      pool = shuffle(pool).sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
+      const n = cfg.mode === "quick" ? 5 : cfg.mode === "full" ? 10 : pool.length;
+      queue = shuffle(pool.slice(0, n)); idx = 0; results = [];
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      stopTimer(); stopMic();
+      const q = queue[idx];
+      box.innerHTML = "";
+      const answer = h("textarea", { class: "aiqa-sim-answer", rows: "7", placeholder: "Type your answer as you'd say it in the interview…" });
+      const timerEl = h("div", { class: "aiqa-sim-timer" }, h("span", {}, "--:--"));
+      let left = q.time;
+      const fmt = (s) => Math.floor(Math.abs(s) / 60) + ":" + String(Math.abs(s) % 60).padStart(2, "0");
+      if (cfg.timer) {
+        const tick = () => {
+          left--;
+          timerEl.firstChild.textContent = (left < 0 ? "+" : "") + fmt(left);
+          timerEl.style.setProperty("--p", Math.max(0, left / q.time));
+          timerEl.classList.toggle("low", left <= 20 && left >= 0);
+          timerEl.classList.toggle("over", left < 0);
+        };
+        timerEl.firstChild.textContent = fmt(left); timerEl.style.setProperty("--p", 1);
+        timerId = setInterval(tick, 1000);
+      } else timerEl.style.display = "none";
+
+      const hint = h("div", { class: "aiqa-note", style: "display:none" }, "💡 Structure: " + STRUCTURE[q.type]);
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      let mic = null;
+      if (SR) {
+        mic = h("button", { class: "md-button aiqa-small", type: "button" }, "🎤 Answer out loud");
+        mic.addEventListener("click", () => {
+          if (recog) { stopMic(); mic.textContent = "🎤 Answer out loud"; mic.classList.remove("rec"); return; }
+          recog = new SR(); recog.lang = "en-US"; recog.continuous = true; recog.interimResults = false;
+          const base = answer.value ? answer.value + " " : "";
+          let said = "";
+          recog.onresult = (e) => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) said += e.results[i][0].transcript + " "; answer.value = base + said; };
+          recog.onend = () => { mic.textContent = "🎤 Answer out loud"; mic.classList.remove("rec"); recog = null; };
+          try { recog.start(); mic.textContent = "⏹ Stop recording"; mic.classList.add("rec"); } catch (e) { recog = null; }
+        });
+      }
+      box.append(
+        h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Question " + (idx + 1) + " / " + queue.length),
+          h("span", { class: "aiqa-qprogress" }, h("i", { style: "width:" + (idx / queue.length) * 100 + "%" })), timerEl),
+        h("div", { class: "aiqa-sim-qcard" },
+          h("div", { class: "aiqa-sim-tags" }, h("span", { class: "aiqa-badge" }, cats[q.cat]), h("span", { class: "aiqa-badge" }, q.type), h("span", { class: "aiqa-badge" }, q.level === "senior" ? "Senior" : "Core")),
+          h("div", { class: "aiqa-sim-q" }, q.q)),
+        answer, hint,
+        h("div", { class: "aiqa-sim-actions" },
+          h("button", { class: "md-button md-button--primary", type: "button", onclick: () => renderReview(q, answer.value) }, "Review my answer →"),
+          mic,
+          h("button", { class: "md-button aiqa-small", type: "button", onclick: () => { hint.style.display = hint.style.display === "none" ? "block" : "none"; } }, "💡 Hint"),
+          h("button", { class: "aiqa-linkbtn", type: "button", onclick: () => { results.push({ q, got: 0, total: q.points.length, skipped: true, answer: "" }); next(); } }, "Skip")),
+        mic ? h("p", { class: "aiqa-muted" }, "Voice uses your browser's built-in speech recognition.") : null);
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+      answer.focus({ preventScroll: true });
+    }
+
+    function renderReview(q, text) {
+      stopTimer(); stopMic();
+      const lower = (text || "").toLowerCase();
+      const ticks = q.points.map((p) => p.kw.some((k) => lower.includes(k.toLowerCase())));
+      box.innerHTML = "";
+      const scoreEl = h("span", { class: "aiqa-sim-score" });
+      const upd = () => { const g = ticks.filter(Boolean).length; scoreEl.textContent = g + " / " + q.points.length + " key points"; };
+      const list = h("ul", { class: "aiqa-sim-points" }, q.points.map((p, i) => {
+        const cb = h("input", { type: "checkbox" }); cb.checked = ticks[i];
+        cb.addEventListener("change", () => { ticks[i] = cb.checked; li.classList.toggle("hit", cb.checked); upd(); });
+        const li = h("li", { class: ticks[i] ? "hit" : "" }, h("label", {}, cb, h("span", {}, p.t), ticks[i] ? h("em", { class: "auto" }, "found in your answer") : null));
+        return li;
+      }));
+      upd();
+      box.append(
+        h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Review · question " + (idx + 1) + " / " + queue.length), scoreEl),
+        h("div", { class: "aiqa-sim-q small" }, q.q),
+        text ? h("details", { class: "aiqa-sim-yours" }, h("summary", {}, "Your answer"), h("p", {}, text)) : null,
+        h("h4", {}, "What the panel listens for"),
+        h("p", { class: "aiqa-muted" }, "Points that looked present in your answer are pre-ticked. Adjust honestly: tick what you really covered."),
+        list,
+        h("div", { class: "aiqa-sim-model" }, h("h4", {}, "A strong answer outline"), h("p", {}, q.outline)),
+        q.followups.length ? h("div", { class: "aiqa-sim-follow" }, h("h4", {}, "🗣️ They might follow up with"), h("ul", {}, q.followups.map((f) => h("li", {}, f)))) : null,
+        q.pitfalls.length ? h("div", { class: "aiqa-sim-pit" }, h("h4", {}, "⚠️ Avoid"), h("ul", {}, q.pitfalls.map((f) => h("li", {}, f)))) : null,
+        h("div", { class: "aiqa-sim-refs" }, h("strong", {}, "Learn more: "), h("a", { href: siteUrl(q.module) }, "the related module"),
+          q.refs.map((r) => h("span", {}, " · ", h("a", { href: r.url, target: "_blank", rel: "noopener" }, r.title)))),
+        h("div", { class: "aiqa-sim-actions" },
+          h("button", { class: "md-button md-button--primary", type: "button", onclick: () => { results.push({ q, got: ticks.filter(Boolean).length, total: q.points.length, answer: text }); next(); } }, idx + 1 < queue.length ? "Next question →" : "See my scorecard →")));
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function next() {
+      const seen = store.get("sim_seen", {}); const q = queue[idx]; seen[q.id] = (seen[q.id] || 0) + 1; store.set("sim_seen", seen);
+      idx++;
+      if (idx < queue.length) renderQuestion(); else renderSummary();
+    }
+
+    function renderSummary() {
+      stopTimer(); stopMic();
+      const got = results.reduce((a, r) => a + r.got, 0), total = results.reduce((a, r) => a + r.total, 0);
+      const pctScore = total ? Math.round((got / total) * 100) : 0;
+      const byCat = {};
+      results.forEach((r) => { const c = r.q.cat; byCat[c] = byCat[c] || { got: 0, total: 0, module: r.q.module }; byCat[c].got += r.got; byCat[c].total += r.total; });
+      const ranked = Object.entries(byCat).sort((a, b) => a[1].got / a[1].total - b[1].got / b[1].total);
+      const weak = ranked.filter(([, v]) => v.got / v.total < 0.7);
+      const verdict = pctScore >= 80 ? "Interview-ready on these topics. 🎉" : pctScore >= 60 ? "Solid base. Polish the weaker topics below." : "Good practice round. Study the topics below, then try again.";
+      const history = store.get("sim_history", []);
+      history.unshift({ date: new Date().toISOString().slice(0, 10), n: results.length, score: pctScore, weak: weak.length ? cats[weak[0][0]] : "" });
+      store.set("sim_history", history.slice(0, 20));
+      addXP(results.filter((r) => !r.skipped).length * 10, "mock interview");
+      if (pctScore >= 80) confetti(110);
+      const transcript = results.map((r, i) => (i + 1) + ". " + r.q.q + "\n\nYour answer:\n" + (r.answer || "(skipped)") + "\n\nKey points covered: " + r.got + "/" + r.total + "\n\nStrong answer outline:\n" + r.q.outline + "\n").join("\n------------------------------\n\n");
+      box.innerHTML = "";
+      box.append(
+        h("div", { class: "aiqa-result" }, h("div", { class: "big" }, pctScore + "%"), h("div", { class: "aiqa-muted" }, "of key points covered across " + results.length + " questions")),
+        h("p", { style: "text-align:center" }, verdict),
+        h("h4", {}, "By topic"),
+        h("div", {}, ranked.map(([c, v]) => bar(cats[c], v.got / v.total, v.got / v.total >= 0.8 ? "good" : v.got / v.total >= 0.6 ? "warn" : "bad"))),
+        weak.length ? h("div", { class: "aiqa-note" }, h("strong", {}, "Study next: "), weak.slice(0, 3).map(([c, v], i) => h("span", {}, i ? " · " : "", h("a", { href: siteUrl(v.module) }, cats[c])))) : null,
+        h("div", { class: "aiqa-sim-actions", style: "justify-content:center" },
+          weak.length ? h("button", { class: "md-button md-button--primary", type: "button", onclick: () => { cfg.topics = new Set(weak.map(([c]) => c)); cfg.mode = "drill"; start(); } }, "🔁 Drill my weak topics") : null,
+          h("button", { class: "md-button", type: "button", onclick: renderSetup }, "New round"),
+          h("button", { class: "md-button", type: "button", onclick: () => {
+            const a = h("a", { href: URL.createObjectURL(new Blob([transcript], { type: "text/plain" })), download: "ai-qa-mock-interview.txt" }); document.body.append(a); a.click(); a.remove();
+          } }, "⬇ Download my answers")));
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  /* ---------- skills self-check ---------- */
+  const SKILLS = [
+    ["LLM basics: prompts, tokens, context, RAG, tools", "start/what-is-ai-qa/", "fundamentals"],
+    ["Reading traces & error analysis", "learn/02-error-analysis/", "error-analysis"],
+    ["Writing rubrics & measuring agreement", "learn/03-rubrics-and-agreement/", "error-analysis"],
+    ["Designing eval datasets & suites", "learn/04-eval-suites-and-metrics/", "design"],
+    ["Metrics & basic statistics (pass^k, intervals, McNemar)", "learn/04-eval-suites-and-metrics/", "metrics"],
+    ["Building & validating LLM judges", "learn/06-llm-judges/", "judges"],
+    ["Testing RAG (retrieval + groundedness)", "learn/05-rag-evaluation/", "rag"],
+    ["Testing agents & multi-turn conversations", "learn/07-agents-and-multi-turn/", "agents"],
+    ["Evals in CI & production monitoring", "learn/08-production-and-ci/", "production"],
+    ["Prompt injection & red-teaming", "learn/09-red-teaming-and-safety/", "security"],
+    ["AI regulation & governance", "learn/10-regulation-and-governance/", "governance"],
+    ["Python for evals (pytest, notebooks, data)", "toolbox/templates/", "fundamentals"]
+  ];
+  const LEVEL_LABELS = ["New to me", "Know the idea", "Have done it", "Could teach it"];
+  function mountSkills(root) {
+    const render = () => {
+      const r = store.get("skills", {});
+      root.innerHTML = "";
+      const rated = SKILLS.filter((s, i) => r[i] !== undefined).length;
+      const sum = SKILLS.reduce((a, s, i) => a + (r[i] || 0), 0);
+      const pctR = sum / (SKILLS.length * 3);
+      const gaps = SKILLS.map((s, i) => [s, i, r[i] === undefined ? -1 : r[i]]).filter(([, , v]) => v >= 0 && v < 2).sort((a, b) => a[2] - b[2]).slice(0, 3);
+      root.append(h("div", { class: "aiqa-card" },
+        h("div", { class: "aiqa-skill-list" }, SKILLS.map(([name], i) => h("div", { class: "aiqa-skill" },
+          h("span", { class: "aiqa-skill-name" }, name),
+          h("span", { class: "aiqa-seg" }, LEVEL_LABELS.map((lab, v) => h("button", {
+            type: "button", class: r[i] === v ? "on l" + v : "", title: lab,
+            onclick: () => { const s = store.get("skills", {}); s[i] = v; store.set("skills", s); render(); }
+          }, lab)))))),
+        h("div", { class: "aiqa-skill-result" },
+          rated < SKILLS.length ? h("p", { class: "aiqa-muted" }, "Rate all " + SKILLS.length + " skills to see your plan (" + rated + " done).") :
+            h("div", {},
+              bar("AI QA readiness", pctR, pctR >= 0.66 ? "good" : pctR >= 0.4 ? "warn" : "bad"),
+              h("p", {}, pctR >= 0.66 ? "You're in good shape for AI QA interviews. Run full mock interviews and build a portfolio project." : pctR >= 0.4 ? "A solid foundation. Close the gaps below, then practise with the interview simulator." : "Great time to start! Follow the learning path in order; the first three modules give the biggest jump."),
+              gaps.length ? h("div", {}, h("h4", {}, "Your next 3 steps"),
+                h("ol", {}, gaps.map(([[name, path, cat]]) => h("li", {}, h("a", { href: siteUrl(path) }, name), "  ·  ", h("a", { href: siteUrl("career/interview-simulator/") + "#" + cat, class: "aiqa-muted" }, "practise in the simulator"))))) : null,
+              h("button", { class: "aiqa-linkbtn", type: "button", onclick: () => { store.set("skills", {}); render(); } }, "Reset ratings")))));
+    };
+    render();
+  }
+
+  /* ---------- flashcards (Leitner boxes) ---------- */
+  function mountFlashcards(root) {
+    const cards = readJSON(root);
+    if (!cards) return;
+    const boxes = () => store.get("cards", {});
+    const box = h("div", {});
+    root.append(box);
+    const pick = () => {
+      const b = boxes();
+      const sorted = shuffle(cards.map((c, i) => [c, i])).sort((x, y) => (b[x[1]] || 1) - (b[y[1]] || 1));
+      return sorted[0];
+    };
+    let current = pick(), flipped = false;
+    const render = () => {
+      const b = boxes();
+      const counts = [1, 2, 3].map((n) => cards.filter((c, i) => (b[i] || 1) === n).length);
+      box.innerHTML = "";
+      const [c, i] = current;
+      const card = h("div", { class: "aiqa-flip" + (flipped ? " flipped" : ""), tabindex: "0", role: "button", "aria-label": "Flip card" },
+        h("div", { class: "face front" }, h("span", { class: "aiqa-muted" }, c.tag || "Concept"), h("div", { class: "term" }, c.front), h("span", { class: "aiqa-muted" }, "Tap to reveal")),
+        h("div", { class: "face back" }, h("div", {}, c.back)));
+      const flip = () => { flipped = !flipped; card.classList.toggle("flipped", flipped); };
+      card.addEventListener("click", flip);
+      card.addEventListener("keydown", (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } });
+      const answer = (known) => {
+        const s = boxes(); s[i] = known ? Math.min(3, (s[i] || 1) + 1) : 1; store.set("cards", s);
+        if (known && s[i] === 3 && !store.get("card_xp_" + i, false)) { store.set("card_xp_" + i, true); addXP(2, "card mastered"); }
+        current = pick(); flipped = false; render();
+      };
+      box.append(
+        h("div", { class: "aiqa-quiz-head" }, h("span", {}, "📦 Learning " + counts[0]), h("span", {}, "🔁 Reviewing " + counts[1]), h("span", {}, "✅ Mastered " + counts[2])),
+        card,
+        h("div", { class: "aiqa-sim-actions", style: "justify-content:center" },
+          h("button", { class: "md-button", type: "button", onclick: () => answer(false) }, "↺ Again"),
+          h("button", { class: "md-button md-button--primary", type: "button", onclick: () => answer(true) }, "✓ I knew it")),
+        h("p", { class: "aiqa-muted", style: "text-align:center" }, "Cards you know move up a box and come back less often."));
+    };
+    render();
+  }
+
   /* ---------- mount everything ---------- */
   const MOUNTS = {
     progress: renderProgress, lessonbar: renderLessonbar, complete: mountComplete, quiz: mountQuiz, spot: mountSpot,
     nondeterminism: mountNondeterminism, passk: mountPassK, kappa: mountKappa, judge: mountJudge,
-    mcnemar: mountMcNemar, retrieval: mountRetrieval, evalpicker: mountEvalPicker, news: mountNews
+    mcnemar: mountMcNemar, simulator: mountSimulator, skills: mountSkills, flashcards: mountFlashcards, retrieval: mountRetrieval, evalpicker: mountEvalPicker, news: mountNews
   };
   function decorateTiles() {
     const done = store.get("done", {});

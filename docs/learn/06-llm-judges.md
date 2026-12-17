@@ -121,7 +121,7 @@ Example: the judge passes 85% of production answers, TPR = 0.95, TNR = 0.80 → 
 
 <div data-widget="complete" data-module="m6"></div>
 
-## Go deeper
+## References & further reading
 
 - [Evaluating the Effectiveness of LLM-Evaluators](https://eugeneyan.com/writing/llm-evaluators/) - Eugene Yan
 - [Creating an LLM-as-a-Judge That Drives Business Results](https://hamel.dev/blog/posts/llm-judge/) - Hamel Husain

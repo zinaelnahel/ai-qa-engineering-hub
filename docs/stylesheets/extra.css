@@ -411,3 +411,81 @@
 }
 .aiqa-sister > div { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: .35rem; }
 .aiqa-sister strong { font-family: var(--aiqa-display); font-size: 1rem; }
+
+/* =========================================================
+   CAREER TRACK
+   ========================================================= */
+.aiqa-chips { display: flex; flex-wrap: wrap; gap: .1rem; margin: .2rem 0 .6rem; }
+.aiqa-chip.on { background: var(--aiqa-violet); color: #042f2e; border-color: var(--aiqa-violet); }
+.aiqa-linkbtn { background: none; border: 0; padding: 0 .2rem; font: inherit; font-size: .74rem; color: var(--md-typeset-a-color); cursor: pointer; text-decoration: underline; }
+.aiqa-sim { position: relative; padding: 1.3rem 1.4rem; border-radius: var(--aiqa-radius); background: var(--aiqa-surface); border: 1px solid var(--aiqa-border); box-shadow: 0 20px 50px -35px var(--aiqa-glow); }
+.aiqa-sim::before { content: ""; position: absolute; left: 1.4rem; right: 1.4rem; top: -1px; height: 2px; border-radius: 2px; background: var(--aiqa-grad); }
+.aiqa-sim-hero { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.aiqa-sim-avatar { flex: none; width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; font-size: 1.6rem; background: var(--aiqa-grad); box-shadow: 0 8px 24px var(--aiqa-glow); }
+.aiqa-sim-label { display: block; margin-top: .6rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--aiqa-text-soft); }
+.aiqa-sim-toggle { display: flex; align-items: center; gap: .4rem; font-size: .8rem; margin: .4rem 0 .2rem; }
+.aiqa-sim-start { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: .8rem; }
+.aiqa-sim-start button[disabled] { opacity: .45; pointer-events: none; }
+.aiqa-sim-history { margin-top: 1.2rem; padding-top: .8rem; border-top: 1px dashed var(--aiqa-border); font-size: .8rem; }
+.aiqa-sim-qcard { padding: 1.1rem 1.2rem; border-radius: 16px; background: var(--aiqa-surface-2); border: 1px solid var(--aiqa-border); margin-bottom: .8rem; }
+.aiqa-sim-tags { display: flex; gap: .35rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.aiqa-sim-q { font-family: var(--aiqa-display); font-size: 1.18rem; font-weight: 600; line-height: 1.4; }
+.aiqa-sim-q.small { font-size: .98rem; margin: .4rem 0 .6rem; }
+.aiqa-sim-answer { width: 100%; padding: .8rem .9rem; border-radius: 14px; font: inherit; font-size: .85rem; line-height: 1.55; resize: vertical; border: 1px solid var(--aiqa-border); background: var(--md-default-bg-color); color: inherit; }
+.aiqa-sim-answer:focus { outline: none; border-color: var(--aiqa-violet); box-shadow: 0 0 0 3px rgba(20, 184, 166, .22); }
+.aiqa-sim-actions { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-top: .8rem; }
+.md-typeset .aiqa-sim-actions .md-button { margin: 0; }
+.md-button.rec { border-color: var(--aiqa-bad) !important; color: var(--aiqa-bad) !important; animation: aiqa-pulse-red 1.4s infinite; }
+@keyframes aiqa-pulse-red { 50% { box-shadow: 0 0 0 6px rgba(239, 68, 68, .15); } }
+.aiqa-sim-timer { --p: 1; flex: none; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--aiqa-violet) calc(var(--p) * 360deg), var(--md-default-fg-color--lightest) 0); transition: background .3s; }
+.aiqa-sim-timer span { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--md-default-bg-color); font-family: var(--aiqa-display); font-weight: 700; font-size: .72rem; color: var(--md-default-fg-color); }
+.aiqa-sim-timer.low { background: conic-gradient(var(--aiqa-warn) calc(var(--p) * 360deg), var(--md-default-fg-color--lightest) 0); }
+.aiqa-sim-timer.over span { color: var(--aiqa-bad); }
+.aiqa-sim-timer.over { background: var(--aiqa-bad); animation: aiqa-pulse-red 1.4s infinite; }
+.aiqa-sim-score { font-family: var(--aiqa-display); font-weight: 700; color: var(--aiqa-violet); }
+.md-typeset ul.aiqa-sim-points { list-style: none; padding: 0 !important; margin: .4rem 0 1rem !important; }
+.md-typeset ul.aiqa-sim-points li { list-style: none; margin: 0 0 .45rem !important; padding: .6rem .8rem; border-radius: 12px; border: 1px solid var(--aiqa-border); background: var(--md-default-bg-color); transition: border-color .15s, background .15s; }
+.aiqa-sim-points li.hit { border-color: rgba(16, 185, 129, .5); background: rgba(16, 185, 129, .08); }
+.aiqa-sim-points label { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; font-size: .82rem; }
+.aiqa-sim-points input { margin-top: .2rem; accent-color: var(--aiqa-good); width: 16px; height: 16px; flex: none; }
+.aiqa-sim-points em.auto { margin-left: auto; flex: none; font-style: normal; font-size: .62rem; font-weight: 700; padding: .1rem .5rem; border-radius: 999px; background: rgba(16, 185, 129, .15); color: var(--aiqa-good); white-space: nowrap; }
+.aiqa-sim-model, .aiqa-sim-follow, .aiqa-sim-pit { padding: .8rem 1rem; border-radius: 14px; margin: .6rem 0; border: 1px solid var(--aiqa-border); }
+.aiqa-sim-model { background: var(--aiqa-surface-2); }
+.aiqa-sim-follow { background: rgba(34, 211, 238, .06); }
+.aiqa-sim-pit { background: rgba(245, 158, 11, .07); }
+.md-typeset .aiqa-sim h4 { margin: .2rem 0 .4rem; font-family: var(--aiqa-display); font-size: .9rem; }
+.aiqa-sim-model p, .aiqa-sim-follow ul, .aiqa-sim-pit ul { margin: 0 !important; font-size: .82rem; }
+.aiqa-sim-refs { font-size: .76rem; margin-top: .6rem; }
+.aiqa-sim-yours summary { cursor: pointer; font-size: .78rem; color: var(--aiqa-text-soft); }
+.aiqa-sim-yours p { font-size: .82rem; white-space: pre-wrap; }
+
+.aiqa-skill-list { display: flex; flex-direction: column; gap: .5rem; }
+.aiqa-skill { display: grid; grid-template-columns: 1fr auto; gap: .8rem; align-items: center; padding: .45rem 0; border-bottom: 1px dashed var(--aiqa-border); }
+.aiqa-skill-name { font-size: .82rem; font-weight: 600; }
+.aiqa-seg { display: inline-flex; border: 1px solid var(--aiqa-border); border-radius: 999px; overflow: hidden; }
+.aiqa-seg button { border: 0; background: transparent; color: var(--aiqa-text-soft); font: inherit; font-size: .66rem; font-weight: 600; padding: .3rem .6rem; cursor: pointer; transition: background .15s; }
+.aiqa-seg button + button { border-left: 1px solid var(--aiqa-border); }
+.aiqa-seg button:hover { background: var(--aiqa-surface-2); }
+.aiqa-seg button.on.l0 { background: rgba(239, 68, 68, .18); color: var(--aiqa-bad); }
+.aiqa-seg button.on.l1 { background: rgba(245, 158, 11, .2); color: #b45309; }
+.aiqa-seg button.on.l2 { background: rgba(20, 184, 166, .2); color: #0f766e; }
+.aiqa-seg button.on.l3 { background: rgba(16, 185, 129, .25); color: #047857; }
+[data-md-color-scheme="slate"] .aiqa-seg button.on.l1 { color: #fcd34d; }
+[data-md-color-scheme="slate"] .aiqa-seg button.on.l2 { color: #5eead4; }
+[data-md-color-scheme="slate"] .aiqa-seg button.on.l3 { color: #6ee7b7; }
+.aiqa-skill-result { margin-top: 1rem; }
+@media (max-width: 760px) { .aiqa-skill { grid-template-columns: 1fr; gap: .3rem; } .aiqa-seg button { padding: .3rem .45rem; } }
+
+.aiqa-flip { position: relative; height: 240px; perspective: 1200px; cursor: pointer; margin: .6rem auto; max-width: 560px; outline: none; }
+.aiqa-flip .face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; text-align: center;
+  padding: 1.4rem; border-radius: 20px; backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: transform .55s cubic-bezier(.2, .8, .2, 1);
+  border: 1px solid var(--aiqa-border); box-shadow: 0 20px 50px -30px var(--aiqa-glow); }
+.aiqa-flip .front { background: var(--aiqa-surface-2); }
+.aiqa-flip .back { background: var(--aiqa-surface); transform: rotateY(180deg); font-size: .9rem; line-height: 1.55; }
+.aiqa-flip.flipped .front { transform: rotateY(-180deg); }
+.aiqa-flip.flipped .back { transform: rotateY(0); }
+.aiqa-flip .term { font-family: var(--aiqa-display); font-size: 1.5rem; font-weight: 700; }
+.aiqa-flip:focus-visible .face { box-shadow: 0 0 0 3px rgba(20, 184, 166, .5); }
+
+.aiqa-sim { scroll-margin-top: 5.5rem; }

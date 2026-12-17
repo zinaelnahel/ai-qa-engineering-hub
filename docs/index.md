@@ -3,19 +3,19 @@ hide:
   - navigation
   - toc
 title: Learn to test AI like a pro
-description: The free, hands-on AI testing course for QA engineers. LLM evals, judges, RAG and agent testing and red-teaming, with games, live calculators and daily news. No sign-up.
+description: "Free, hands-on learning material for QA engineers moving into AI QA. LLM evals, judges, RAG and agent testing, red-teaming and interview prep, with references to the original research. No sign-up."
 ---
 
 <div class="aiqa-hero">
   <div>
-    <span class="aiqa-kicker"><span class="dot"></span> Free · no sign-up · updated daily</span>
+    <span class="aiqa-kicker"><span class="dot"></span> For QA engineers moving into AI QA</span>
     <h1>Learn to <span class="grad">test AI</span><br>like a pro</h1>
-    <p class="aiqa-lead">The free, hands-on AI testing course for QA engineers.</p>
+    <p class="aiqa-lead">Free, hands-on learning material for QA engineers moving into AI QA. Every topic links to its sources.</p>
     <p>AI apps fail in ways normal software never does: confident wrong answers, invented policies, agents that "complete" tasks they never did. Learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons.</p>
     <p>
       <a class="md-button md-button--primary" data-continue href="start/">🚀 Start learning</a>
       <a class="md-button" href="play/spot-the-failure/">🎮 Play a game</a>
-      <a class="md-button" href="news/">📰 Today's news</a>
+      <a class="md-button" href="career/interview-simulator/">🎙️ Mock interview</a>
     </p>
   </div>
   <div class="aiqa-term" aria-label="Example eval run">
@@ -37,7 +37,7 @@ description: The free, hands-on AI testing course for QA engineers. LLM evals, j
 <div class="aiqa-stats">
   <div class="aiqa-stat-card"><b>10</b><span>hands-on modules</span></div>
   <div class="aiqa-stat-card"><b>8</b><span>live calculators & simulators</span></div>
-  <div class="aiqa-stat-card"><b>60+</b><span>quiz & game challenges</span></div>
+  <div class="aiqa-stat-card"><b>100+</b><span>quiz, game & interview questions</span></div>
   <div class="aiqa-stat-card"><b>Daily</b><span>news from trusted sources</span></div>
 </div>
 
@@ -54,6 +54,15 @@ description: The free, hands-on AI testing course for QA engineers. LLM evals, j
   <a class="aiqa-tile" data-module="m8" href="learn/08-production-and-ci/"><span class="num">08</span><span class="emoji-big">🚦</span><strong>Production & CI</strong><span class="aiqa-muted">Gates, tracing, sampling, monitoring</span><span class="aiqa-tile-meta"><span class="chip">⏱ 35 min</span><span class="chip">Intermediate</span></span></a>
   <a class="aiqa-tile" data-module="m9" href="learn/09-red-teaming-and-safety/"><span class="num">09</span><span class="emoji-big">🛡️</span><strong>Red-teaming & safety</strong><span class="aiqa-muted">Prompt injection, jailbreaks, guardrails</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Advanced</span></span></a>
   <a class="aiqa-tile" data-module="m10" href="learn/10-regulation-and-governance/"><span class="num">10</span><span class="emoji-big">🏛️</span><strong>Regulation & governance</strong><span class="aiqa-muted">EU AI Act, NIST AI RMF, ISO/IEC 42001</span><span class="aiqa-tile-meta"><span class="chip">⏱ 30 min</span><span class="chip">Beginner</span></span></a>
+</div>
+
+## Getting ready for an AI QA job?
+
+<div class="aiqa-cards">
+  <a class="aiqa-tile" href="career/interview-simulator/"><span class="emoji-big">🎙️</span><strong>Mock interview simulator</strong><span class="aiqa-muted">Realistic AI QA questions with a timer, voice answers and a scorecard</span></a>
+  <a class="aiqa-tile" href="career/skills-check/"><span class="emoji-big">🧭</span><strong>Skills self-check</strong><span class="aiqa-muted">Find your gaps and get your next 3 steps</span></a>
+  <a class="aiqa-tile" href="career/roadmap/"><span class="emoji-big">🗺️</span><strong>QA → AI QA in 90 days</strong><span class="aiqa-muted">Roles, keywords and a week-by-week plan</span></a>
+  <a class="aiqa-tile" href="career/translate-your-experience/"><span class="emoji-big">🔁</span><strong>Translate your experience</strong><span class="aiqa-muted">CV bullets, headline and the "no AI experience" question</span></a>
 </div>
 
 ## The eval loop in one picture

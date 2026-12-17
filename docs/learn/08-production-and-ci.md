@@ -102,7 +102,7 @@ Then estimate production failure rates with judge correction (module 6), and tra
 
 <div data-widget="complete" data-module="m8"></div>
 
-## Go deeper
+## References & further reading
 
 - [OpenTelemetry GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)
 - [Langfuse docs](https://langfuse.com/docs) · [Arize Phoenix docs](https://arize.com/docs/phoenix)

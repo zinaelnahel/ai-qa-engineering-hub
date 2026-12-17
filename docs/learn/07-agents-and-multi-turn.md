@@ -105,7 +105,7 @@ The [Spot the failure game](../play/spot-the-failure.md) includes agent traces w
 
 <div data-widget="complete" data-module="m7"></div>
 
-## Go deeper
+## References & further reading
 
 - [τ-bench: tool-agent-user interaction benchmark](https://arxiv.org/abs/2406.12045)
 - [Why Do Multi-Agent LLM Systems Fail? (MAST)](https://arxiv.org/abs/2503.13657)

@@ -1,4 +1,6 @@
-# 🎤 Interview questions
+# 📋 Interview question guide
+
+Read strong answer outlines here, then **practise them under pressure in the [mock interview simulator](interview-simulator.md)** (37 questions, timer, voice and scorecard).
 
 Click a question to see a strong answer outline.
 

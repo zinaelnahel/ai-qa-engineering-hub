@@ -86,7 +86,7 @@ An answer depends on the prompt, the retrieved documents, the model version, too
 
 <div data-widget="complete" data-module="m1"></div>
 
-## Go deeper
+## References & further reading
 
 - [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) - Thinking Machines Lab
 - [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) - Hamel Husain

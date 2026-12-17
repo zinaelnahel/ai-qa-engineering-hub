@@ -95,7 +95,7 @@ No single fix stops prompt injection. Layer them:
 
 <div data-widget="complete" data-module="m9"></div>
 
-## Go deeper
+## References & further reading
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
 - [MITRE ATLAS](https://atlas.mitre.org/) - adversarial threat landscape for AI systems

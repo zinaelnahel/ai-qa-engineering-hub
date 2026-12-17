@@ -94,7 +94,7 @@ If retrieval fails, no prompt engineering will save the answer. Fix chunking, em
 
 <div data-widget="complete" data-module="m5"></div>
 
-## Go deeper
+## References & further reading
 
 - [Ragas documentation](https://docs.ragas.io/) - open-source RAG metrics
 - [Evaluating the Retrieval Component in LLM-Based QA](https://arxiv.org/abs/2406.06458)
