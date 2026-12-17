@@ -1,0 +1,25 @@
+{
+  "_comment": "Allowlisted feeds for the daily news update. always_include skips the relevance filter (used for eval-tool releases and eval-specific tag feeds).",
+  "sources": [
+    {"id": "arxiv-evals", "name": "arXiv", "kind": "arxiv", "category": "research",
+     "query": "abs:\"LLM evaluation\" OR abs:\"LLM-as-a-judge\" OR abs:\"evaluating large language models\" OR abs:\"hallucination detection\" OR abs:\"prompt injection\" OR abs:\"red teaming\" OR abs:\"agent evaluation\" OR abs:\"RAG evaluation\"",
+     "max_results": 40, "always_include": false},
+
+    {"id": "gh-deepeval", "name": "DeepEval", "kind": "feed", "category": "tools", "url": "https://github.com/confident-ai/deepeval/releases.atom", "always_include": true},
+    {"id": "gh-ragas", "name": "Ragas", "kind": "feed", "category": "tools", "url": "https://github.com/explodinggradients/ragas/releases.atom", "always_include": true},
+    {"id": "gh-promptfoo", "name": "promptfoo", "kind": "feed", "category": "tools", "url": "https://github.com/promptfoo/promptfoo/releases.atom", "always_include": true},
+    {"id": "gh-langfuse", "name": "Langfuse", "kind": "feed", "category": "tools", "url": "https://github.com/langfuse/langfuse/releases.atom", "always_include": true},
+    {"id": "gh-phoenix", "name": "Arize Phoenix", "kind": "feed", "category": "tools", "url": "https://github.com/Arize-ai/phoenix/releases.atom", "always_include": true},
+    {"id": "gh-inspect", "name": "Inspect AI", "kind": "feed", "category": "tools", "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases.atom", "always_include": true},
+    {"id": "gh-lm-eval", "name": "lm-evaluation-harness", "kind": "feed", "category": "tools", "url": "https://github.com/EleutherAI/lm-evaluation-harness/releases.atom", "always_include": true},
+    {"id": "gh-garak", "name": "garak", "kind": "feed", "category": "security", "url": "https://github.com/NVIDIA/garak/releases.atom", "always_include": true},
+
+    {"id": "hamel", "name": "Hamel Husain", "kind": "feed", "category": "blogs", "url": "https://hamel.dev/index.xml", "always_include": false},
+    {"id": "eugeneyan", "name": "Eugene Yan", "kind": "feed", "category": "blogs", "url": "https://eugeneyan.com/rss/", "always_include": false},
+    {"id": "simonw-evals", "name": "Simon Willison", "kind": "feed", "category": "blogs", "url": "https://simonwillison.net/tags/evals.atom", "always_include": true},
+    {"id": "simonw-injection", "name": "Simon Willison", "kind": "feed", "category": "security", "url": "https://simonwillison.net/tags/prompt-injection.atom", "always_include": true},
+    {"id": "chiphuyen", "name": "Chip Huyen", "kind": "feed", "category": "blogs", "url": "https://huyenchip.com/feed.xml", "always_include": false},
+    {"id": "lilianweng", "name": "Lilian Weng", "kind": "feed", "category": "blogs", "url": "https://lilianweng.github.io/index.xml", "always_include": false},
+    {"id": "huggingface", "name": "Hugging Face", "kind": "feed", "category": "blogs", "url": "https://huggingface.co/blog/feed.xml", "always_include": false}
+  ]
+}

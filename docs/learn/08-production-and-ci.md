@@ -1,0 +1,101 @@
+# 8 · Production & CI
+
+<div class="aiqa-tldr" markdown>
+**TL;DR** - Run fast evals on every pull request, bigger ones before releases, and monitor production with tracing and regular sampling. Every production failure you find becomes a new regression case. That's the flywheel.
+</div>
+
+## The flywheel
+
+```mermaid
+flowchart LR
+    PR[Pull request] --> CI[CI: smoke evals<br/>code checks, ~50 cases]
+    CI -->|pass| REL[Release candidate:<br/>full suite + judges]
+    REL -->|gates pass| PROD[Production]
+    PROD --> TRC[Tracing<br/>every request]
+    TRC --> SMP[Sample & review<br/>weekly]
+    SMP --> NEW[New failure modes<br/>& regression cases]
+    NEW --> CI
+    style CI fill:#2e7d32,color:#fff
+    style SMP fill:#ffc107,color:#311b92
+```
+
+## Quality gates
+
+| Stage | What runs | Speed | Example gate |
+|---|---|---|---|
+| Every PR | Code checks, schema checks, small golden set | Minutes | Safety rule violations = 0 |
+| Nightly / pre-release | Full golden + regression + adversarial sets, repeated runs, judges | Hours | Invented-facts ≤ 2%, pass^3 ≥ 85% on top intents |
+| Production | Guardrails, online checks, sampling | Real time | Alert if refusal rate doubles |
+
+Make gates **per failure mode**, and compare against the **current production baseline**, not a fixed number from months ago.
+
+## Pin everything
+
+A model provider can update a model behind the same name. Pin:
+
+- model version (dated snapshot), temperature and other parameters
+- prompt version (store prompts in git)
+- retrieval index version
+- judge prompt and judge model version
+
+Log these with every eval run, so you can explain *why* results changed.
+
+## Tracing
+
+Store every step of every request: input, retrieved chunks, tool calls, model, prompt version, latency, cost, output. Open-source and commercial tools (Langfuse, Arize Phoenix, LangSmith, Braintrust and others) do this, often via **OpenTelemetry**. Without traces you can't do error analysis.
+
+## Sampling production
+
+You can't read everything. Mix:
+
+- **Random sample** - unbiased view of quality.
+- **Targeted sample** - thumbs-down, long conversations, escalations, guardrail hits, high cost, new topics.
+- **Judge-flagged** - run validated judges on all traffic, read what they flag.
+
+Then estimate production failure rates with judge correction (module 6), and track them over time.
+
+## Things to monitor
+
+- Failure-mode rates (from judges), refusal rate, escalation rate
+- User feedback (thumbs, edits, re-asks)
+- Latency, cost per conversation, token usage
+- **Drift** - new kinds of questions your test set doesn't cover
+
+!!! warning "Common mistakes"
+    - Running the full expensive suite on every commit - teams start ignoring it.
+    - Gates that are never updated when the product changes.
+    - Logging only the final answer, not the full trace.
+    - Not turning production failures into regression cases.
+
+## Quiz
+
+<div data-widget="quiz" data-quiz="m8">
+<script type="application/json">
+[
+ {"q": "Which evals belong in a fast per-PR check?",
+  "options": ["Everything, every time", "Cheap code checks and a small golden set", "Only human review", "None"],
+  "answer": 1,
+  "why": "Fast checks keep feedback quick; heavy suites run nightly or pre-release."},
+ {"q": "Why pin the model version?",
+  "options": ["It's cheaper", "Providers can change model behaviour under the same name", "It's faster", "For marketing"],
+  "answer": 1,
+  "why": "Unpinned models make results unexplainable and unreproducible."},
+ {"q": "What should happen to a failure found in production?",
+  "options": ["Ignore it if rare", "Add it as a regression case", "Retrain the model", "Delete the trace"],
+  "answer": 1,
+  "why": "That's the flywheel - production teaches your test suite."},
+ {"q": "Why combine random and targeted sampling?",
+  "options": ["Random gives unbiased rates; targeted finds problems faster", "Targeted is required by law", "Random is free", "No reason"],
+  "answer": 0,
+  "why": "Each answers a different question - overall quality vs finding failures."}
+]
+</script>
+</div>
+
+<div data-widget="complete" data-module="m8"></div>
+
+## Go deeper
+
+- [OpenTelemetry GenAI semantic conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)
+- [Langfuse docs](https://langfuse.com/docs) · [Arize Phoenix docs](https://arize.com/docs/phoenix)
+- [promptfoo CI/CD guide](https://www.promptfoo.dev/docs/integrations/ci-cd/)

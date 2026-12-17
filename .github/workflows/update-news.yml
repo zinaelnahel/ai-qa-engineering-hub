@@ -1,0 +1,45 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day, 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Collect news from allowlisted feeds
+        run: python scripts/update_news.py
+
+      - name: Check the site still builds
+        run: |
+          pip install -r requirements.txt
+          mkdocs build --strict
+
+      - name: Commit and push if anything changed
+        run: |
+          if git diff --quiet -- data docs/news; then
+            echo "No new items today."
+            exit 0
+          fi
+          git config user.name "zinaelnahel"
+          git config user.email "76729930+zinaelnahel@users.noreply.github.com"
+          git add data/news.json docs/news
+          git commit -m "news: daily update $(date -u +%Y-%m-%d)"
+          git push

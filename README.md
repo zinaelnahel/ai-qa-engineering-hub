@@ -1,0 +1,50 @@
+# 🧪 AI QA Engineering Hub
+
+A free, interactive learning site about **testing and evaluating AI systems**: error analysis, rubrics, LLM judges, RAG and agent evals, CI gates, red-teaming and AI regulation. It updates itself every day with new research, tool releases and articles.
+
+**Live site:** https://ai-qa-engineering-hub.vercel.app/
+
+## What's inside
+
+- **10 learning modules**, each with a TL;DR, Mermaid diagrams, a running example (the *Pedal & Volt* e-bike support bot), common mistakes, a quiz and curated links.
+- **Interactive widgets** (vanilla JS, no tracking): non-determinism simulator, Cohen's kappa calculator, pass@k vs pass^k, McNemar test, LLM-judge TPR/TNR playground, retrieval metrics and an eval picker.
+- **Games**: *Spot the failure* (label 10 realistic traces) and a final quiz, with XP, levels and progress saved in your browser only.
+- **Toolbox**: tools map, copy-paste templates (rubric, judge prompt, pytest eval) and a glossary.
+- **Career**: interview questions and portfolio project ideas.
+- **Daily news**: research, tool releases and articles about AI quality, links only.
+
+## How the daily update works
+
+`.github/workflows/update-news.yml` runs every day at 06:17 UTC:
+
+1. `scripts/update_news.py` (Python standard library only) fetches the allowlisted feeds in `data/sources.json`: the arXiv API, GitHub release feeds of eval tools, and trusted blogs.
+2. Items are kept if they match AI-quality keywords (tool releases are always kept), de-duplicated by URL and title, and limited to the last year.
+3. It writes `data/news.json`, `docs/news/latest.json`, `docs/news/index.md` and `docs/news/archive.md`. Files are only rewritten when something changed, so there are no empty commits.
+4. The workflow builds the site with `mkdocs build --strict` and pushes. Vercel redeploys on the push.
+
+One failing feed never stops the others. To add a source, add an entry to `data/sources.json`.
+
+## Run locally
+
+```bash
+pip install -r requirements-dev.txt
+pytest -q                        # tests for the news updater
+python scripts/update_news.py    # fetch news (needs internet)
+mkdocs serve                     # http://127.0.0.1:8000
+```
+
+## Deploy
+
+The repo includes `vercel.json` (install requirements, `mkdocs build --strict`, serve `site/`). Import the repo in Vercel once; every push to `main` deploys.
+
+## Stack
+
+Python · MkDocs Material · Mermaid · MathJax · vanilla JavaScript · GitHub Actions · Vercel
+
+## Contributing
+
+Corrections and resource suggestions are welcome via issues or pull requests. Learning content is written by hand; news is collected automatically and only links to the original sources.
+
+## License
+
+Content © Zina El Nahel. Code under the MIT License.

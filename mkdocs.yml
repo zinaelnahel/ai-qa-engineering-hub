@@ -1,0 +1,137 @@
+site_name: AI QA Engineering Hub
+site_description: Learn how to test and evaluate AI systems - evals, LLM judges, RAG and agent testing, red-teaming and more, with interactive visuals and daily news.
+site_author: Zina El Nahel
+site_url: https://ai-qa-engineering-hub.vercel.app/
+repo_url: https://github.com/zinaelnahel/ai-qa-engineering-hub
+repo_name: ai-qa-engineering-hub
+edit_uri: edit/main/docs/
+copyright: Built by Zina El Nahel · Content CC BY 4.0 · News updates daily from trusted sources
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/flask-outline
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+    - content.tooltips
+    - toc.follow
+
+nav:
+  - Home: index.md
+  - Start here:
+      - start/index.md
+      - What is AI QA engineering?: start/what-is-ai-qa.md
+      - Learning path & progress: start/learning-path.md
+  - Learn:
+      - learn/index.md
+      - 1. Why AI is hard to test: learn/01-why-ai-is-hard-to-test.md
+      - 2. Error analysis: learn/02-error-analysis.md
+      - 3. Rubrics & agreement: learn/03-rubrics-and-agreement.md
+      - 4. Eval suites & metrics: learn/04-eval-suites-and-metrics.md
+      - 5. Testing RAG: learn/05-rag-evaluation.md
+      - 6. LLM judges you can trust: learn/06-llm-judges.md
+      - 7. Agents & multi-turn: learn/07-agents-and-multi-turn.md
+      - 8. Production, CI & monitoring: learn/08-production-and-ci.md
+      - 9. Red-teaming & safety: learn/09-red-teaming-and-safety.md
+      - 10. Regulation & governance: learn/10-regulation-and-governance.md
+  - Play:
+      - play/index.md
+      - Spot the failure: play/spot-the-failure.md
+      - Eval calculators: play/calculators.md
+      - Final boss quiz: play/final-quiz.md
+  - Toolbox:
+      - toolbox/index.md
+      - Eval tools compared: toolbox/tools.md
+      - Templates & checklists: toolbox/templates.md
+      - Glossary: toolbox/glossary.md
+  - Career:
+      - career/index.md
+      - Interview questions: career/interview.md
+      - Portfolio project ideas: career/projects.md
+  - Resources: resources.md
+  - News:
+      - news/index.md
+      - Archive: news/archive.md
+  - About: about.md
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+
+plugins:
+  - search
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/widgets.js
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/zinaelnahel/ai-qa-engineering-hub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/zina-el-nahel/

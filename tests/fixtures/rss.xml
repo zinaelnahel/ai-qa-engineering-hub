@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example blog</title>
+    <item>
+      <title>How we built an LLM-as-a-judge for support evals</title>
+      <link>https://blog.example.com/judge-evals/?utm_source=rss</link>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+      <description>&lt;p&gt;We measured TPR and TNR against human labels.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My favourite sourdough recipe</title>
+      <link>https://blog.example.com/sourdough/</link>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Flour, water, salt.</description>
+    </item>
+    <item>
+      <title>Ancient post about benchmarks and evaluation</title>
+      <link>https://blog.example.com/old/</link>
+      <pubDate>Mon, 01 Jan 2024 09:00:00 GMT</pubDate>
+      <description>Too old to keep.</description>
+    </item>
+  </channel>
+</rss>
