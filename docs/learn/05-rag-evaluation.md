@@ -21,7 +21,7 @@ flowchart LR
     K --> TOP[Top-k chunks]
     TOP --> LLM[LLM writes answer<br/>from the chunks]
     LLM --> A[Answer + citations]
-    TOP -.->|Retrieval metrics| M1[Hit rate · Recall@k<br/>Precision@k · MRR]
+    TOP -.->|Retrieval metrics| M1["Hit rate · Recall@k<br/>Precision@k · MRR"]
     A -.->|Generation metrics| M2[Groundedness · Answer<br/>correctness · Abstention]
     style M1 fill:#3f6212,stroke:#a3e635,color:#fff
     style M2 fill:#0f766e,stroke:#5eead4,color:#fff
