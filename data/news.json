@@ -74,6 +74,15 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+   "url": "https://arxiv.org/abs/2612.25579v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17"
+  },
+  {
    "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
    "url": "https://arxiv.org/abs/2612.25066v1",
    "date": "2026-12-15",
@@ -98,6 +107,15 @@
    "source": "Langfuse",
    "category": "tools",
    "score": 10,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+   "url": "https://arxiv.org/abs/2612.25451v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
    "first_seen": "2026-12-17"
   },
   {
@@ -161,6 +179,15 @@
    "source": "arXiv",
    "category": "research",
    "score": 8,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+   "url": "https://arxiv.org/abs/2612.23098v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
    "first_seen": "2026-12-17"
   },
   {

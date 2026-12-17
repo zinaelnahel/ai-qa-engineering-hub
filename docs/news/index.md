@@ -2,7 +2,7 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-17 16:51 UTC · 50 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-17 16:51 UTC · 53 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (15)
 
@@ -37,7 +37,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 
-## Research papers (24)
+## Research papers (27)
 
 - **[Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
@@ -45,9 +45,13 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
 - **[C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing](https://arxiv.org/abs/2612.25888v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
+- **[SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics](https://arxiv.org/abs/2612.25066v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy](https://arxiv.org/abs/2612.23993v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
+- **[ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](https://arxiv.org/abs/2612.25451v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](https://arxiv.org/abs/2612.24087v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
@@ -60,6 +64,8 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[A Benchmark for Long-Horizon Reasoning with Dispute Resolution](https://arxiv.org/abs/2612.23283v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
+- **[Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw](https://arxiv.org/abs/2612.23098v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14

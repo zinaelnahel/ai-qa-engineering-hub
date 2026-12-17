@@ -84,7 +84,7 @@ _COMPILED = [(re.compile(p, re.IGNORECASE), w) for p, w in KEYWORDS]
 RESEARCH_TITLE_RE = re.compile(
     r"\bevals?\b|evaluat|benchmark|judge|hallucinat|prompt injection|jailbreak|red[- ]team|guardrail|"
     r"\btest(s|ing)?\b|faithful|grounded|safety|robustness|reliab|auditing|monitoring|attack|adversarial|"
-    r"failure|verification|calibrat|uncertainty|trustworth|compliance|\brubric",
+    r"failure|verification|calibrat|uncertainty|trustworth|compliance|secur|taint|\brubric",
     re.IGNORECASE,
 )
 

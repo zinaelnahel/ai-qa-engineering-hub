@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17 16:51 UTC",
- "total": 150,
+ "total": 153,
  "items": [
   {
    "title": "Langfuse v4.100.0",
@@ -83,6 +83,16 @@
    "category_label": "Tool release"
   },
   {
+   "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+   "url": "https://arxiv.org/abs/2612.25579v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
    "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
    "url": "https://arxiv.org/abs/2612.25066v1",
    "date": "2026-12-15",
@@ -99,6 +109,16 @@
    "source": "arXiv",
    "category": "research",
    "score": 11,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+   "url": "https://arxiv.org/abs/2612.25451v1",
+   "date": "2026-12-15",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
    "first_seen": "2026-12-17",
    "category_label": "Research"
   },
@@ -163,6 +183,16 @@
    "category_label": "Research"
   },
   {
+   "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+   "url": "https://arxiv.org/abs/2612.23098v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
    "url": "https://arxiv.org/abs/2612.21487v1",
    "date": "2026-12-14",
@@ -211,36 +241,6 @@
    "score": 15,
    "first_seen": "2026-12-17",
    "category_label": "Tool release"
-  },
-  {
-   "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
-   "url": "https://arxiv.org/abs/2612.20632v1",
-   "date": "2026-12-13",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "AI Agent Governance with Formal Verification",
-   "url": "https://arxiv.org/abs/2612.19882v1",
-   "date": "2026-12-12",
-   "source": "arXiv",
-   "category": "research",
-   "score": 15,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
-   "url": "https://eugeneyan.com/speaking/neurips-2026",
-   "date": "2026-12-12",
-   "source": "Eugene Yan",
-   "category": "blogs",
-   "score": 3,
-   "first_seen": "2026-12-17",
-   "category_label": "Article"
   }
  ]
 }
