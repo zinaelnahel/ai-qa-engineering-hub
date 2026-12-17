@@ -37,11 +37,19 @@ MAX_AGE_DAYS = 365
 RECENT_DAYS = 30
 LATEST_JSON_ITEMS = 24
 RELEVANCE_THRESHOLD = 3
+RELEASES_PER_TOOL = 3  # frequent releasers (e.g. daily builds) must not crowd the page
 
 CATEGORY_LABELS = {
     "research": "Research",
     "tools": "Tool release",
     "blogs": "Article",
+    "security": "Security",
+    "community": "Community",
+}
+SECTION_TITLES = {
+    "research": "Research papers",
+    "tools": "Tool releases",
+    "blogs": "Articles",
     "security": "Security",
     "community": "Community",
 }
@@ -232,6 +240,19 @@ def merge(store: list[Item], new: list[Item], now: datetime) -> tuple[list[Item]
 
 # ---------------------------------------------------------------- rendering
 
+def cap_releases(items: list[Item], per_source: int = RELEASES_PER_TOOL) -> list[Item]:
+    """Keep only the newest N release items per tool; other categories are untouched."""
+    counts: dict[str, int] = {}
+    out = []
+    for i in items:  # items are sorted newest first
+        if i.category in ("tools", "security") and i.title.lower().startswith(i.source.lower()):
+            counts[i.source] = counts.get(i.source, 0) + 1
+            if counts[i.source] > per_source:
+                continue
+        out.append(i)
+    return out
+
+
 def md_escape(text: str) -> str:
     text = html.escape(text, quote=False)
     return re.sub(r"([\\`*_\[\]|#])", r"\\\1", text)
@@ -247,7 +268,7 @@ def render_sections(items: list[Item]) -> str:
         group = [i for i in items if i.category == cat]
         if not group:
             continue
-        out.append(f"## {CATEGORY_LABELS.get(cat, cat.title())}s ({len(group)})\n")
+        out.append(f"## {SECTION_TITLES.get(cat, cat.title())} ({len(group)})\n")
         out.extend(render_item(i) for i in group)
         out.append("")
     return "\n".join(out)
@@ -255,7 +276,7 @@ def render_sections(items: list[Item]) -> str:
 
 def render_index(items: list[Item], updated: str, now: datetime) -> str:
     since = (now - timedelta(days=RECENT_DAYS)).date().isoformat()
-    recent = [i for i in items if i.date >= since]
+    recent = cap_releases([i for i in items if i.date >= since])
     head = (
         "# 📰 AI QA news\n\n"
         "New research, tool releases and articles about evaluating, testing and securing AI systems. "
@@ -269,7 +290,7 @@ def render_index(items: list[Item], updated: str, now: datetime) -> str:
 
 def render_archive(items: list[Item], now: datetime) -> str:
     since = (now - timedelta(days=RECENT_DAYS)).date().isoformat()
-    old = [i for i in items if i.date < since]
+    old = cap_releases([i for i in items if i.date < since], per_source=1000)
     head = f"# 🗄️ News archive\n\nItems older than {RECENT_DAYS} days (kept for up to a year). Back to [latest news](index.md).\n\n"
     if not old:
         return head + "*Nothing archived yet.*\n"
@@ -289,7 +310,7 @@ def latest_json(items: list[Item], updated: str) -> dict:
     return {
         "updated": updated,
         "total": len(items),
-        "items": [dict(asdict(i), category_label=i.category_label) for i in items[:LATEST_JSON_ITEMS]],
+        "items": [dict(asdict(i), category_label=i.category_label) for i in cap_releases(items, 1)[:LATEST_JSON_ITEMS]],
     }
 
 

@@ -2,9 +2,9 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-17 16:51 UTC · 84 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-17 16:51 UTC · 64 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (35)
+## Tool releases (15)
 
 - **[Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
@@ -22,62 +22,22 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-12
 - **[Langfuse v4.98.0](https://github.com/langfuse/langfuse/releases/tag/v4.98.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-11
-- **[Arize Phoenix arize-phoenix: v23.0.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-11
-- **[Arize Phoenix arize-phoenix-client: v5.0.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.0.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-11
-- **[Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-10
-- **[Arize Phoenix arize-phoenix-client: v4.0.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v4.0.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-10
-- **[Langfuse v4.97.0](https://github.com/langfuse/langfuse/releases/tag/v4.97.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-10
-- **[Arize Phoenix arize-phoenix-evals: v4.0.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v4.0.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-09
 - **[Inspect AI v0.3.297](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-09
-- **[Arize Phoenix arize-phoenix: v22.3.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.3.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-09
-- **[Langfuse v4.95.0](https://github.com/langfuse/langfuse/releases/tag/v4.95.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-08
-- **[Arize Phoenix @arizeai/phoenix-evals@2.9.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.9.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-08
-- **[Arize Phoenix @arizeai/phoenix-client@8.1.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.1.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-08
 - **[Inspect AI v0.3.296](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-08
-- **[Langfuse v4.94.0](https://github.com/langfuse/langfuse/releases/tag/v4.94.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-04
-- **[Inspect AI v0.3.295](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-04
-- **[Langfuse v4.93.0](https://github.com/langfuse/langfuse/releases/tag/v4.93.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-03
-- **[Langfuse v4.92.0](https://github.com/langfuse/langfuse/releases/tag/v4.92.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-02
 - **[promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
-- **[Langfuse v4.91.0](https://github.com/langfuse/langfuse/releases/tag/v4.91.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-01
-- **[Inspect AI v0.3.293](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-01
-- **[Inspect AI v0.3.294](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-01
 - **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 - **[DeepEval python-v4.3.6](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
-- **[Inspect AI v0.3.292](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-23
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
-- **[promptfoo code-scan-action: 0.2.3](https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3)**  
-  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
-- **[Inspect AI v0.3.291](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-17
 
-## Researchs (38)
+## Research papers (38)
 
 - **[Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
@@ -177,7 +137,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals)**  
   <span class="aiqa-pill blogs">Article</span> Eugene Yan · 2026-11-22
 
-## Securitys (2)
+## Security (2)
 
 - **[garak v0.18.0](https://github.com/NVIDIA/garak/releases/tag/v0.18.0)**  
   <span class="aiqa-pill security">Security</span> garak · 2026-12-04

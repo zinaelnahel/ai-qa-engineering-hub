@@ -121,3 +121,10 @@ def test_real_sources_file_is_valid():
         assert s["kind"] in ("feed", "arxiv")
         if s["kind"] == "feed":
             assert s["url"].startswith("https://")
+
+
+def test_cap_releases_limits_noisy_tools_only():
+    rel = [un.Item(f"Tool v1.{n}", f"https://g.com/{n}", "2026-12-1" + str(n), "Tool", "tools") for n in range(5)]
+    paper = un.Item("A paper on evals", "https://arxiv.org/abs/1", "2026-12-10", "arXiv", "research")
+    capped = un.cap_releases(rel + [paper], per_source=2)
+    assert [i.title for i in capped] == ["Tool v1.0", "Tool v1.1", "A paper on evals"]

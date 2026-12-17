@@ -123,16 +123,6 @@
    "category_label": "Research"
   },
   {
-   "title": "Langfuse v4.99.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0",
-   "date": "2026-12-15",
-   "source": "Langfuse",
-   "category": "tools",
-   "score": 10,
-   "first_seen": "2026-12-17",
-   "category_label": "Tool release"
-  },
-  {
    "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
    "url": "https://arxiv.org/abs/2612.25451v1",
    "date": "2026-12-15",
@@ -161,16 +151,6 @@
    "score": 6,
    "first_seen": "2026-12-17",
    "category_label": "Research"
-  },
-  {
-   "title": "Arize Phoenix arize-phoenix-sqlean: v0.2.3",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
-   "date": "2026-12-15",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 0,
-   "first_seen": "2026-12-17",
-   "category_label": "Tool release"
   },
   {
    "title": "SIEVE: Scalable Interpretability & EValuation Engine",
@@ -239,6 +219,26 @@
    "source": "arXiv",
    "category": "research",
    "score": 8,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+   "url": "https://arxiv.org/abs/2612.23098v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-17",
+   "category_label": "Research"
+  },
+  {
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://arxiv.org/abs/2612.21487v1",
+   "date": "2026-12-14",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
    "first_seen": "2026-12-17",
    "category_label": "Research"
   }
