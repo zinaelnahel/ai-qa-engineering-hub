@@ -150,3 +150,15 @@ def test_collect_skips_news_pages(tmp_path):
     (tmp_path / "news" / "index.md").write_text("[x](https://news.example.com/)")
     (tmp_path / "page.md").write_text("[y](https://docs.example.com/)")
     assert list(cl.collect(tmp_path)) == ["https://docs.example.com/"]
+
+
+@pytest.mark.parametrize("title,keep", [
+    ("RoboQuiz 1.0: Towards General Physical Agents", False),
+    ("From Judge Scores to Assurance Evidence", True),
+    ("Defending Agents against Indirect Prompt Injection", True),
+    ("C-Bench: Rubric Compliance for Agent Trajectory Auditing", True),
+])
+def test_research_needs_quality_topic_in_title(title, keep):
+    src = {"id": "arxiv", "name": "arXiv", "kind": "arxiv", "category": "research", "always_include": False}
+    entry = {"title": title, "url": "https://arxiv.org/abs/1", "date": NOW, "summary": "We evaluate LLM agents on a new benchmark with an LLM judge."}
+    assert bool(un.to_items(src, [entry], NOW)) is keep

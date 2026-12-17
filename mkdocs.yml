@@ -1,5 +1,5 @@
 site_name: AI QA Engineering Hub
-site_description: Learn how to test and evaluate AI systems - evals, LLM judges, RAG and agent testing, red-teaming and more, with interactive visuals and daily news.
+site_description: The free, hands-on AI testing course for QA engineers. Learn LLM evals, LLM judges, RAG and agent testing and red-teaming with games, live calculators and daily news. No sign-up.
 site_author: Zina El Nahel
 site_url: https://ai-qa-engineering-hub.vercel.app/
 repo_url: https://github.com/zinaelnahel/ai-qa-engineering-hub

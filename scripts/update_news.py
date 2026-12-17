@@ -79,6 +79,15 @@ KEYWORDS: list[tuple[str, int]] = [
 ]
 _COMPILED = [(re.compile(p, re.IGNORECASE), w) for p, w in KEYWORDS]
 
+# Research papers must signal AI-quality topics in the TITLE, not just the abstract,
+# otherwise broad arXiv matches (robotics, generic agents) slip through.
+RESEARCH_TITLE_RE = re.compile(
+    r"\bevals?\b|evaluat|benchmark|judge|hallucinat|prompt injection|jailbreak|red[- ]team|guardrail|"
+    r"\btest(s|ing)?\b|faithful|grounded|safety|robustness|reliab|auditing|monitoring|attack|adversarial|"
+    r"failure|verification|calibrat|uncertainty|trustworth|compliance|\brubric",
+    re.IGNORECASE,
+)
+
 TRACKING_PARAMS = re.compile(r"^(utm_|ref$|source$|fbclid$|gclid$)")
 
 
@@ -211,6 +220,8 @@ def to_items(source: dict, entries: Iterable[dict], now: datetime) -> list[Item]
         score = relevance(title + " " + e.get("summary", ""))
         if not source.get("always_include") and score < RELEVANCE_THRESHOLD:
             continue
+        if source["category"] == "research" and not RESEARCH_TITLE_RE.search(title):
+            continue
         if source["category"] in ("tools", "security") and source.get("always_include") and source["name"].lower() not in title.lower():
             title = f"{source['name']} {title}"
         items.append(Item(title=title[:200], url=url, date=dt.date().isoformat(), source=source["name"],
@@ -337,6 +348,8 @@ def run(root: Path, fetch: Callable[[str], bytes] = http_get, now: datetime | No
     sources = json.loads((root / "data" / "sources.json").read_text(encoding="utf-8"))["sources"]
     store_path = root / "data" / "news.json"
     store, updated = load_store(store_path)
+    # re-apply the current research rule to items collected under older, looser rules
+    store = [i for i in store if i.category != "research" or RESEARCH_TITLE_RE.search(i.title)]
 
     fetched: list[Item] = []
     failures: list[str] = []

@@ -25,4 +25,7 @@ Every module has the same shape, so you always know where you are:
 !!! example "Our running example: Pedal & Volt"
     Throughout the lessons we test the support bot of **Pedal & Volt**, a made-up e-bike shop. It sells the *Volt City* commuter bike, the *Volt Trail* mountain e-bike, a *Range+ battery* and the *Volt app*. The bot answers questions from manuals and policies, and later gets tools to look up orders and start returns. Because we wrote the "docs", it is easy to tell when the bot makes something up.
 
+!!! info "Studying for the ISTQB® CT-AI certificate?"
+    Use this hub for hands-on practice and [CT-AI Quest](https://ct-ai-study-desk.vercel.app/), its free sister site, for exam prep (syllabus v2.0).
+
 Your progress, XP and quiz scores are saved **only in your browser** on this device. Nothing is sent anywhere.

@@ -402,3 +402,12 @@
   --md-mermaid-label-fg-color: #12302d;
   --md-mermaid-edge-color: #4b6663;
 }
+
+/* positioning line & sister project */
+.aiqa-hero p.aiqa-lead { font-family: var(--aiqa-display); font-size: 1.2rem; font-weight: 600; color: #bef264; margin-bottom: -.2rem; }
+.aiqa-sister {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap;
+  padding: 1.2rem 1.4rem; border-radius: var(--aiqa-radius); background: var(--aiqa-surface); border: 1px solid var(--aiqa-border);
+}
+.aiqa-sister > div { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: .35rem; }
+.aiqa-sister strong { font-family: var(--aiqa-display); font-size: 1rem; }

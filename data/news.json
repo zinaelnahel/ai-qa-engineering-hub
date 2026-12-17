@@ -47,15 +47,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "RoboQuiz 1.0: Towards General Physical Agents",
-   "url": "https://arxiv.org/abs/2612.25717v1",
-   "date": "2026-12-16",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "Inspect AI v0.3.298",
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
    "date": "2026-12-16",
@@ -83,15 +74,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "SafeServe: Securing LLM Agents via Introspective Serving",
-   "url": "https://arxiv.org/abs/2612.25579v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 12,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
    "url": "https://arxiv.org/abs/2612.25066v1",
    "date": "2026-12-15",
@@ -116,15 +98,6 @@
    "source": "Langfuse",
    "category": "tools",
    "score": 10,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
-   "url": "https://arxiv.org/abs/2612.25451v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
    "first_seen": "2026-12-17"
   },
   {
@@ -164,26 +137,8 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches",
-   "url": "https://arxiv.org/abs/2612.23351v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
    "url": "https://arxiv.org/abs/2612.22542v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education",
-   "url": "https://arxiv.org/abs/2612.21374v1",
    "date": "2026-12-14",
    "source": "arXiv",
    "category": "research",
@@ -200,30 +155,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
-   "url": "https://arxiv.org/abs/2612.21307v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
    "url": "https://arxiv.org/abs/2612.23283v1",
    "date": "2026-12-14",
    "source": "arXiv",
    "category": "research",
    "score": 8,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
-   "url": "https://arxiv.org/abs/2612.23098v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
    "first_seen": "2026-12-17"
   },
   {
@@ -263,24 +200,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
-   "url": "https://arxiv.org/abs/2612.21772v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 4,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Prenomen: Conditioning a Local LLM on Name-Gender Dictionaries to Infer Author Gender",
-   "url": "https://arxiv.org/abs/2612.21792v1",
-   "date": "2026-12-14",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "promptfoo 0.128.0",
    "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
    "date": "2026-12-13",
@@ -290,35 +209,8 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
-   "url": "https://arxiv.org/abs/2612.20962v1",
-   "date": "2026-12-13",
-   "source": "arXiv",
-   "category": "research",
-   "score": 12,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
-   "url": "https://arxiv.org/abs/2612.21080v1",
-   "date": "2026-12-13",
-   "source": "arXiv",
-   "category": "research",
-   "score": 12,
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration",
    "url": "https://arxiv.org/abs/2612.20632v1",
-   "date": "2026-12-13",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
-   "url": "https://arxiv.org/abs/2612.20907v1",
    "date": "2026-12-13",
    "source": "arXiv",
    "category": "research",
@@ -404,24 +296,6 @@
    "source": "arXiv",
    "category": "research",
    "score": 8,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Token-Level Evidential Support Is Linearly Decodable from the Residual Stream",
-   "url": "https://arxiv.org/abs/2612.18702v1",
-   "date": "2026-12-11",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
-   "url": "https://arxiv.org/abs/2612.18826v1",
-   "date": "2026-12-11",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
    "first_seen": "2026-12-17"
   },
   {

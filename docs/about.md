@@ -1,6 +1,10 @@
 # About this hub
 
-**AI QA Engineering Hub** is a free, open learning site about testing and evaluating AI systems, built by [Zina El Nahel](https://github.com/zinaelnahel), a Senior QA Engineer working on AI evaluation.
+**AI QA Engineering Hub** is the free, hands-on AI testing course for QA engineers: an open learning site about testing and evaluating AI systems, built by [Zina El Nahel](https://github.com/zinaelnahel), a Senior QA Engineer working on AI evaluation.
+
+## Sister project
+
+[CT-AI Quest](https://ct-ai-study-desk.vercel.app/) is a free study site for the ISTQB® Certified Tester AI Testing (CT-AI) exam. This hub covers the hands-on practice; CT-AI Quest covers the certificate.
 
 ## How it stays up to date
 

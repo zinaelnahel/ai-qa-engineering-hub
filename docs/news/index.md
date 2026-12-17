@@ -2,7 +2,7 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-17 16:51 UTC · 64 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-17 16:51 UTC · 50 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (15)
 
@@ -37,23 +37,17 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 
-## Research papers (38)
+## Research papers (24)
 
 - **[Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
 - **[Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
-- **[RoboQuiz 1.0: Towards General Physical Agents](https://arxiv.org/abs/2612.25717v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
 - **[C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing](https://arxiv.org/abs/2612.25888v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
-- **[SafeServe: Securing LLM Agents via Introspective Serving](https://arxiv.org/abs/2612.25579v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics](https://arxiv.org/abs/2612.25066v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy](https://arxiv.org/abs/2612.23993v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
-- **[ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](https://arxiv.org/abs/2612.25451v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](https://arxiv.org/abs/2612.24087v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
@@ -61,19 +55,11 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-15
 - **[SIEVE: Scalable Interpretability &amp; EValuation Engine](https://arxiv.org/abs/2612.24307v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches](https://arxiv.org/abs/2612.23351v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](https://arxiv.org/abs/2612.22542v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education](https://arxiv.org/abs/2612.21374v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[Be Careful What LLM Agents Automate in HPC Scientific Workflows](https://arxiv.org/abs/2612.21307v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[A Benchmark for Long-Horizon Reasoning with Dispute Resolution](https://arxiv.org/abs/2612.23283v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw](https://arxiv.org/abs/2612.23098v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[Thanks for Failing: Better Test-Time Search from Wrong Attempts](https://arxiv.org/abs/2612.21487v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
@@ -83,17 +69,7 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
 - **[Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification](https://arxiv.org/abs/2612.23378v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[Prenomen: Conditioning a Local LLM on Name-Gender Dictionaries to Infer Author Gender](https://arxiv.org/abs/2612.21792v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-14
-- **[QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model](https://arxiv.org/abs/2612.20962v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-13
-- **[Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-13
 - **[VINTAGE: Reinforcing Omni-Modal Captioning with Verifiable Fine-Grained Caption Reward and Advantage-Guided Attention Calibration](https://arxiv.org/abs/2612.20632v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-13
-- **[SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements](https://arxiv.org/abs/2612.20907v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-13
 - **[AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-12
@@ -106,10 +82,6 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](https://arxiv.org/abs/2612.19281v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
 - **[Automating Auditing Games of Sandbagging](https://arxiv.org/abs/2612.19345v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
-- **[Token-Level Evidential Support Is Linearly Decodable from the Residual Stream](https://arxiv.org/abs/2612.18702v1)**  
-  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
-- **[Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification](https://arxiv.org/abs/2612.18826v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
 - **[Text Preprocessing for Red Teaming of Large Language Models](https://arxiv.org/abs/2612.18946v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11

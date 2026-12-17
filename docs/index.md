@@ -3,12 +3,14 @@ hide:
   - navigation
   - toc
 title: Learn to test AI like a pro
+description: The free, hands-on AI testing course for QA engineers. LLM evals, judges, RAG and agent testing and red-teaming, with games, live calculators and daily news. No sign-up.
 ---
 
 <div class="aiqa-hero">
   <div>
-    <span class="aiqa-kicker"><span class="dot"></span> Free · interactive · updated daily</span>
+    <span class="aiqa-kicker"><span class="dot"></span> Free · no sign-up · updated daily</span>
     <h1>Learn to <span class="grad">test AI</span><br>like a pro</h1>
+    <p class="aiqa-lead">The free, hands-on AI testing course for QA engineers.</p>
     <p>AI apps fail in ways normal software never does: confident wrong answers, invented policies, agents that "complete" tasks they never did. Learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons.</p>
     <p>
       <a class="md-button md-button--primary" data-continue href="start/">🚀 Start learning</a>
@@ -81,6 +83,16 @@ Everything on this site is one part of that loop. If you only remember one thing
 <div data-widget="news" data-limit="6"></div>
 
 [See all news →](news/index.md){ .md-button }
+
+## Preparing for ISTQB® CT-AI?
+
+<div class="aiqa-sister">
+  <div>
+    <strong>Meet the sister project: CT-AI Quest</strong>
+    <span class="aiqa-muted">This hub teaches the hands-on practice of testing AI. <b>CT-AI Quest</b> gets you through the ISTQB® Certified Tester AI Testing exam (syllabus v2.0) with bite-size lessons, quizzes and practice exams. Both are free.</span>
+  </div>
+  <a class="md-button" href="https://ct-ai-study-desk.vercel.app/" target="_blank" rel="noopener">Open CT-AI Quest ↗</a>
+</div>
 
 !!! tip "How this site stays current"
     A Python job runs **every day**. It collects new research papers, eval-tool releases and articles from trusted sources, filters them for relevance to AI quality, and republishes this site automatically. See [About](about.md) for how it works.
