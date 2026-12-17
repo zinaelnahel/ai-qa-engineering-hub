@@ -10,4 +10,4 @@ Learning evals by doing is faster than reading. Everything here runs in your bro
 
 Your level right now:
 
-<div data-widget="progress" data-base="../../learn/"></div>
+<div data-widget="progress"></div>

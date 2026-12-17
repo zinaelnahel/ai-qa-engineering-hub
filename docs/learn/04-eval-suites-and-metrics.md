@@ -1,3 +1,11 @@
+---
+module: m4
+number: 4
+minutes: 45
+level: Intermediate
+reviewed: 2026-12-17
+---
+
 # 4 · Eval suites & metrics
 
 <div class="aiqa-tldr" markdown>
@@ -42,6 +50,17 @@ Because outputs vary, run each case several times:
 <div data-widget="passk"></div>
 
 A bot that is right 75% of the time looks fine on one run, but answers 3 users in a row correctly only 42% of the time.
+
+!!! note "The slider is a simplification: measure, don't multiply"
+    The widget uses \(p^k\), which assumes every run is **independent**. Real failures cluster: a bot either reliably knows the battery warranty or reliably gets it wrong. Then the measured pass^k is usually **higher** than \(p^k\), but the failures are concentrated on specific questions, which is worse news for the customers who ask them.
+
+    **How to measure it properly:** run each question \(n\) times (say \(n = 8\)). For a question with \(c\) correct runs, estimate the chance that \(k\) random runs all succeed as
+
+    $$
+    \widehat{\text{pass}^k} = \frac{\binom{c}{k}}{\binom{n}{k}}
+    $$
+
+    then average over all questions. This is the estimator popularised by τ-bench. Look at the per-question results as well as the average: the questions with low pass^k are your next error-analysis targets.
 
 ## Comparing two versions honestly
 

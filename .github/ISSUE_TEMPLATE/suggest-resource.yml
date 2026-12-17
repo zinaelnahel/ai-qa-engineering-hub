@@ -1,0 +1,29 @@
+name: Suggest a resource
+description: Recommend an article, paper, tool or feed
+title: "[Resource] "
+labels: [resource]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where would it fit?
+      options:
+        - A specific module's "Go deeper" list
+        - Resources page
+        - Tools map
+        - Daily news sources (feed)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: One or two sentences in your own words.
+    validations:
+      required: true

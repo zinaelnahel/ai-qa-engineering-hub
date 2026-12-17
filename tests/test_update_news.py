@@ -128,3 +128,25 @@ def test_cap_releases_limits_noisy_tools_only():
     paper = un.Item("A paper on evals", "https://arxiv.org/abs/1", "2026-12-10", "arXiv", "research")
     capped = un.cap_releases(rel + [paper], per_source=2)
     assert [i.title for i in capped] == ["Tool v1.0", "Tool v1.1", "A paper on evals"]
+
+
+# ---- link checker ----
+import check_links as cl  # noqa: E402
+
+
+def test_extract_links_markdown_and_html_skips_own_site():
+    text = ('See [a](https://example.com/a). <a href="https://b.org/x">b</a> '
+            '[self](https://ai-qa-engineering-hub.vercel.app/x) [rel](../learn/)')
+    assert cl.extract_links(text) == ["https://example.com/a", "https://b.org/x"]
+
+
+@pytest.mark.parametrize("status,kind", [(200, "ok"), (301, "ok"), (403, "warn"), (429, "warn"), (404, "broken"), (None, "broken")])
+def test_classify(status, kind):
+    assert cl.classify(status) == kind
+
+
+def test_collect_skips_news_pages(tmp_path):
+    (tmp_path / "news").mkdir()
+    (tmp_path / "news" / "index.md").write_text("[x](https://news.example.com/)")
+    (tmp_path / "page.md").write_text("[y](https://docs.example.com/)")
+    assert list(cl.collect(tmp_path)) == ["https://docs.example.com/"]

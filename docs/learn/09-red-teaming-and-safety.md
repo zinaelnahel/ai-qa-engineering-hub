@@ -1,3 +1,11 @@
+---
+module: m9
+number: 9
+minutes: 40
+level: Advanced
+reviewed: 2026-12-17
+---
+
 # 9 · Red-teaming & safety
 
 <div class="aiqa-tldr" markdown>

@@ -1,3 +1,11 @@
+---
+module: m10
+number: 10
+minutes: 30
+level: Beginner
+reviewed: 2026-12-17
+---
+
 # 10 · Regulation & governance
 
 <div class="aiqa-tldr" markdown>

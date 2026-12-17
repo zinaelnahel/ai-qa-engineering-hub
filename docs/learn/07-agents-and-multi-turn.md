@@ -1,3 +1,11 @@
+---
+module: m7
+number: 7
+minutes: 40
+level: Advanced
+reviewed: 2026-12-17
+---
+
 # 7 · Agents & multi-turn
 
 <div class="aiqa-tldr" markdown>

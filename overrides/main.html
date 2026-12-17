@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page.meta and page.meta.module %}
+  <div class="aiqa-lesson-meta">
+    <span class="aiqa-badge num">Module {{ page.meta.number }} / 10</span>
+    <span class="aiqa-badge">⏱ {{ page.meta.minutes }} min</span>
+    <span class="aiqa-badge level-{{ page.meta.level | lower }}">{{ page.meta.level }}</span>
+    <span class="aiqa-badge soft">✔ Last reviewed {{ page.meta.reviewed }}</span>
+    <a class="aiqa-badge link" target="_blank" rel="noopener"
+       href="https://github.com/zinaelnahel/ai-qa-engineering-hub/issues/new?template=content-error.yml&title=%5BContent%5D+{{ page.title | urlencode }}&page={{ page.url | urlencode }}">⚑ Report a problem</a>
+  </div>
+  <div data-widget="lessonbar" data-module="{{ page.meta.module }}"></div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

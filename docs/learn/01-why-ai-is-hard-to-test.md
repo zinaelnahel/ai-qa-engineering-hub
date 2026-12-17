@@ -1,3 +1,11 @@
+---
+module: m1
+number: 1
+minutes: 25
+level: Beginner
+reviewed: 2026-12-17
+---
+
 # 1 · Why AI is hard to test
 
 <div class="aiqa-tldr" markdown>

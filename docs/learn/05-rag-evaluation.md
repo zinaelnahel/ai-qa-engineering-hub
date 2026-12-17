@@ -1,3 +1,11 @@
+---
+module: m5
+number: 5
+minutes: 40
+level: Intermediate
+reviewed: 2026-12-17
+---
+
 # 5 · Testing RAG
 
 <div class="aiqa-tldr" markdown>

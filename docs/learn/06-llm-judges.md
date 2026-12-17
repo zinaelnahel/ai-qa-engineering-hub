@@ -1,3 +1,11 @@
+---
+module: m6
+number: 6
+minutes: 45
+level: Intermediate
+reviewed: 2026-12-17
+---
+
 # 6 · LLM judges you can trust
 
 <div class="aiqa-tldr" markdown>

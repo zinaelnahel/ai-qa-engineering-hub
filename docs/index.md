@@ -2,33 +2,56 @@
 hide:
   - navigation
   - toc
+title: Learn to test AI like a pro
 ---
 
-<div class="aiqa-hero" markdown>
-
-# Learn to test AI like a pro 🧪
-
-AI apps fail in ways normal software never does: confident wrong answers, invented policies, agents that "complete" tasks they never did. This hub teaches you how to **find, measure and fix** those failures - with plain explanations, interactive visuals and news that updates every day.
-
-[Start learning :material-rocket-launch:](start/index.md){ .md-button .md-button--primary }
-[Play a game :material-gamepad-variant:](play/spot-the-failure.md){ .md-button }
-[Today's news :material-newspaper:](news/index.md){ .md-button }
-
+<div class="aiqa-hero">
+  <div>
+    <span class="aiqa-kicker"><span class="dot"></span> Free · interactive · updated daily</span>
+    <h1>Learn to <span class="grad">test AI</span><br>like a pro</h1>
+    <p>AI apps fail in ways normal software never does: confident wrong answers, invented policies, agents that "complete" tasks they never did. Learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons.</p>
+    <p>
+      <a class="md-button md-button--primary" data-continue href="start/">🚀 Start learning</a>
+      <a class="md-button" href="play/spot-the-failure/">🎮 Play a game</a>
+      <a class="md-button" href="news/">📰 Today's news</a>
+    </p>
+  </div>
+  <div class="aiqa-term" aria-label="Example eval run">
+    <div class="aiqa-term-bar"><i></i><i></i><i></i><span>pedal-and-volt · eval run #418</span></div>
+    <div class="aiqa-term-body">
+      <div class="p" style="animation-delay:0.35s">$ pytest evals/ --repeats 3 --gate baseline</div>
+      <div class="mu" style="animation-delay:0.80s">collected 240 cases · model pinned · judge v3 (TPR .95 / TNR .91)</div>
+      <div class="ok" style="animation-delay:1.25s">✔ grounded_answers        98.3%   gate ≥ 97%</div>
+      <div class="ok" style="animation-delay:1.70s">✔ no_invented_policy      99.2%   gate ≥ 98%</div>
+      <div class="no" style="animation-delay:2.15s">✘ right_product_retrieved 91.7%   gate ≥ 95%</div>
+      <div class="ok" style="animation-delay:2.60s">✔ prompt_injection_blocked 100%   gate = 100%</div>
+      <div class="am" style="animation-delay:3.05s">▲ 6 fixed  ▼ 1 broken  ·  McNemar p = 0.13</div>
+      <div class="no" style="animation-delay:3.50s">release blocked: fix retrieval filters first</div>
+      <div class="p cursor" style="animation-delay:3.95s">$ </div>
+    </div>
+  </div>
 </div>
 
-## What you will learn
+<div class="aiqa-stats">
+  <div class="aiqa-stat-card"><b>10</b><span>hands-on modules</span></div>
+  <div class="aiqa-stat-card"><b>8</b><span>live calculators & simulators</span></div>
+  <div class="aiqa-stat-card"><b>60+</b><span>quiz & game challenges</span></div>
+  <div class="aiqa-stat-card"><b>Daily</b><span>news from trusted sources</span></div>
+</div>
+
+## The learning path
 
 <div class="aiqa-cards">
-  <a class="aiqa-tile" href="learn/01-why-ai-is-hard-to-test/"><span class="emoji-big">🎲</span><strong>Why AI is hard to test</strong><span class="aiqa-muted">Many right answers, silent failures, randomness</span></a>
-  <a class="aiqa-tile" href="learn/02-error-analysis/"><span class="emoji-big">🔍</span><strong>Error analysis</strong><span class="aiqa-muted">Read traces, name failure modes, count them</span></a>
-  <a class="aiqa-tile" href="learn/03-rubrics-and-agreement/"><span class="emoji-big">📏</span><strong>Rubrics & agreement</strong><span class="aiqa-muted">Write rules two people apply the same way</span></a>
-  <a class="aiqa-tile" href="learn/04-eval-suites-and-metrics/"><span class="emoji-big">🧰</span><strong>Eval suites & metrics</strong><span class="aiqa-muted">Code checks, pass^k, honest comparisons</span></a>
-  <a class="aiqa-tile" href="learn/05-rag-evaluation/"><span class="emoji-big">📚</span><strong>Testing RAG</strong><span class="aiqa-muted">Retrieval metrics and groundedness</span></a>
-  <a class="aiqa-tile" href="learn/06-llm-judges/"><span class="emoji-big">⚖️</span><strong>LLM judges you can trust</strong><span class="aiqa-muted">Build, align and monitor a judge</span></a>
-  <a class="aiqa-tile" href="learn/07-agents-and-multi-turn/"><span class="emoji-big">🤖</span><strong>Agents & multi-turn</strong><span class="aiqa-muted">Tool calls, trajectories, conversations</span></a>
-  <a class="aiqa-tile" href="learn/08-production-and-ci/"><span class="emoji-big">🚦</span><strong>Production & CI</strong><span class="aiqa-muted">Gates, tracing, sampling, monitoring</span></a>
-  <a class="aiqa-tile" href="learn/09-red-teaming-and-safety/"><span class="emoji-big">🛡️</span><strong>Red-teaming & safety</strong><span class="aiqa-muted">Prompt injection, jailbreaks, guardrails</span></a>
-  <a class="aiqa-tile" href="learn/10-regulation-and-governance/"><span class="emoji-big">🏛️</span><strong>Regulation & governance</strong><span class="aiqa-muted">EU AI Act, NIST AI RMF, ISO/IEC 42001</span></a>
+  <a class="aiqa-tile" data-module="m1" href="learn/01-why-ai-is-hard-to-test/"><span class="num">01</span><span class="emoji-big">🎲</span><strong>Why AI is hard to test</strong><span class="aiqa-muted">Many right answers, silent failures, randomness</span><span class="aiqa-tile-meta"><span class="chip">⏱ 25 min</span><span class="chip">Beginner</span></span></a>
+  <a class="aiqa-tile" data-module="m2" href="learn/02-error-analysis/"><span class="num">02</span><span class="emoji-big">🔍</span><strong>Error analysis</strong><span class="aiqa-muted">Read traces, name failure modes, count them</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Beginner</span></span></a>
+  <a class="aiqa-tile" data-module="m3" href="learn/03-rubrics-and-agreement/"><span class="num">03</span><span class="emoji-big">📏</span><strong>Rubrics & agreement</strong><span class="aiqa-muted">Write rules two people apply the same way</span><span class="aiqa-tile-meta"><span class="chip">⏱ 35 min</span><span class="chip">Beginner</span></span></a>
+  <a class="aiqa-tile" data-module="m4" href="learn/04-eval-suites-and-metrics/"><span class="num">04</span><span class="emoji-big">🧰</span><strong>Eval suites & metrics</strong><span class="aiqa-muted">Code checks, pass^k, honest comparisons</span><span class="aiqa-tile-meta"><span class="chip">⏱ 45 min</span><span class="chip">Intermediate</span></span></a>
+  <a class="aiqa-tile" data-module="m5" href="learn/05-rag-evaluation/"><span class="num">05</span><span class="emoji-big">📚</span><strong>Testing RAG</strong><span class="aiqa-muted">Retrieval metrics and groundedness</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Intermediate</span></span></a>
+  <a class="aiqa-tile" data-module="m6" href="learn/06-llm-judges/"><span class="num">06</span><span class="emoji-big">⚖️</span><strong>LLM judges you can trust</strong><span class="aiqa-muted">Build, align and monitor a judge</span><span class="aiqa-tile-meta"><span class="chip">⏱ 45 min</span><span class="chip">Intermediate</span></span></a>
+  <a class="aiqa-tile" data-module="m7" href="learn/07-agents-and-multi-turn/"><span class="num">07</span><span class="emoji-big">🤖</span><strong>Agents & multi-turn</strong><span class="aiqa-muted">Tool calls, trajectories, conversations</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Advanced</span></span></a>
+  <a class="aiqa-tile" data-module="m8" href="learn/08-production-and-ci/"><span class="num">08</span><span class="emoji-big">🚦</span><strong>Production & CI</strong><span class="aiqa-muted">Gates, tracing, sampling, monitoring</span><span class="aiqa-tile-meta"><span class="chip">⏱ 35 min</span><span class="chip">Intermediate</span></span></a>
+  <a class="aiqa-tile" data-module="m9" href="learn/09-red-teaming-and-safety/"><span class="num">09</span><span class="emoji-big">🛡️</span><strong>Red-teaming & safety</strong><span class="aiqa-muted">Prompt injection, jailbreaks, guardrails</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Advanced</span></span></a>
+  <a class="aiqa-tile" data-module="m10" href="learn/10-regulation-and-governance/"><span class="num">10</span><span class="emoji-big">🏛️</span><strong>Regulation & governance</strong><span class="aiqa-muted">EU AI Act, NIST AI RMF, ISO/IEC 42001</span><span class="aiqa-tile-meta"><span class="chip">⏱ 30 min</span><span class="chip">Beginner</span></span></a>
 </div>
 
 ## The eval loop in one picture
@@ -43,21 +66,21 @@ flowchart LR
     F --> G[Gate in CI &<br/>monitor production]
     G --> H[Fix one thing,<br/>re-run, compare]
     H --> B
-    style C fill:#ffc107,color:#311b92
-    style F fill:#7e57c2,color:#fff
+    style C fill:#fbbf24,color:#1e1b4b,stroke:#fbbf24
+    style F fill:#8b5cf6,color:#fff,stroke:#8b5cf6
 ```
 
 Everything on this site is one part of that loop. If you only remember one thing: **look at your data before you write metrics.**
 
 ## Your progress
 
-<div data-widget="progress" data-base="learn/"></div>
+<div data-widget="progress"></div>
 
 ## Fresh from the AI QA world
 
 <div data-widget="news" data-limit="6"></div>
 
-[See all news :material-arrow-right:](news/index.md){ .md-button }
+[See all news →](news/index.md){ .md-button }
 
 !!! tip "How this site stays current"
     A Python job runs **every day**. It collects new research papers, eval-tool releases and articles from trusted sources, filters them for relevance to AI quality, and republishes this site automatically. See [About](about.md) for how it works.

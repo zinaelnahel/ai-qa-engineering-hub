@@ -1,3 +1,11 @@
+---
+module: m3
+number: 3
+minutes: 35
+level: Beginner
+reviewed: 2026-12-17
+---
+
 # 3 · Rubrics & agreement
 
 <div class="aiqa-tldr" markdown>

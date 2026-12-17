@@ -1,3 +1,11 @@
+---
+module: m2
+number: 2
+minutes: 40
+level: Beginner
+reviewed: 2026-12-17
+---
+
 # 2 · Error analysis
 
 <div class="aiqa-tldr" markdown>

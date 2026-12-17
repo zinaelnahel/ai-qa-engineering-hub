@@ -59,6 +59,10 @@
     ["m7", "Agents & multi-turn"], ["m8", "Production & CI"], ["m9", "Red-teaming & safety"],
     ["m10", "Regulation & governance"]
   ];
+  const SLUGS = ["01-why-ai-is-hard-to-test", "02-error-analysis", "03-rubrics-and-agreement", "04-eval-suites-and-metrics", "05-rag-evaluation", "06-llm-judges", "07-agents-and-multi-turn", "08-production-and-ci", "09-red-teaming-and-safety", "10-regulation-and-governance"];
+  const siteRoot = () => (window.__md_scope && window.__md_scope.href) || (location.origin + "/");
+  const moduleUrl = (i) => new URL("learn/" + SLUGS[i] + "/", siteRoot()).href;
+  const nextModule = () => { const d = store.get("done", {}); const i = MODULES.findIndex(([id]) => !d[id]); return i; };
   const LEVELS = [[0, "Curious Tester"], [100, "Trace Reader"], [250, "Failure Hunter"], [450, "Rubric Writer"], [700, "Judge Whisperer"], [1000, "Eval Architect"]];
   const xp = () => store.get("xp", 0);
   const addXP = (n, reason) => {
@@ -66,9 +70,28 @@
     store.set("xp", xp() + n);
     const after = levelFor(xp());
     toast("+" + n + " XP" + (reason ? " · " + reason : "") + (after !== before ? " · Level up: " + after + "!" : ""));
-    document.querySelectorAll('[data-widget="progress"]').forEach(renderProgress);
+    refreshProgressUI();
   };
   const levelFor = (points) => LEVELS.filter(([min]) => points >= min).pop()[1];
+  const confetti = (n = 90) => {
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const colors = ["#8b5cf6", "#f472b6", "#fbbf24", "#22d3ee", "#34d399"];
+    for (let k = 0; k < n; k++) {
+      const c = h("span", { class: "aiqa-confetti" });
+      c.style.left = Math.random() * 100 + "vw";
+      c.style.background = colors[k % colors.length];
+      c.style.animationDuration = 1.6 + Math.random() * 1.6 + "s";
+      c.style.animationDelay = Math.random() * 0.4 + "s";
+      c.style.transform = "rotate(" + Math.random() * 360 + "deg)";
+      document.body.append(c);
+      setTimeout(() => c.remove(), 4000);
+    }
+  };
+  const refreshProgressUI = () => {
+    document.querySelectorAll('[data-widget="progress"]').forEach(renderProgress);
+    document.querySelectorAll('[data-widget="lessonbar"]').forEach(renderLessonbar);
+    decorateTiles();
+  };
   const toast = (msg) => {
     const t = h("div", { class: "aiqa-toast", role: "status" }, msg);
     document.body.append(t);
@@ -84,14 +107,27 @@
     const next = LEVELS.find(([min]) => min > points);
     root.append(
       h("div", { class: "aiqa-progress-head" },
-        h("div", {}, h("strong", {}, levelFor(points)), " · ", points + " XP"),
+        h("div", {}, h("span", { class: "lvlname" }, levelFor(points)), h("span", { class: "aiqa-muted" }, "  ·  " + points + " XP  ·  " + count + "/10 modules")),
         h("div", { class: "aiqa-muted" }, next ? (next[0] - points) + " XP to " + next[1] : "Max level reached")),
       bar("Modules completed", count / MODULES.length, "good"),
       h("ol", { class: "aiqa-checklist" }, MODULES.map(([id, title], i) =>
         h("li", { class: done[id] ? "done" : "" },
-          h("a", { href: (root.dataset.base || "../learn/") + ["01-why-ai-is-hard-to-test", "02-error-analysis", "03-rubrics-and-agreement", "04-eval-suites-and-metrics", "05-rag-evaluation", "06-llm-judges", "07-agents-and-multi-turn", "08-production-and-ci", "09-red-teaming-and-safety", "10-regulation-and-governance"][i] + "/" }, title),
+          h("a", { href: moduleUrl(i) }, title),
           done[id] ? " ✅" : ""))),
-      h("button", { class: "md-button aiqa-small", onclick: () => { if (confirm("Reset your progress and XP on this device?")) { store.set("done", {}); store.set("xp", 0); store.set("quiz", {}); renderProgress(root); } } }, "Reset progress"));
+      h("button", { class: "md-button aiqa-small", onclick: () => { if (confirm("Reset your progress and XP on this device?")) { store.set("done", {}); store.set("xp", 0); store.set("quiz", {}); refreshProgressUI(); } } }, "Reset progress"));
+  }
+
+  function renderLessonbar(root) {
+    const done = store.get("done", {});
+    const cur = root.dataset.module;
+    const count = MODULES.filter(([id]) => done[id]).length;
+    root.innerHTML = "";
+    root.append(h("div", { class: "aiqa-lessonbar" },
+      h("div", { class: "aiqa-dots" }, MODULES.map(([id, title], i) => h("a", {
+        href: moduleUrl(i), title: (i + 1) + ". " + title + (done[id] ? " ✓" : ""),
+        class: (done[id] ? "done " : "") + (id === cur ? "current" : ""), "aria-label": "Module " + (i + 1)
+      }))),
+      h("span", { class: "lvl" }, h("b", {}, levelFor(xp())), " · " + xp() + " XP · " + count + "/10")));
   }
 
   function mountComplete(root) {
@@ -101,7 +137,7 @@
       root.innerHTML = "";
       root.append(done[id]
         ? h("p", { class: "aiqa-done" }, "✅ Module completed. Nice work!")
-        : h("button", { class: "md-button md-button--primary", onclick: () => { const d = store.get("done", {}); d[id] = true; store.set("done", d); addXP(50, "module completed"); render(); } }, "Mark this module complete (+50 XP)"));
+        : h("button", { class: "md-button md-button--primary", onclick: () => { const d = store.get("done", {}); d[id] = true; store.set("done", d); addXP(50, "module completed"); confetti(70); render(); } }, "✓ Mark this module complete  (+50 XP)"));
     };
     render();
   }
@@ -121,9 +157,10 @@
         const first = best[id] === undefined;
         best[id] = Math.max(best[id] || 0, score);
         store.set("quiz", best);
-        box.append(h("h4", {}, "Score: " + score + " / " + data.length),
-          h("p", {}, score === data.length ? "Perfect! You clearly get this." : score >= data.length * 0.6 ? "Solid. Review the explanations you missed." : "Worth re-reading this module, then try again."),
-          h("button", { class: "md-button", onclick: () => { i = 0; score = 0; render(); } }, "Try again"));
+        if (score === data.length) confetti(110);
+        box.append(h("div", { class: "aiqa-result" }, h("div", { class: "big" }, score + " / " + data.length), h("div", { class: "aiqa-muted" }, "your score")),
+          h("p", { style: "text-align:center" }, score === data.length ? "Perfect! You clearly get this." : score >= data.length * 0.6 ? "Solid. Review the explanations you missed." : "Worth re-reading this module, then try again."),
+          h("div", { style: "text-align:center" }, h("button", { class: "md-button", onclick: () => { i = 0; score = 0; render(); } }, "↻ Try again")));
         if (first) addXP(score * 10, "quiz");
         return;
       }
@@ -143,7 +180,8 @@
             feedback.append(h("button", { class: "md-button md-button--primary", onclick: () => { i++; render(); } }, i + 1 < data.length ? "Next question" : "See score"));
           }
         }, opt)));
-      box.append(h("div", { class: "aiqa-muted" }, "Question " + (i + 1) + " of " + data.length), h("h4", {}, q.q), options, feedback);
+      box.append(h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Question " + (i + 1) + " / " + data.length),
+        h("span", { class: "aiqa-qprogress" }, h("i", { style: "width:" + (i / data.length) * 100 + "%" })), h("span", {}, "✓ " + score)), h("h4", {}, q.q), options, feedback);
     };
     render();
   }
@@ -159,7 +197,8 @@
     const render = () => {
       box.innerHTML = "";
       if (i >= cases.length) {
-        box.append(h("h4", {}, "Game over: " + score + " / " + cases.length + " traces labelled correctly"),
+        if (score >= cases.length - 1) confetti(110);
+        box.append(h("div", { class: "aiqa-result" }, h("div", { class: "big" }, score + " / " + cases.length), h("div", { class: "aiqa-muted" }, "traces labelled correctly")),
           h("p", {}, "This is exactly what error analysis feels like - read, label, explain. Real projects do this for 100+ traces."),
           h("button", { class: "md-button", onclick: () => { i = 0; score = 0; streak = 0; render(); } }, "Play again"));
         addXP(score * 5, "spot the failure");
@@ -224,7 +263,8 @@
       const at = 1 - Math.pow(1 - p, k), hat = Math.pow(p, k);
       out.innerHTML = "";
       out.append(bar("pass@" + k + " (at least one success)", at, "good"), bar("pass^" + k + " (all " + k + " succeed)", hat, hat < 0.5 ? "bad" : "warn"),
-        h("p", { class: "aiqa-muted" }, "With a " + pct(p) + " success rate, at least one of " + k + " tries works " + pct(at) + " of the time - but all " + k + " work only " + pct(hat) + " of the time. Customer-facing apps usually care about pass^k."));
+        h("p", { class: "aiqa-muted" }, "With a " + pct(p) + " success rate, at least one of " + k + " tries works " + pct(at) + " of the time - but all " + k + " work only " + pct(hat) + " of the time. Customer-facing apps usually care about pass^k."),
+        h("div", { class: "aiqa-note" }, "ℹ️ These curves assume every run is independent (p^k). Real failures cluster on specific questions, so measured pass^k is often higher than p^k. Measure it from repeated runs per question - see module 4."));
     };
     const s1 = slider("Single-run success rate", 0.05, 1, 0.01, p, (v) => { p = v; draw(); }, pct);
     const s2 = slider("Number of tries k", 1, 10, 1, k, (v) => { k = v; draw(); });
@@ -370,8 +410,7 @@
   /* ---------- Latest news (reads the JSON written by the daily updater) ---------- */
   function mountNews(root) {
     const limit = +(root.dataset.limit || 6);
-    const base = (window.__md_scope && window.__md_scope.href) || (location.origin + "/");
-    fetch(new URL("news/latest.json", base).href, { cache: "no-store" })
+    fetch(new URL("news/latest.json", siteRoot()).href, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((data) => {
         root.innerHTML = "";
@@ -387,10 +426,47 @@
 
   /* ---------- mount everything ---------- */
   const MOUNTS = {
-    progress: renderProgress, complete: mountComplete, quiz: mountQuiz, spot: mountSpot,
+    progress: renderProgress, lessonbar: renderLessonbar, complete: mountComplete, quiz: mountQuiz, spot: mountSpot,
     nondeterminism: mountNondeterminism, passk: mountPassK, kappa: mountKappa, judge: mountJudge,
     mcnemar: mountMcNemar, retrieval: mountRetrieval, evalpicker: mountEvalPicker, news: mountNews
   };
+  function decorateTiles() {
+    const done = store.get("done", {});
+    const next = nextModule();
+    document.querySelectorAll(".aiqa-tile[data-module]").forEach((t) => {
+      const id = t.dataset.module;
+      t.classList.toggle("is-done", !!done[id]);
+      t.classList.toggle("is-next", next >= 0 && MODULES[next][0] === id && Object.keys(done).length > 0);
+    });
+    document.querySelectorAll("[data-continue]").forEach((a) => {
+      const n = nextModule();
+      const started = Object.keys(store.get("done", {})).length > 0;
+      if (n < 0) { a.href = new URL("play/final-quiz/", siteRoot()).href; a.textContent = "🏆 Take the final quiz"; }
+      else { a.href = moduleUrl(n); a.textContent = started ? "▶ Continue: " + MODULES[n][1] : "🚀 Start learning"; }
+    });
+  }
+  function setupChrome() {
+    if (!document.querySelector(".aiqa-readbar")) {
+      const bar = h("div", { class: "aiqa-readbar", "aria-hidden": "true" });
+      document.body.append(bar);
+      const onScroll = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+      };
+      addEventListener("scroll", onScroll, { passive: true });
+      if (window.document$) window.document$.subscribe(() => setTimeout(onScroll, 50));
+    }
+    document.querySelectorAll(".aiqa-tile:not([data-glow])").forEach((t) => {
+      t.dataset.glow = "1";
+      t.addEventListener("pointermove", (e) => {
+        const r = t.getBoundingClientRect();
+        t.style.setProperty("--mx", e.clientX - r.left + "px");
+        t.style.setProperty("--my", e.clientY - r.top + "px");
+      });
+    });
+    decorateTiles();
+  }
+
   function mountAll() {
     document.querySelectorAll("[data-widget]").forEach((el) => {
       if (el.dataset.mounted) return;
@@ -400,6 +476,7 @@
       el.classList.add("aiqa-widget");
       try { fn(el); } catch (e) { console.error("Widget failed", el.dataset.widget, e); }
     });
+    setupChrome();
   }
   if (window.document$ && window.document$.subscribe) window.document$.subscribe(mountAll);
   else document.addEventListener("DOMContentLoaded", mountAll);

@@ -7,6 +7,7 @@ A free, interactive learning site about **testing and evaluating AI systems**: e
 ## What's inside
 
 - **10 learning modules**, each with a TL;DR, Mermaid diagrams, a running example (the *Pedal & Volt* e-bike support bot), common mistakes, a quiz and curated links.
+- **Modern, game-like UI**: dark-first "eval lab" design, progress tracking with XP and levels, done/up-next badges, confetti for perfect scores.
 - **Interactive widgets** (vanilla JS, no tracking): non-determinism simulator, Cohen's kappa calculator, pass@k vs pass^k, McNemar test, LLM-judge TPR/TNR playground, retrieval metrics and an eval picker.
 - **Games**: *Spot the failure* (label 10 realistic traces) and a final quiz, with XP, levels and progress saved in your browser only.
 - **Toolbox**: tools map, copy-paste templates (rubric, judge prompt, pytest eval) and a glossary.
@@ -41,10 +42,18 @@ The repo includes `vercel.json` (install requirements, `mkdocs build --strict`, 
 
 Python · MkDocs Material · Mermaid · MathJax · vanilla JavaScript · GitHub Actions · Vercel
 
+## Quality & maintenance
+
+- **CI** runs the unit tests and a strict build (broken internal links fail) on every push.
+- A **weekly link check** (`scripts/check_links.py`) opens an issue when a resource link breaks.
+- Every lesson shows a **last reviewed** date and a **Report a problem** link.
+- See the [roadmap](ROADMAP.md) for what's next.
+
 ## Contributing
 
-Corrections and resource suggestions are welcome via issues or pull requests. Learning content is written by hand; news is collected automatically and only links to the original sources.
+Corrections and resource suggestions are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and use the issue templates. Learning content is written by hand; news is collected automatically and only links to the original sources.
 
 ## License
 
-Content © Zina El Nahel. Code under the MIT License.
+- **Content** (`docs/`, except auto-collected news): [CC BY 4.0](LICENSE-CONTENT.md): reuse and adapt freely with credit.
+- **Code**: [MIT](LICENSE).

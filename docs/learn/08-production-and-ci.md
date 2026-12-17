@@ -1,3 +1,11 @@
+---
+module: m8
+number: 8
+minutes: 35
+level: Intermediate
+reviewed: 2026-12-17
+---
+
 # 8 · Production & CI
 
 <div class="aiqa-tldr" markdown>

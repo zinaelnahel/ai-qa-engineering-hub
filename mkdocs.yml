@@ -5,30 +5,29 @@ site_url: https://ai-qa-engineering-hub.vercel.app/
 repo_url: https://github.com/zinaelnahel/ai-qa-engineering-hub
 repo_name: ai-qa-engineering-hub
 edit_uri: edit/main/docs/
-copyright: Built by Zina El Nahel · Content CC BY 4.0 · News updates daily from trusted sources
+copyright: Built by Zina El Nahel · Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT · News updates daily from trusted sources
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   icon:
     logo: material/flask-outline
     repo: fontawesome/brands/github
   favicon: assets/favicon.svg
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: deep purple
-      accent: amber
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: deep purple
-      accent: amber
+    - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
   font:
     text: Inter
     code: JetBrains Mono

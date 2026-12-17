@@ -1,0 +1,34 @@
+name: Content problem
+description: Something in a lesson, quiz or calculator is wrong or unclear
+title: "[Content] "
+labels: [content]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: URL or lesson name
+      placeholder: https://ai-qa-engineering-hub.vercel.app/learn/06-llm-judges/
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Factual error
+        - Unclear or confusing explanation
+        - Wrong quiz answer or explanation
+        - Calculator / widget gives a wrong result
+        - Outdated information
+        - Broken link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's wrong, and what should it say?
+      description: Quote the sentence if you can, and link a source for factual corrections.
+    validations:
+      required: true

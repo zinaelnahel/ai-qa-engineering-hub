@@ -23,7 +23,7 @@ flowchart TB
 
 Mark modules complete at the bottom of each lesson, and earn XP from quizzes and games. Levels go from **Curious Tester** to **Eval Architect**.
 
-<div data-widget="progress" data-base="../../learn/"></div>
+<div data-widget="progress"></div>
 
 ## Suggested weekly plan
 

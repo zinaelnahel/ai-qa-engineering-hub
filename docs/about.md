@@ -24,6 +24,12 @@ flowchart LR
 
 Python · [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) · Mermaid diagrams · vanilla JavaScript widgets · GitHub Actions · Vercel. Your progress is stored only in your browser.
 
-## Contribute
+## Quality & review
 
-Found a mistake or a great resource? Open an issue or pull request on [GitHub](https://github.com/zinaelnahel/ai-qa-engineering-hub).
+- Every lesson shows the date it was **last reviewed** and a **⚑ Report a problem** link.
+- A weekly job checks every resource link and opens an issue when one breaks.
+- Corrections are welcome: see the [contribution guide](https://github.com/zinaelnahel/ai-qa-engineering-hub/blob/main/CONTRIBUTING.md) and the [roadmap](https://github.com/zinaelnahel/ai-qa-engineering-hub/blob/main/ROADMAP.md).
+
+## Licence
+
+The learning content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse and adapt it, even commercially, as long as you credit **"AI QA Engineering Hub by Zina El Nahel"** and link back. The code is MIT-licensed. News items belong to their original publishers.
