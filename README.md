@@ -1,17 +1,17 @@
 # 🧪 AI QA Engineering Hub
 
-**Free, hands-on learning material for QA engineers moving into AI QA, with references to the original research and practice.** An interactive learning site about **testing and evaluating AI systems**: error analysis, rubrics, LLM judges, RAG and agent evals, CI gates, red-teaming and AI regulation. It updates itself every day with new research, tool releases and articles.
+**Free, hands-on learning material on AI evals, quality, security and responsible AI, for QA engineers moving into AI QA and anyone interested, with references to the original research and practice.** An interactive learning site about **testing and evaluating AI systems**: error analysis, rubrics, LLM judges, RAG and agent evals, CI gates, red-teaming and AI regulation. It updates itself every day with new research, tool releases and articles.
 
 **Live site:** https://ai-qa-engineering-hub.vercel.app/
 
 ## What's inside
 
-- **10 learning modules**, each with a TL;DR, Mermaid diagrams, a running example (the *Pedal & Volt* e-bike support bot), common mistakes, a quiz and curated links.
+- **11 learning modules** (including fairness & responsible AI), each with a TL;DR, Mermaid diagrams, a running example (the *Pedal & Volt* e-bike support bot), common mistakes, a quiz and curated links.
 - **Modern, game-like UI**: dark-first "eval lab" design, progress tracking with XP and levels, done/up-next badges, confetti for perfect scores.
 - **Interactive widgets** (vanilla JS, no tracking): non-determinism simulator, Cohen's kappa calculator, pass@k vs pass^k, McNemar test, LLM-judge TPR/TNR playground, retrieval metrics and an eval picker.
 - **Games**: *Spot the failure* (label 10 realistic traces) and a final quiz, with XP, levels and progress saved in your browser only.
 - **Toolbox**: tools map, copy-paste templates (rubric, judge prompt, pytest eval) and a glossary.
-- **Career**: interview questions and portfolio project ideas.
+- **Career track**: mock interview simulator, skills self-check, flashcards, a 90-day roadmap, CV help and portfolio ideas.
 - **Daily news**: research, tool releases and articles about AI quality, links only.
 
 ## How the daily update works

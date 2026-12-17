@@ -3,15 +3,15 @@ hide:
   - navigation
   - toc
 title: Learn to test AI like a pro
-description: "Free, hands-on learning material for QA engineers moving into AI QA. LLM evals, judges, RAG and agent testing, red-teaming and interview prep, with references to the original research. No sign-up."
+description: "Free, hands-on learning material on AI evals, quality, security and responsible AI, for QA engineers moving into AI QA and anyone interested. Interactive tools, interview prep and references to the original research. No sign-up."
 ---
 
 <div class="aiqa-hero">
   <div>
-    <span class="aiqa-kicker"><span class="dot"></span> For QA engineers moving into AI QA</span>
+    <span class="aiqa-kicker"><span class="dot"></span> Evals · Quality · Security · Responsible AI</span>
     <h1>Learn to <span class="grad">test AI</span><br>like a pro</h1>
-    <p class="aiqa-lead">Free, hands-on learning material for QA engineers moving into AI QA. Every topic links to its sources.</p>
-    <p>AI apps fail in ways normal software never does: confident wrong answers, invented policies, agents that "complete" tasks they never did. Learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons.</p>
+    <p class="aiqa-lead">Free, hands-on learning material on AI evals, quality, security and responsible AI.</p>
+    <p>Written for <strong>QA engineers moving into AI QA</strong> and anyone curious. AI apps fail in ways normal software never does; learn to <strong>find, measure and fix</strong> those failures with games, live calculators and plain-language lessons, each linked to its sources.</p>
     <p>
       <a class="md-button md-button--primary" data-continue href="start/">🚀 Start learning</a>
       <a class="md-button" href="play/spot-the-failure/">🎮 Play a game</a>
@@ -35,7 +35,7 @@ description: "Free, hands-on learning material for QA engineers moving into AI Q
 </div>
 
 <div class="aiqa-stats">
-  <div class="aiqa-stat-card"><b>10</b><span>hands-on modules</span></div>
+  <div class="aiqa-stat-card"><b>11</b><span>hands-on modules</span></div>
   <div class="aiqa-stat-card"><b>8</b><span>live calculators & simulators</span></div>
   <div class="aiqa-stat-card"><b>100+</b><span>quiz, game & interview questions</span></div>
   <div class="aiqa-stat-card"><b>Daily</b><span>news from trusted sources</span></div>
@@ -54,6 +54,7 @@ description: "Free, hands-on learning material for QA engineers moving into AI Q
   <a class="aiqa-tile" data-module="m8" href="learn/08-production-and-ci/"><span class="num">08</span><span class="emoji-big">🚦</span><strong>Production & CI</strong><span class="aiqa-muted">Gates, tracing, sampling, monitoring</span><span class="aiqa-tile-meta"><span class="chip">⏱ 35 min</span><span class="chip">Intermediate</span></span></a>
   <a class="aiqa-tile" data-module="m9" href="learn/09-red-teaming-and-safety/"><span class="num">09</span><span class="emoji-big">🛡️</span><strong>Red-teaming & safety</strong><span class="aiqa-muted">Prompt injection, jailbreaks, guardrails</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Advanced</span></span></a>
   <a class="aiqa-tile" data-module="m10" href="learn/10-regulation-and-governance/"><span class="num">10</span><span class="emoji-big">🏛️</span><strong>Regulation & governance</strong><span class="aiqa-muted">EU AI Act, NIST AI RMF, ISO/IEC 42001</span><span class="aiqa-tile-meta"><span class="chip">⏱ 30 min</span><span class="chip">Beginner</span></span></a>
+  <a class="aiqa-tile" data-module="m11" href="learn/11-fairness-and-responsible-ai/"><span class="num">11</span><span class="emoji-big">⚖️</span><strong>Fairness & responsible AI</strong><span class="aiqa-muted">Bias testing, per-group results, transparency</span><span class="aiqa-tile-meta"><span class="chip">⏱ 40 min</span><span class="chip">Intermediate</span></span></a>
 </div>
 
 ## Getting ready for an AI QA job?

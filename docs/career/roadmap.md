@@ -25,7 +25,7 @@ flowchart LR
 | **LLM Evaluation Engineer** | Design datasets, metrics and judges; statistics on results | evaluation, LLM-as-a-judge, metrics, benchmarks |
 | **AI Test Automation Engineer** | Automate evals in CI, tracing, tooling | pytest, CI/CD, promptfoo, DeepEval, observability |
 | **AI Red Teamer** / AI Security Tester | Attack AI systems: prompt injection, data leakage, jailbreaks | red teaming, OWASP LLM, adversarial testing |
-| **Responsible AI / AI Governance Analyst** | Risk assessments, documentation, compliance evidence | EU AI Act, NIST AI RMF, ISO/IEC 42001, risk |
+| **Responsible AI / AI Governance Analyst** | Fairness and bias testing, risk assessments, documentation, compliance evidence | responsible AI, fairness, bias, EU AI Act, NIST AI RMF, ISO/IEC 42001 |
 
 !!! tip "Search tip"
     Many roles don't say "QA". Search job boards for **"LLM evaluation"**, **"evals"**, **"AI quality"**, **"red teaming"** and **"Applied AI engineer evaluation"** as well as "AI QA".
@@ -46,7 +46,7 @@ flowchart LR
 | 5 | Build a tiny RAG app over 10-20 documents (a tutorial is fine). | It answers questions from your documents. |
 | 6 | Module [6](../learn/06-llm-judges.md). Write one LLM judge and check it against 30+ of your own labels. | You can report its TPR and TNR. |
 | 7 | Modules [7](../learn/07-agents-and-multi-turn.md) and [8](../learn/08-production-and-ci.md). Put your evals in a GitHub Action. | A pull request shows pass/fail per failure mode. |
-| 8 | Modules [9](../learn/09-red-teaming-and-safety.md) and [10](../learn/10-regulation-and-governance.md). Add 15 prompt-injection cases. | Your gate blocks a deliberately vulnerable prompt. |
+| 8 | Modules [9](../learn/09-red-teaming-and-safety.md), [10](../learn/10-regulation-and-governance.md) and [11](../learn/11-fairness-and-responsible-ai.md). Add 15 prompt-injection cases and 10 counterfactual pairs. | Your gate blocks a deliberately vulnerable prompt. |
 
 ## Days 61-90: prove & apply
 

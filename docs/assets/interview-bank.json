@@ -10,568 +10,2642 @@
     "production": "Production & CI",
     "security": "Security & red-teaming",
     "governance": "Regulation & governance",
+    "ethics": "Responsible AI & fairness",
     "design": "Eval system design",
     "background": "Your QA background"
   },
   "questions": [
     {
-      "id": "f1", "cat": "fundamentals", "level": "core", "type": "concept", "time": 120,
+      "id": "f1",
+      "cat": "fundamentals",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "How is testing an LLM application different from testing traditional software?",
       "points": [
-        {"t": "Outputs are non-deterministic, so one run proves little: run several times and report rates", "kw": ["non-determin", "nondetermin", "random", "differ each", "several times", "multiple runs", "repeat"]},
-        {"t": "Many acceptable answers, so exact-match assertions don't work: check properties, references or rubrics", "kw": ["exact match", "assertequal", "many correct", "many acceptable", "rubric", "propert", "reference"]},
-        {"t": "Failures are fluent and silent (hallucinations), so you must read outputs", "kw": ["hallucinat", "confident", "fluent", "silent", "look correct", "read output", "read trace"]},
-        {"t": "Behaviour depends on prompt, context, model version and tools, so pin versions and run regressions", "kw": ["model version", "pin", "regression", "prompt change", "context"]}
+        {
+          "t": "Outputs are non-deterministic, so one run proves little: run several times and report rates",
+          "kw": [
+            "non-determin",
+            "nondetermin",
+            "random",
+            "differ each",
+            "several times",
+            "multiple runs",
+            "repeat"
+          ]
+        },
+        {
+          "t": "Many acceptable answers, so exact-match assertions don't work: check properties, references or rubrics",
+          "kw": [
+            "exact match",
+            "assertequal",
+            "many correct",
+            "many acceptable",
+            "rubric",
+            "propert",
+            "reference"
+          ]
+        },
+        {
+          "t": "Failures are fluent and silent (hallucinations), so you must read outputs",
+          "kw": [
+            "hallucinat",
+            "confident",
+            "fluent",
+            "silent",
+            "look correct",
+            "read output",
+            "read trace"
+          ]
+        },
+        {
+          "t": "Behaviour depends on prompt, context, model version and tools, so pin versions and run regressions",
+          "kw": [
+            "model version",
+            "pin",
+            "regression",
+            "prompt change",
+            "context"
+          ]
+        }
       ],
       "outline": "Contrast the two worlds: deterministic code with one expected output vs a distribution of outputs. Then say what you do about it: repeated runs and rates, property/rubric-based checks instead of exact match, reading real traces to find fluent failures, and pinned versions plus regression suites.",
-      "followups": ["How many repeats would you run per test case, and why?", "Give an example of a property-based check for a chatbot answer."],
-      "pitfalls": ["Only saying 'it's random' without explaining how you test around it", "Claiming temperature 0 makes it deterministic"],
+      "followups": [
+        "How many repeats would you run per test case, and why?",
+        "Give an example of a property-based check for a chatbot answer."
+      ],
+      "pitfalls": [
+        "Only saying 'it's random' without explaining how you test around it",
+        "Claiming temperature 0 makes it deterministic"
+      ],
       "module": "learn/01-why-ai-is-hard-to-test/",
-      "refs": [{"title": "Defeating Nondeterminism in LLM Inference (Thinking Machines)", "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"}]
+      "refs": [
+        {
+          "title": "Defeating Nondeterminism in LLM Inference (Thinking Machines)",
+          "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+        }
+      ]
     },
     {
-      "id": "f2", "cat": "fundamentals", "level": "core", "type": "concept", "time": 90,
+      "id": "f2",
+      "cat": "fundamentals",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
       "q": "If you set temperature to 0, are LLM outputs deterministic? Why does it matter for testing?",
       "points": [
-        {"t": "No, not guaranteed: outputs can still vary", "kw": ["no", "not guaranteed", "still vary", "not determin"]},
-        {"t": "Causes include server-side batching / floating-point effects, not just sampling", "kw": ["batch", "floating", "infrastructure", "server", "hardware", "kernel"]},
-        {"t": "So tests need repeats and rates, not single-run assertions", "kw": ["repeat", "several runs", "rate", "multiple runs", "pass^k", "pass rate"]}
+        {
+          "t": "No, not guaranteed: outputs can still vary",
+          "kw": [
+            "no",
+            "not guaranteed",
+            "still vary",
+            "not determin"
+          ]
+        },
+        {
+          "t": "Causes include server-side batching / floating-point effects, not just sampling",
+          "kw": [
+            "batch",
+            "floating",
+            "infrastructure",
+            "server",
+            "hardware",
+            "kernel"
+          ]
+        },
+        {
+          "t": "So tests need repeats and rates, not single-run assertions",
+          "kw": [
+            "repeat",
+            "several runs",
+            "rate",
+            "multiple runs",
+            "pass^k",
+            "pass rate"
+          ]
+        }
       ],
       "outline": "Temperature 0 makes sampling greedy but doesn't guarantee identical outputs; inference-side effects like batching can change results. Practical consequence: never trust a single run; use repeats and report pass rates.",
-      "followups": ["What would you log so you can reproduce a surprising result later?"],
-      "pitfalls": ["Answering 'yes, temperature 0 is deterministic'"],
+      "followups": [
+        "What would you log so you can reproduce a surprising result later?"
+      ],
+      "pitfalls": [
+        "Answering 'yes, temperature 0 is deterministic'"
+      ],
       "module": "learn/01-why-ai-is-hard-to-test/",
-      "refs": [{"title": "Defeating Nondeterminism in LLM Inference", "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"}]
+      "refs": [
+        {
+          "title": "Defeating Nondeterminism in LLM Inference",
+          "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+        }
+      ]
     },
     {
-      "id": "f3", "cat": "fundamentals", "level": "core", "type": "concept", "time": 120,
+      "id": "f3",
+      "cat": "fundamentals",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "What is an 'eval', and how is it different from a unit test?",
       "points": [
-        {"t": "An eval measures a quality (often a rate) across many cases, not a single pass/fail", "kw": ["rate", "many cases", "dataset", "measure", "percentage", "across"]},
-        {"t": "Evals can use code checks, human labels or LLM judges", "kw": ["code check", "human", "judge", "llm-as", "llm as"]},
-        {"t": "Results are compared to thresholds or a baseline, not just green/red", "kw": ["threshold", "baseline", "gate", "compare"]},
-        {"t": "Unit tests still have a place for deterministic parts (parsing, tools, formatting)", "kw": ["unit test", "deterministic part", "parsing", "schema", "format"]}
+        {
+          "t": "An eval measures a quality (often a rate) across many cases, not a single pass/fail",
+          "kw": [
+            "rate",
+            "many cases",
+            "dataset",
+            "measure",
+            "percentage",
+            "across"
+          ]
+        },
+        {
+          "t": "Evals can use code checks, human labels or LLM judges",
+          "kw": [
+            "code check",
+            "human",
+            "judge",
+            "llm-as",
+            "llm as"
+          ]
+        },
+        {
+          "t": "Results are compared to thresholds or a baseline, not just green/red",
+          "kw": [
+            "threshold",
+            "baseline",
+            "gate",
+            "compare"
+          ]
+        },
+        {
+          "t": "Unit tests still have a place for deterministic parts (parsing, tools, formatting)",
+          "kw": [
+            "unit test",
+            "deterministic part",
+            "parsing",
+            "schema",
+            "format"
+          ]
+        }
       ],
       "outline": "An eval is a repeatable measurement of some behaviour over a dataset: you get a rate per failure mode and compare it to a threshold or baseline. It can use code checks, human review or validated LLM judges. Unit tests remain useful for the deterministic pieces around the model.",
-      "followups": ["What's the smallest useful eval you'd set up on day one?"],
-      "pitfalls": ["Treating evals as a single 'accuracy' number"],
+      "followups": [
+        "What's the smallest useful eval you'd set up on day one?"
+      ],
+      "pitfalls": [
+        "Treating evals as a single 'accuracy' number"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Your AI Product Needs Evals (Hamel Husain)", "url": "https://hamel.dev/blog/posts/evals/"}]
+      "refs": [
+        {
+          "title": "Your AI Product Needs Evals (Hamel Husain)",
+          "url": "https://hamel.dev/blog/posts/evals/"
+        }
+      ]
     },
     {
-      "id": "e1", "cat": "error-analysis", "level": "core", "type": "scenario", "time": 180,
+      "id": "e1",
+      "cat": "error-analysis",
+      "level": "core",
+      "type": "scenario",
+      "time": 180,
       "q": "You join a team that has an LLM support bot and no evals. What do you do in your first two weeks?",
       "points": [
-        {"t": "Collect real traces (or generate realistic ones) before choosing metrics", "kw": ["trace", "real data", "production log", "realistic", "sample"]},
-        {"t": "Read ~100 traces and write open notes on the first failure in each", "kw": ["read", "open cod", "notes", "100", "first failure", "error analysis"]},
-        {"t": "Group notes into failure modes and count them; prioritise by frequency × severity", "kw": ["failure mode", "group", "axial", "categor", "count", "priorit", "severity"]},
-        {"t": "Automate the top failure modes: code checks first, then validated judges", "kw": ["automat", "code check", "judge", "regex", "assert"]},
-        {"t": "Set up a regression set and CI gate, then iterate", "kw": ["regression", "ci", "gate", "pipeline", "baseline"]}
+        {
+          "t": "Collect real traces (or generate realistic ones) before choosing metrics",
+          "kw": [
+            "trace",
+            "real data",
+            "production log",
+            "realistic",
+            "sample"
+          ]
+        },
+        {
+          "t": "Read ~100 traces and write open notes on the first failure in each",
+          "kw": [
+            "read",
+            "open cod",
+            "notes",
+            "100",
+            "first failure",
+            "error analysis"
+          ]
+        },
+        {
+          "t": "Group notes into failure modes and count them; prioritise by frequency × severity",
+          "kw": [
+            "failure mode",
+            "group",
+            "axial",
+            "categor",
+            "count",
+            "priorit",
+            "severity"
+          ]
+        },
+        {
+          "t": "Automate the top failure modes: code checks first, then validated judges",
+          "kw": [
+            "automat",
+            "code check",
+            "judge",
+            "regex",
+            "assert"
+          ]
+        },
+        {
+          "t": "Set up a regression set and CI gate, then iterate",
+          "kw": [
+            "regression",
+            "ci",
+            "gate",
+            "pipeline",
+            "baseline"
+          ]
+        }
       ],
       "outline": "Start with data, not tools: get traces, do error analysis (open notes, then group into failure modes), count and prioritise by frequency × impact. Write rubrics for the top modes, automate them with code checks where possible and validated judges otherwise, add a regression set and a CI gate, then repeat the loop.",
-      "followups": ["How do you know when you've read enough traces?", "Who should own the labels?"],
-      "pitfalls": ["Starting with 'I'd install framework X and enable all its metrics'", "Generic metrics like 'helpfulness' before reading data"],
+      "followups": [
+        "How do you know when you've read enough traces?",
+        "Who should own the labels?"
+      ],
+      "pitfalls": [
+        "Starting with 'I'd install framework X and enable all its metrics'",
+        "Generic metrics like 'helpfulness' before reading data"
+      ],
       "module": "learn/02-error-analysis/",
-      "refs": [{"title": "LLM Evals FAQ (Husain & Shankar)", "url": "https://hamel.dev/blog/posts/evals-faq/"}]
+      "refs": [
+        {
+          "title": "LLM Evals FAQ (Husain & Shankar)",
+          "url": "https://hamel.dev/blog/posts/evals-faq/"
+        }
+      ]
     },
     {
-      "id": "e2", "cat": "error-analysis", "level": "core", "type": "concept", "time": 120,
+      "id": "e2",
+      "cat": "error-analysis",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "Explain open coding and axial coding in the context of LLM error analysis.",
       "points": [
-        {"t": "Open coding: free-text notes per trace, no predefined categories", "kw": ["free", "note", "no categor", "without categor", "per trace", "open cod"]},
-        {"t": "Note the first / most upstream failure", "kw": ["first", "upstream", "root"]},
-        {"t": "Axial coding: cluster notes into named, actionable failure modes", "kw": ["cluster", "group", "failure mode", "taxonomy", "categor", "axial"]},
-        {"t": "Count them and stop at saturation (no new modes appearing)", "kw": ["count", "saturation", "no new", "stop"]}
+        {
+          "t": "Open coding: free-text notes per trace, no predefined categories",
+          "kw": [
+            "free",
+            "note",
+            "no categor",
+            "without categor",
+            "per trace",
+            "open cod"
+          ]
+        },
+        {
+          "t": "Note the first / most upstream failure",
+          "kw": [
+            "first",
+            "upstream",
+            "root"
+          ]
+        },
+        {
+          "t": "Axial coding: cluster notes into named, actionable failure modes",
+          "kw": [
+            "cluster",
+            "group",
+            "failure mode",
+            "taxonomy",
+            "categor",
+            "axial"
+          ]
+        },
+        {
+          "t": "Count them and stop at saturation (no new modes appearing)",
+          "kw": [
+            "count",
+            "saturation",
+            "no new",
+            "stop"
+          ]
+        }
       ],
       "outline": "Open coding = read each trace and write a short, concrete note about the first thing that went wrong, without categories. Axial coding = group those notes into specific failure modes, then count them. Keep reading until new traces stop revealing new modes.",
-      "followups": ["Can an LLM do the coding for you? What's the risk?"],
-      "pitfalls": ["Defining categories before reading traces"],
+      "followups": [
+        "Can an LLM do the coding for you? What's the risk?"
+      ],
+      "pitfalls": [
+        "Defining categories before reading traces"
+      ],
       "module": "learn/02-error-analysis/",
-      "refs": [{"title": "LLM Evals FAQ", "url": "https://hamel.dev/blog/posts/evals-faq/"}, {"title": "Who Validates the Validators? (Shankar et al.)", "url": "https://arxiv.org/abs/2404.12272"}]
+      "refs": [
+        {
+          "title": "LLM Evals FAQ",
+          "url": "https://hamel.dev/blog/posts/evals-faq/"
+        },
+        {
+          "title": "Who Validates the Validators? (Shankar et al.)",
+          "url": "https://arxiv.org/abs/2404.12272"
+        }
+      ]
     },
     {
-      "id": "e3", "cat": "error-analysis", "level": "core", "type": "concept", "time": 90,
+      "id": "e3",
+      "cat": "error-analysis",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
       "q": "Why are binary pass/fail rubrics usually better than 1-5 rating scales?",
       "points": [
-        {"t": "People agree more on binary decisions", "kw": ["agree", "consistent", "agreement", "kappa"]},
-        {"t": "Results are actionable: 'fails X on 6%' vs 'average 3.7'", "kw": ["action", "specific", "average", "hide", "what to fix"]},
-        {"t": "Easier to automate and validate a judge against", "kw": ["automat", "judge", "validate", "tpr", "tnr"]},
-        {"t": "Need nuance? Use several binary checks", "kw": ["several", "multiple binary", "split", "per failure mode"]}
+        {
+          "t": "People agree more on binary decisions",
+          "kw": [
+            "agree",
+            "consistent",
+            "agreement",
+            "kappa"
+          ]
+        },
+        {
+          "t": "Results are actionable: 'fails X on 6%' vs 'average 3.7'",
+          "kw": [
+            "action",
+            "specific",
+            "average",
+            "hide",
+            "what to fix"
+          ]
+        },
+        {
+          "t": "Easier to automate and validate a judge against",
+          "kw": [
+            "automat",
+            "judge",
+            "validate",
+            "tpr",
+            "tnr"
+          ]
+        },
+        {
+          "t": "Need nuance? Use several binary checks",
+          "kw": [
+            "several",
+            "multiple binary",
+            "split",
+            "per failure mode"
+          ]
+        }
       ],
       "outline": "Binary decisions are easier to apply consistently, so agreement is higher; they point at a specific fix; and they're easier to automate and validate. If you need nuance, break it into multiple binary checks rather than one scale.",
-      "followups": ["How would you measure whether two reviewers apply a rubric the same way?"],
-      "pitfalls": ["Saying scales are 'more precise' without addressing agreement"],
+      "followups": [
+        "How would you measure whether two reviewers apply a rubric the same way?"
+      ],
+      "pitfalls": [
+        "Saying scales are 'more precise' without addressing agreement"
+      ],
       "module": "learn/03-rubrics-and-agreement/",
-      "refs": [{"title": "Creating an LLM-as-a-Judge That Drives Business Results", "url": "https://hamel.dev/blog/posts/llm-judge/"}]
+      "refs": [
+        {
+          "title": "Creating an LLM-as-a-Judge That Drives Business Results",
+          "url": "https://hamel.dev/blog/posts/llm-judge/"
+        }
+      ]
     },
     {
-      "id": "m1", "cat": "metrics", "level": "core", "type": "concept", "time": 120,
+      "id": "m1",
+      "cat": "metrics",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "Two reviewers agree on 92% of labels. Is that good? How would you check?",
       "points": [
-        {"t": "Not necessarily: raw agreement can be high by chance when most items pass", "kw": ["chance", "imbalanc", "most pass", "base rate", "misleading"]},
-        {"t": "Use Cohen's kappa, which corrects for chance agreement", "kw": ["kappa", "cohen"]},
-        {"t": "Look specifically at agreement on failures", "kw": ["failure", "disagree", "on fail"]},
-        {"t": "Fix the rubric where they disagree and re-check on fresh traces", "kw": ["rubric", "edge case", "fresh", "new traces", "rewrite"]}
+        {
+          "t": "Not necessarily: raw agreement can be high by chance when most items pass",
+          "kw": [
+            "chance",
+            "imbalanc",
+            "most pass",
+            "base rate",
+            "misleading"
+          ]
+        },
+        {
+          "t": "Use Cohen's kappa, which corrects for chance agreement",
+          "kw": [
+            "kappa",
+            "cohen"
+          ]
+        },
+        {
+          "t": "Look specifically at agreement on failures",
+          "kw": [
+            "failure",
+            "disagree",
+            "on fail"
+          ]
+        },
+        {
+          "t": "Fix the rubric where they disagree and re-check on fresh traces",
+          "kw": [
+            "rubric",
+            "edge case",
+            "fresh",
+            "new traces",
+            "rewrite"
+          ]
+        }
       ],
       "outline": "Raw agreement is misleading with imbalanced labels. Compute Cohen's kappa; below ~0.6 the rubric probably needs work. Review disagreements, add edge cases to the rubric, and re-measure on new traces.",
-      "followups": ["What kappa would you accept before automating with a judge?"],
-      "pitfalls": ["Accepting 92% without asking about class balance"],
+      "followups": [
+        "What kappa would you accept before automating with a judge?"
+      ],
+      "pitfalls": [
+        "Accepting 92% without asking about class balance"
+      ],
       "module": "learn/03-rubrics-and-agreement/",
-      "refs": [{"title": "Interrater reliability: the kappa statistic (McHugh)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/"}]
+      "refs": [
+        {
+          "title": "Interrater reliability: the kappa statistic (McHugh)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/"
+        }
+      ]
     },
     {
-      "id": "m2", "cat": "metrics", "level": "core", "type": "concept", "time": 120,
+      "id": "m2",
+      "cat": "metrics",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "What's the difference between pass@k and pass^k? When do you use each?",
       "points": [
-        {"t": "pass@k: at least one of k attempts succeeds", "kw": ["at least one", "any of", "one of k", "best of"]},
-        {"t": "pass^k: all k attempts succeed (reliability)", "kw": ["all k", "every", "all attempts", "consistent", "reliab"]},
-        {"t": "pass@k fits when a human picks the best (code suggestions); pass^k fits customer-facing consistency", "kw": ["customer", "support", "user", "code suggestion", "human picks", "pick the best"]},
-        {"t": "Measure from repeated runs per question; failures cluster, so p^k is only an approximation", "kw": ["repeated", "per question", "cluster", "independ", "estimat"]}
+        {
+          "t": "pass@k: at least one of k attempts succeeds",
+          "kw": [
+            "at least one",
+            "any of",
+            "one of k",
+            "best of"
+          ]
+        },
+        {
+          "t": "pass^k: all k attempts succeed (reliability)",
+          "kw": [
+            "all k",
+            "every",
+            "all attempts",
+            "consistent",
+            "reliab"
+          ]
+        },
+        {
+          "t": "pass@k fits when a human picks the best (code suggestions); pass^k fits customer-facing consistency",
+          "kw": [
+            "customer",
+            "support",
+            "user",
+            "code suggestion",
+            "human picks",
+            "pick the best"
+          ]
+        },
+        {
+          "t": "Measure from repeated runs per question; failures cluster, so p^k is only an approximation",
+          "kw": [
+            "repeated",
+            "per question",
+            "cluster",
+            "independ",
+            "estimat"
+          ]
+        }
       ],
       "outline": "pass@k = probability at least one of k tries works; pass^k = probability all k work. A 75%-correct bot looks fine on one try but gets three in a row right only ~42% of the time if runs were independent. Measure pass^k from repeated runs per question because real failures cluster.",
-      "followups": ["How would you compute pass^3 from 8 runs per question?"],
-      "pitfalls": ["Mixing up the two", "Assuming runs are independent without saying so"],
+      "followups": [
+        "How would you compute pass^3 from 8 runs per question?"
+      ],
+      "pitfalls": [
+        "Mixing up the two",
+        "Assuming runs are independent without saying so"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "τ-bench (pass^k)", "url": "https://arxiv.org/abs/2406.12045"}]
+      "refs": [
+        {
+          "title": "τ-bench (pass^k)",
+          "url": "https://arxiv.org/abs/2406.12045"
+        }
+      ]
     },
     {
-      "id": "m3", "cat": "metrics", "level": "senior", "type": "scenario", "time": 180,
+      "id": "m3",
+      "cat": "metrics",
+      "level": "senior",
+      "type": "scenario",
+      "time": 180,
       "q": "A prompt change moves your eval from 82% to 86% on 100 cases. Your PM wants to ship. What do you say?",
       "points": [
-        {"t": "Check it's the same cases, pinned model and enough repeats (paired comparison)", "kw": ["same cases", "paired", "pinned", "repeat", "version"]},
-        {"t": "Look at the cases that flipped in both directions", "kw": ["flip", "fixed", "broke", "discordant", "regress"]},
-        {"t": "Test significance (McNemar or bootstrap); 4 points on 100 cases may be noise", "kw": ["mcnemar", "bootstrap", "significan", "confidence interval", "noise", "luck"]},
-        {"t": "Check per-failure-mode results, especially safety-critical ones", "kw": ["per failure", "failure mode", "safety", "breakdown", "critical"]},
-        {"t": "Recommend: ship if no critical regressions, or add cases to confirm", "kw": ["recommend", "more cases", "ship if", "decision"]}
+        {
+          "t": "Check it's the same cases, pinned model and enough repeats (paired comparison)",
+          "kw": [
+            "same cases",
+            "paired",
+            "pinned",
+            "repeat",
+            "version"
+          ]
+        },
+        {
+          "t": "Look at the cases that flipped in both directions",
+          "kw": [
+            "flip",
+            "fixed",
+            "broke",
+            "discordant",
+            "regress"
+          ]
+        },
+        {
+          "t": "Test significance (McNemar or bootstrap); 4 points on 100 cases may be noise",
+          "kw": [
+            "mcnemar",
+            "bootstrap",
+            "significan",
+            "confidence interval",
+            "noise",
+            "luck"
+          ]
+        },
+        {
+          "t": "Check per-failure-mode results, especially safety-critical ones",
+          "kw": [
+            "per failure",
+            "failure mode",
+            "safety",
+            "breakdown",
+            "critical"
+          ]
+        },
+        {
+          "t": "Recommend: ship if no critical regressions, or add cases to confirm",
+          "kw": [
+            "recommend",
+            "more cases",
+            "ship if",
+            "decision"
+          ]
+        }
       ],
       "outline": "Don't argue about the 4 points; look at what flipped. Confirm it's a paired comparison on the same pinned setup, count fixed vs broken cases, run McNemar or a bootstrap interval, and check per-failure-mode results. Then give a clear recommendation with the risk stated.",
-      "followups": ["What if 6 cases got fixed but 2 safety cases broke?"],
-      "pitfalls": ["Blocking without offering a path forward", "Declaring victory on the average"],
+      "followups": [
+        "What if 6 cases got fixed but 2 safety cases broke?"
+      ],
+      "pitfalls": [
+        "Blocking without offering a path forward",
+        "Declaring victory on the average"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Adding Error Bars to Evals (Miller)", "url": "https://arxiv.org/abs/2411.00640"}]
+      "refs": [
+        {
+          "title": "Adding Error Bars to Evals (Miller)",
+          "url": "https://arxiv.org/abs/2411.00640"
+        }
+      ]
     },
     {
-      "id": "m4", "cat": "metrics", "level": "senior", "type": "concept", "time": 90,
+      "id": "m4",
+      "cat": "metrics",
+      "level": "senior",
+      "type": "concept",
+      "time": 90,
       "q": "Why shouldn't you report a single overall quality score for an LLM feature?",
       "points": [
-        {"t": "Averages hide rare but severe failures", "kw": ["hide", "rare", "severe", "average"]},
-        {"t": "Report per failure mode with its own threshold", "kw": ["per failure", "failure mode", "threshold", "separate"]},
-        {"t": "Severity differs: safety failures may need zero tolerance", "kw": ["severity", "safety", "zero", "critical"]}
+        {
+          "t": "Averages hide rare but severe failures",
+          "kw": [
+            "hide",
+            "rare",
+            "severe",
+            "average"
+          ]
+        },
+        {
+          "t": "Report per failure mode with its own threshold",
+          "kw": [
+            "per failure",
+            "failure mode",
+            "threshold",
+            "separate"
+          ]
+        },
+        {
+          "t": "Severity differs: safety failures may need zero tolerance",
+          "kw": [
+            "severity",
+            "safety",
+            "zero",
+            "critical"
+          ]
+        }
       ],
       "outline": "One number blends very different failures. A 94% overall score can hide a 30% failure rate on returns or a single unsafe instruction. Track each failure mode separately, each with a gate matched to its severity.",
-      "followups": ["How would you present results to an executive anyway?"],
-      "pitfalls": ["Defending a 'helpfulness score'"],
+      "followups": [
+        "How would you present results to an executive anyway?"
+      ],
+      "pitfalls": [
+        "Defending a 'helpfulness score'"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Task-Specific LLM Evals that Do & Don't Work (Eugene Yan)", "url": "https://eugeneyan.com/writing/evals/"}]
+      "refs": [
+        {
+          "title": "Task-Specific LLM Evals that Do & Don't Work (Eugene Yan)",
+          "url": "https://eugeneyan.com/writing/evals/"
+        }
+      ]
     },
     {
-      "id": "j1", "cat": "judges", "level": "core", "type": "concept", "time": 150,
+      "id": "j1",
+      "cat": "judges",
+      "level": "core",
+      "type": "concept",
+      "time": 150,
       "q": "How do you know whether an LLM-as-a-judge can be trusted?",
       "points": [
-        {"t": "Compare it against expert human labels", "kw": ["human label", "expert", "ground truth", "compare to human", "gold"]},
-        {"t": "Split labels into train / dev / test; tune on dev, report on test once", "kw": ["split", "train", "dev", "test set", "held-out", "held out"]},
-        {"t": "Measure TPR and TNR separately, not just accuracy", "kw": ["tpr", "tnr", "true positive", "true negative", "recall", "confusion"]},
-        {"t": "Re-check after model or prompt changes; monitor drift", "kw": ["re-check", "recheck", "monitor", "drift", "model change", "update"]}
+        {
+          "t": "Compare it against expert human labels",
+          "kw": [
+            "human label",
+            "expert",
+            "ground truth",
+            "compare to human",
+            "gold"
+          ]
+        },
+        {
+          "t": "Split labels into train / dev / test; tune on dev, report on test once",
+          "kw": [
+            "split",
+            "train",
+            "dev",
+            "test set",
+            "held-out",
+            "held out"
+          ]
+        },
+        {
+          "t": "Measure TPR and TNR separately, not just accuracy",
+          "kw": [
+            "tpr",
+            "tnr",
+            "true positive",
+            "true negative",
+            "recall",
+            "confusion"
+          ]
+        },
+        {
+          "t": "Re-check after model or prompt changes; monitor drift",
+          "kw": [
+            "re-check",
+            "recheck",
+            "monitor",
+            "drift",
+            "model change",
+            "update"
+          ]
+        }
       ],
       "outline": "A judge is a classifier, so validate it like one: expert labels, train/dev/test split, iterate on dev, measure TPR and TNR on test. Accuracy alone fails on imbalanced data. Re-validate when the judge model or prompt changes.",
-      "followups": ["Your judge has TPR 0.98 and TNR 0.40. What does that mean?", "How many labels do you need?"],
-      "pitfalls": ["'I ask GPT to rate 1-10'", "Only reporting accuracy"],
+      "followups": [
+        "Your judge has TPR 0.98 and TNR 0.40. What does that mean?",
+        "How many labels do you need?"
+      ],
+      "pitfalls": [
+        "'I ask GPT to rate 1-10'",
+        "Only reporting accuracy"
+      ],
       "module": "learn/06-llm-judges/",
-      "refs": [{"title": "Evaluating the Effectiveness of LLM-Evaluators (Eugene Yan)", "url": "https://eugeneyan.com/writing/llm-evaluators/"}, {"title": "Creating an LLM-as-a-Judge That Drives Business Results", "url": "https://hamel.dev/blog/posts/llm-judge/"}]
+      "refs": [
+        {
+          "title": "Evaluating the Effectiveness of LLM-Evaluators (Eugene Yan)",
+          "url": "https://eugeneyan.com/writing/llm-evaluators/"
+        },
+        {
+          "title": "Creating an LLM-as-a-Judge That Drives Business Results",
+          "url": "https://hamel.dev/blog/posts/llm-judge/"
+        }
+      ]
     },
     {
-      "id": "j2", "cat": "judges", "level": "core", "type": "concept", "time": 120,
+      "id": "j2",
+      "cat": "judges",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "What biases do LLM judges have, and how do you reduce them?",
       "points": [
-        {"t": "Position bias in pairwise comparisons: swap order", "kw": ["position", "order", "swap", "first option"]},
-        {"t": "Verbosity bias: prefers longer answers", "kw": ["verbos", "length", "longer"]},
-        {"t": "Self-preference: favours its own model family; use a different judge model", "kw": ["self-pref", "self pref", "own model", "same family", "different model"]},
-        {"t": "Leniency: passes too easily; add FAIL examples and measure TNR", "kw": ["lenien", "too easily", "fail example", "tnr", "few-shot"]}
+        {
+          "t": "Position bias in pairwise comparisons: swap order",
+          "kw": [
+            "position",
+            "order",
+            "swap",
+            "first option"
+          ]
+        },
+        {
+          "t": "Verbosity bias: prefers longer answers",
+          "kw": [
+            "verbos",
+            "length",
+            "longer"
+          ]
+        },
+        {
+          "t": "Self-preference: favours its own model family; use a different judge model",
+          "kw": [
+            "self-pref",
+            "self pref",
+            "own model",
+            "same family",
+            "different model"
+          ]
+        },
+        {
+          "t": "Leniency: passes too easily; add FAIL examples and measure TNR",
+          "kw": [
+            "lenien",
+            "too easily",
+            "fail example",
+            "tnr",
+            "few-shot"
+          ]
+        }
       ],
       "outline": "Name the common biases (position, verbosity, self-preference, leniency) and pair each with a mitigation: swap and average, content-focused rubrics, a different model family, few-shot FAIL examples and measuring TNR.",
-      "followups": ["Why ask the judge for a reason before the verdict?"],
-      "pitfalls": ["Listing biases without mitigations"],
+      "followups": [
+        "Why ask the judge for a reason before the verdict?"
+      ],
+      "pitfalls": [
+        "Listing biases without mitigations"
+      ],
       "module": "learn/06-llm-judges/",
-      "refs": [{"title": "Judging LLM-as-a-Judge with MT-Bench (Zheng et al.)", "url": "https://arxiv.org/abs/2306.05685"}]
+      "refs": [
+        {
+          "title": "Judging LLM-as-a-Judge with MT-Bench (Zheng et al.)",
+          "url": "https://arxiv.org/abs/2306.05685"
+        }
+      ]
     },
     {
-      "id": "j3", "cat": "judges", "level": "senior", "type": "scenario", "time": 150,
+      "id": "j3",
+      "cat": "judges",
+      "level": "senior",
+      "type": "scenario",
+      "time": 150,
       "q": "Your judge passes 85% of production answers. Its TPR is 0.95 and TNR is 0.80. What's your best estimate of the true pass rate?",
       "points": [
-        {"t": "Raw judge rate is biased; correct it using TPR/TNR", "kw": ["correct", "biased", "adjust", "rogan", "formula"]},
-        {"t": "θ = (p_obs + TNR − 1) / (TPR + TNR − 1)", "kw": ["+ tnr", "tpr + tnr", "0.65", "0.75", "/ 0.75"]},
-        {"t": "≈ 0.87 (0.65 / 0.75)", "kw": ["0.87", "87", "0.866", "86.7"]},
-        {"t": "Add a confidence interval (bootstrap) since TPR/TNR are estimates", "kw": ["interval", "bootstrap", "uncertain", "estimate"]}
+        {
+          "t": "Raw judge rate is biased; correct it using TPR/TNR",
+          "kw": [
+            "correct",
+            "biased",
+            "adjust",
+            "rogan",
+            "formula"
+          ]
+        },
+        {
+          "t": "θ = (p_obs + TNR − 1) / (TPR + TNR − 1)",
+          "kw": [
+            "+ tnr",
+            "tpr + tnr",
+            "0.65",
+            "0.75",
+            "/ 0.75"
+          ]
+        },
+        {
+          "t": "≈ 0.87 (0.65 / 0.75)",
+          "kw": [
+            "0.87",
+            "87",
+            "0.866",
+            "86.7"
+          ]
+        },
+        {
+          "t": "Add a confidence interval (bootstrap) since TPR/TNR are estimates",
+          "kw": [
+            "interval",
+            "bootstrap",
+            "uncertain",
+            "estimate"
+          ]
+        }
       ],
       "outline": "Correct the observed rate for judge error: (0.85 + 0.80 − 1) / (0.95 + 0.80 − 1) = 0.65 / 0.75 ≈ 0.87. Because TPR and TNR are themselves estimates from a finite test set, report an interval (e.g. bootstrap) rather than a single number.",
-      "followups": ["What happens to the estimate if TPR + TNR is close to 1?"],
-      "pitfalls": ["Reporting 85% as the true rate"],
+      "followups": [
+        "What happens to the estimate if TPR + TNR is close to 1?"
+      ],
+      "pitfalls": [
+        "Reporting 85% as the true rate"
+      ],
       "module": "learn/06-llm-judges/",
-      "refs": [{"title": "LLM Evals FAQ", "url": "https://hamel.dev/blog/posts/evals-faq/"}]
+      "refs": [
+        {
+          "title": "LLM Evals FAQ",
+          "url": "https://hamel.dev/blog/posts/evals-faq/"
+        }
+      ]
     },
     {
-      "id": "r1", "cat": "rag", "level": "core", "type": "concept", "time": 150,
+      "id": "r1",
+      "cat": "rag",
+      "level": "core",
+      "type": "concept",
+      "time": 150,
       "q": "How would you test a RAG application?",
       "points": [
-        {"t": "Evaluate retrieval and generation separately", "kw": ["separate", "retrieval and generation", "two parts", "component"]},
-        {"t": "Retrieval metrics: hit rate, recall@k, precision@k, MRR with labelled relevant chunks", "kw": ["recall@", "precision@", "hit rate", "mrr", "reciprocal", "relevant chunk"]},
-        {"t": "Generation: groundedness/faithfulness, correctness, citation accuracy", "kw": ["grounded", "faithful", "citation", "correctness", "supported"]},
-        {"t": "Include unanswerable questions to test abstention", "kw": ["unanswerable", "abstain", "abstention", "don't know", "not in the doc"]},
-        {"t": "Use a diagnosis table to decide what to fix", "kw": ["diagnos", "which to fix", "retrieval problem", "generation problem"]}
+        {
+          "t": "Evaluate retrieval and generation separately",
+          "kw": [
+            "separate",
+            "retrieval and generation",
+            "two parts",
+            "component"
+          ]
+        },
+        {
+          "t": "Retrieval metrics: hit rate, recall@k, precision@k, MRR with labelled relevant chunks",
+          "kw": [
+            "recall@",
+            "precision@",
+            "hit rate",
+            "mrr",
+            "reciprocal",
+            "relevant chunk"
+          ]
+        },
+        {
+          "t": "Generation: groundedness/faithfulness, correctness, citation accuracy",
+          "kw": [
+            "grounded",
+            "faithful",
+            "citation",
+            "correctness",
+            "supported"
+          ]
+        },
+        {
+          "t": "Include unanswerable questions to test abstention",
+          "kw": [
+            "unanswerable",
+            "abstain",
+            "abstention",
+            "don't know",
+            "not in the doc"
+          ]
+        },
+        {
+          "t": "Use a diagnosis table to decide what to fix",
+          "kw": [
+            "diagnos",
+            "which to fix",
+            "retrieval problem",
+            "generation problem"
+          ]
+        }
       ],
       "outline": "Split it: retrieval metrics against labelled relevant chunks (hit rate, recall@k, MRR) and generation metrics (groundedness, correctness, citation accuracy, abstention on unanswerable questions). Then a 2×2 diagnosis tells you whether to fix search or the prompt/model.",
-      "followups": ["Right chunk retrieved, wrong answer: what do you fix?", "How do you build a RAG test set without real users?"],
-      "pitfalls": ["Only judging the final answer", "Synthetic questions copied verbatim from docs"],
+      "followups": [
+        "Right chunk retrieved, wrong answer: what do you fix?",
+        "How do you build a RAG test set without real users?"
+      ],
+      "pitfalls": [
+        "Only judging the final answer",
+        "Synthetic questions copied verbatim from docs"
+      ],
       "module": "learn/05-rag-evaluation/",
-      "refs": [{"title": "RAGAS paper", "url": "https://arxiv.org/abs/2309.15217"}]
+      "refs": [
+        {
+          "title": "RAGAS paper",
+          "url": "https://arxiv.org/abs/2309.15217"
+        }
+      ]
     },
     {
-      "id": "r2", "cat": "rag", "level": "core", "type": "concept", "time": 90,
+      "id": "r2",
+      "cat": "rag",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
       "q": "What is groundedness (faithfulness), and how can you measure it?",
       "points": [
-        {"t": "Every claim in the answer is supported by the retrieved context", "kw": ["supported", "claim", "context", "source"]},
-        {"t": "Split the answer into claims and verify each", "kw": ["split", "claims", "each claim", "decompos"]},
-        {"t": "Use an NLI model or a validated LLM judge", "kw": ["nli", "entail", "judge", "classifier"]},
-        {"t": "Grounded ≠ correct: the source itself can be wrong or outdated", "kw": ["not the same", "correct", "outdated", "source is wrong", "≠"]}
+        {
+          "t": "Every claim in the answer is supported by the retrieved context",
+          "kw": [
+            "supported",
+            "claim",
+            "context",
+            "source"
+          ]
+        },
+        {
+          "t": "Split the answer into claims and verify each",
+          "kw": [
+            "split",
+            "claims",
+            "each claim",
+            "decompos"
+          ]
+        },
+        {
+          "t": "Use an NLI model or a validated LLM judge",
+          "kw": [
+            "nli",
+            "entail",
+            "judge",
+            "classifier"
+          ]
+        },
+        {
+          "t": "Grounded ≠ correct: the source itself can be wrong or outdated",
+          "kw": [
+            "not the same",
+            "correct",
+            "outdated",
+            "source is wrong",
+            "≠"
+          ]
+        }
       ],
       "outline": "Groundedness asks whether each claim is backed by the provided context. Decompose the answer into claims, check each with an entailment model or validated judge, and remember grounded isn't the same as correct if the documents are wrong.",
-      "followups": ["How would you validate a framework's faithfulness score?"],
-      "pitfalls": ["Trusting a library score without human validation"],
+      "followups": [
+        "How would you validate a framework's faithfulness score?"
+      ],
+      "pitfalls": [
+        "Trusting a library score without human validation"
+      ],
       "module": "learn/05-rag-evaluation/",
-      "refs": [{"title": "Ragas docs", "url": "https://docs.ragas.io/"}]
+      "refs": [
+        {
+          "title": "Ragas docs",
+          "url": "https://docs.ragas.io/"
+        }
+      ]
     },
     {
-      "id": "r3", "cat": "rag", "level": "core", "type": "concept", "time": 60,
+      "id": "r3",
+      "cat": "rag",
+      "level": "core",
+      "type": "concept",
+      "time": 60,
       "q": "The first relevant document appears at rank 4. What is the reciprocal rank, and what does MRR tell you?",
       "points": [
-        {"t": "Reciprocal rank = 1/4 = 0.25", "kw": ["0.25", "1/4", "quarter"]},
-        {"t": "MRR averages reciprocal ranks across queries", "kw": ["average", "mean", "across queries"]},
-        {"t": "It rewards putting the right result first", "kw": ["first", "top", "rank higher", "early"]}
+        {
+          "t": "Reciprocal rank = 1/4 = 0.25",
+          "kw": [
+            "0.25",
+            "1/4",
+            "quarter"
+          ]
+        },
+        {
+          "t": "MRR averages reciprocal ranks across queries",
+          "kw": [
+            "average",
+            "mean",
+            "across queries"
+          ]
+        },
+        {
+          "t": "It rewards putting the right result first",
+          "kw": [
+            "first",
+            "top",
+            "rank higher",
+            "early"
+          ]
+        }
       ],
       "outline": "1/4 = 0.25. MRR is the mean of those values over all test queries; it rewards systems that put a relevant result at the very top, which matters when only the top chunks reach the prompt.",
-      "followups": ["When would you prefer recall@k over MRR?"],
-      "pitfalls": ["Confusing rank with score"],
+      "followups": [
+        "When would you prefer recall@k over MRR?"
+      ],
+      "pitfalls": [
+        "Confusing rank with score"
+      ],
       "module": "learn/05-rag-evaluation/",
-      "refs": [{"title": "Evaluating the Retrieval Component in LLM-Based QA", "url": "https://arxiv.org/abs/2406.06458"}]
+      "refs": [
+        {
+          "title": "Evaluating the Retrieval Component in LLM-Based QA",
+          "url": "https://arxiv.org/abs/2406.06458"
+        }
+      ]
     },
     {
-      "id": "a1", "cat": "agents", "level": "core", "type": "scenario", "time": 180,
+      "id": "a1",
+      "cat": "agents",
+      "level": "core",
+      "type": "scenario",
+      "time": 180,
       "q": "How would you test an agent that can issue refunds using tools?",
       "points": [
-        {"t": "Check end state with code in a sandbox (refund exists, right amount)", "kw": ["end state", "database", "sandbox", "refund exists", "outcome", "state"]},
-        {"t": "Tool-call checks: right tool, valid arguments", "kw": ["tool call", "argument", "right tool", "parameter"]},
-        {"t": "Trajectory constraints: eligibility before refund, no loops, step budget", "kw": ["trajector", "order", "before", "loop", "step", "eligib"]},
-        {"t": "Message matches tool log (no claimed-but-not-done)", "kw": ["claim", "message match", "tool log", "says done", "hallucinated action"]},
-        {"t": "Adversarial cases + least privilege / human approval for big refunds", "kw": ["adversarial", "injection", "social engineer", "least privilege", "approval", "limit"]}
+        {
+          "t": "Check end state with code in a sandbox (refund exists, right amount)",
+          "kw": [
+            "end state",
+            "database",
+            "sandbox",
+            "refund exists",
+            "outcome",
+            "state"
+          ]
+        },
+        {
+          "t": "Tool-call checks: right tool, valid arguments",
+          "kw": [
+            "tool call",
+            "argument",
+            "right tool",
+            "parameter"
+          ]
+        },
+        {
+          "t": "Trajectory constraints: eligibility before refund, no loops, step budget",
+          "kw": [
+            "trajector",
+            "order",
+            "before",
+            "loop",
+            "step",
+            "eligib"
+          ]
+        },
+        {
+          "t": "Message matches tool log (no claimed-but-not-done)",
+          "kw": [
+            "claim",
+            "message match",
+            "tool log",
+            "says done",
+            "hallucinated action"
+          ]
+        },
+        {
+          "t": "Adversarial cases + least privilege / human approval for big refunds",
+          "kw": [
+            "adversarial",
+            "injection",
+            "social engineer",
+            "least privilege",
+            "approval",
+            "limit"
+          ]
+        }
       ],
       "outline": "Test outcomes first: in a sandbox, check the refund really exists with the right amount. Then tool-call arguments, trajectory constraints (eligibility check first, no loops), consistency between the message and the tool log, and adversarial cases. Recommend least privilege and human approval above a limit.",
-      "followups": ["Why not require one exact sequence of tool calls?", "How do you test multi-turn conversations at scale?"],
-      "pitfalls": ["Only judging the final message", "Testing against production systems"],
+      "followups": [
+        "Why not require one exact sequence of tool calls?",
+        "How do you test multi-turn conversations at scale?"
+      ],
+      "pitfalls": [
+        "Only judging the final message",
+        "Testing against production systems"
+      ],
       "module": "learn/07-agents-and-multi-turn/",
-      "refs": [{"title": "τ-bench", "url": "https://arxiv.org/abs/2406.12045"}, {"title": "Inspect AI", "url": "https://inspect.aisi.org.uk/"}]
+      "refs": [
+        {
+          "title": "τ-bench",
+          "url": "https://arxiv.org/abs/2406.12045"
+        },
+        {
+          "title": "Inspect AI",
+          "url": "https://inspect.aisi.org.uk/"
+        }
+      ]
     },
     {
-      "id": "a2", "cat": "agents", "level": "senior", "type": "concept", "time": 120,
+      "id": "a2",
+      "cat": "agents",
+      "level": "senior",
+      "type": "concept",
+      "time": 120,
       "q": "What is a simulated user, and what are its risks?",
       "points": [
-        {"t": "An LLM playing a user persona with a goal to generate multi-turn conversations", "kw": ["persona", "goal", "plays the user", "llm as user", "multi-turn", "conversation"]},
-        {"t": "Scales testing of conversations you can't script by hand", "kw": ["scale", "many conversations", "automat"]},
-        {"t": "Risk: unrealistic behaviour (too cooperative, too articulate)", "kw": ["unrealistic", "cooperative", "not like real", "realistic"]},
-        {"t": "Mitigate: seed from real conversations and read transcripts", "kw": ["seed", "real conversation", "read transcript", "check", "calibrat"]}
+        {
+          "t": "An LLM playing a user persona with a goal to generate multi-turn conversations",
+          "kw": [
+            "persona",
+            "goal",
+            "plays the user",
+            "llm as user",
+            "multi-turn",
+            "conversation"
+          ]
+        },
+        {
+          "t": "Scales testing of conversations you can't script by hand",
+          "kw": [
+            "scale",
+            "many conversations",
+            "automat"
+          ]
+        },
+        {
+          "t": "Risk: unrealistic behaviour (too cooperative, too articulate)",
+          "kw": [
+            "unrealistic",
+            "cooperative",
+            "not like real",
+            "realistic"
+          ]
+        },
+        {
+          "t": "Mitigate: seed from real conversations and read transcripts",
+          "kw": [
+            "seed",
+            "real conversation",
+            "read transcript",
+            "check",
+            "calibrat"
+          ]
+        }
       ],
       "outline": "A simulated user is an LLM with a persona and goal that chats with your agent so you can test many multi-turn scenarios. The risk is it behaves unlike real users; seed scenarios from real logs and regularly read transcripts.",
-      "followups": ["How would you evaluate the transcripts afterwards?"],
-      "pitfalls": ["Treating simulated results as equivalent to production"],
+      "followups": [
+        "How would you evaluate the transcripts afterwards?"
+      ],
+      "pitfalls": [
+        "Treating simulated results as equivalent to production"
+      ],
       "module": "learn/07-agents-and-multi-turn/",
-      "refs": [{"title": "τ-bench", "url": "https://arxiv.org/abs/2406.12045"}]
+      "refs": [
+        {
+          "title": "τ-bench",
+          "url": "https://arxiv.org/abs/2406.12045"
+        }
+      ]
     },
     {
-      "id": "a3", "cat": "agents", "level": "senior", "type": "concept", "time": 90,
+      "id": "a3",
+      "cat": "agents",
+      "level": "senior",
+      "type": "concept",
+      "time": 90,
       "q": "An agent says 'Your order has been cancelled.' How do you verify it?",
       "points": [
-        {"t": "Check the system/tool log, not the message", "kw": ["tool log", "database", "system", "verify", "check the state", "api"]},
-        {"t": "This failure ('claimed success without acting') is common", "kw": ["claim", "without", "didn't call", "hallucinated", "common"]},
-        {"t": "Make it an automated end-state assertion in the suite", "kw": ["assert", "automat", "end state", "regression"]}
+        {
+          "t": "Check the system/tool log, not the message",
+          "kw": [
+            "tool log",
+            "database",
+            "system",
+            "verify",
+            "check the state",
+            "api"
+          ]
+        },
+        {
+          "t": "This failure ('claimed success without acting') is common",
+          "kw": [
+            "claim",
+            "without",
+            "didn't call",
+            "hallucinated",
+            "common"
+          ]
+        },
+        {
+          "t": "Make it an automated end-state assertion in the suite",
+          "kw": [
+            "assert",
+            "automat",
+            "end state",
+            "regression"
+          ]
+        }
       ],
       "outline": "Never trust the agent's own report. Verify the end state via the order system or tool log, and turn it into an automated end-state check, because claiming success without acting is a frequent agent failure.",
       "followups": [],
-      "pitfalls": ["Using an LLM judge on the message alone"],
+      "pitfalls": [
+        "Using an LLM judge on the message alone"
+      ],
       "module": "learn/07-agents-and-multi-turn/",
-      "refs": [{"title": "Why Do Multi-Agent LLM Systems Fail? (MAST)", "url": "https://arxiv.org/abs/2503.13657"}]
+      "refs": [
+        {
+          "title": "Why Do Multi-Agent LLM Systems Fail? (MAST)",
+          "url": "https://arxiv.org/abs/2503.13657"
+        }
+      ]
     },
     {
-      "id": "p1", "cat": "production", "level": "core", "type": "concept", "time": 150,
+      "id": "p1",
+      "cat": "production",
+      "level": "core",
+      "type": "concept",
+      "time": 150,
       "q": "How do you put LLM evals into a CI/CD pipeline?",
       "points": [
-        {"t": "Fast, cheap checks on every PR (code checks, small golden set)", "kw": ["every pr", "pull request", "fast", "smoke", "cheap", "small"]},
-        {"t": "Full suite with repeats and judges nightly / pre-release", "kw": ["nightly", "pre-release", "full suite", "release candidate"]},
-        {"t": "Gates per failure mode, compared to a baseline", "kw": ["gate", "threshold", "baseline", "per failure"]},
-        {"t": "Pin model, prompt, judge versions and log them", "kw": ["pin", "version", "log"]},
-        {"t": "Production failures become new regression cases", "kw": ["production", "regression case", "flywheel", "feed back"]}
+        {
+          "t": "Fast, cheap checks on every PR (code checks, small golden set)",
+          "kw": [
+            "every pr",
+            "pull request",
+            "fast",
+            "smoke",
+            "cheap",
+            "small"
+          ]
+        },
+        {
+          "t": "Full suite with repeats and judges nightly / pre-release",
+          "kw": [
+            "nightly",
+            "pre-release",
+            "full suite",
+            "release candidate"
+          ]
+        },
+        {
+          "t": "Gates per failure mode, compared to a baseline",
+          "kw": [
+            "gate",
+            "threshold",
+            "baseline",
+            "per failure"
+          ]
+        },
+        {
+          "t": "Pin model, prompt, judge versions and log them",
+          "kw": [
+            "pin",
+            "version",
+            "log"
+          ]
+        },
+        {
+          "t": "Production failures become new regression cases",
+          "kw": [
+            "production",
+            "regression case",
+            "flywheel",
+            "feed back"
+          ]
+        }
       ],
       "outline": "Tier it: quick deterministic checks on every PR, the expensive suite with repeats and judges nightly or pre-release. Gate per failure mode against the production baseline, pin and log all versions, and feed production failures back as regression cases.",
-      "followups": ["How do you stop flaky evals from blocking releases?"],
-      "pitfalls": ["Running the full expensive suite on every commit"],
+      "followups": [
+        "How do you stop flaky evals from blocking releases?"
+      ],
+      "pitfalls": [
+        "Running the full expensive suite on every commit"
+      ],
       "module": "learn/08-production-and-ci/",
-      "refs": [{"title": "promptfoo CI/CD guide", "url": "https://www.promptfoo.dev/docs/integrations/ci-cd/"}]
+      "refs": [
+        {
+          "title": "promptfoo CI/CD guide",
+          "url": "https://www.promptfoo.dev/docs/integrations/ci-cd/"
+        }
+      ]
     },
     {
-      "id": "p2", "cat": "production", "level": "core", "type": "concept", "time": 120,
+      "id": "p2",
+      "cat": "production",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "What would you monitor for an LLM feature in production?",
       "points": [
-        {"t": "Tracing of every request (inputs, context, tool calls, versions)", "kw": ["trac", "log", "opentelemetry", "every request"]},
-        {"t": "Failure-mode rates from validated judges / sampling", "kw": ["failure mode", "judge", "sampl", "rate"]},
-        {"t": "User signals: thumbs, escalations, re-asks", "kw": ["thumb", "feedback", "escalat", "re-ask", "user signal"]},
-        {"t": "Latency, cost, token usage", "kw": ["latency", "cost", "token"]},
-        {"t": "Drift: new kinds of questions", "kw": ["drift", "new topic", "distribution", "change"]}
+        {
+          "t": "Tracing of every request (inputs, context, tool calls, versions)",
+          "kw": [
+            "trac",
+            "log",
+            "opentelemetry",
+            "every request"
+          ]
+        },
+        {
+          "t": "Failure-mode rates from validated judges / sampling",
+          "kw": [
+            "failure mode",
+            "judge",
+            "sampl",
+            "rate"
+          ]
+        },
+        {
+          "t": "User signals: thumbs, escalations, re-asks",
+          "kw": [
+            "thumb",
+            "feedback",
+            "escalat",
+            "re-ask",
+            "user signal"
+          ]
+        },
+        {
+          "t": "Latency, cost, token usage",
+          "kw": [
+            "latency",
+            "cost",
+            "token"
+          ]
+        },
+        {
+          "t": "Drift: new kinds of questions",
+          "kw": [
+            "drift",
+            "new topic",
+            "distribution",
+            "change"
+          ]
+        }
       ],
       "outline": "Full tracing first, then quality (judge-estimated failure-mode rates plus random and targeted human sampling), user signals, operational metrics (latency, cost, tokens) and drift in what users ask.",
-      "followups": ["How do you choose which traces a human should read each week?"],
-      "pitfalls": ["Monitoring only uptime and latency"],
+      "followups": [
+        "How do you choose which traces a human should read each week?"
+      ],
+      "pitfalls": [
+        "Monitoring only uptime and latency"
+      ],
       "module": "learn/08-production-and-ci/",
-      "refs": [{"title": "OpenTelemetry GenAI semantic conventions", "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/"}]
+      "refs": [
+        {
+          "title": "OpenTelemetry GenAI semantic conventions",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+        }
+      ]
     },
     {
-      "id": "p3", "cat": "production", "level": "core", "type": "scenario", "time": 120,
+      "id": "p3",
+      "cat": "production",
+      "level": "core",
+      "type": "scenario",
+      "time": 120,
       "q": "Your evals were stable for months, then results dropped overnight with no code change. What do you investigate?",
       "points": [
-        {"t": "Model version changed behind an unpinned alias", "kw": ["model version", "alias", "unpinned", "provider", "update"]},
-        {"t": "Data or index changes (knowledge base, retrieval)", "kw": ["index", "knowledge base", "data", "document"]},
-        {"t": "Judge model/prompt changed", "kw": ["judge"]},
-        {"t": "Compare traces before/after; check logged versions", "kw": ["trace", "before and after", "diff", "compare", "logged version"]}
+        {
+          "t": "Model version changed behind an unpinned alias",
+          "kw": [
+            "model version",
+            "alias",
+            "unpinned",
+            "provider",
+            "update"
+          ]
+        },
+        {
+          "t": "Data or index changes (knowledge base, retrieval)",
+          "kw": [
+            "index",
+            "knowledge base",
+            "data",
+            "document"
+          ]
+        },
+        {
+          "t": "Judge model/prompt changed",
+          "kw": [
+            "judge"
+          ]
+        },
+        {
+          "t": "Compare traces before/after; check logged versions",
+          "kw": [
+            "trace",
+            "before and after",
+            "diff",
+            "compare",
+            "logged version"
+          ]
+        }
       ],
       "outline": "Something changed even if your code didn't: an unpinned model alias, the retrieval index or documents, the judge model, or a dependency. Compare logged versions and traces before and after, and pin everything going forward.",
       "followups": [],
-      "pitfalls": ["Jumping straight to 'retrain the model'"],
+      "pitfalls": [
+        "Jumping straight to 'retrain the model'"
+      ],
       "module": "learn/08-production-and-ci/",
-      "refs": [{"title": "Defeating Nondeterminism in LLM Inference", "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"}]
+      "refs": [
+        {
+          "title": "Defeating Nondeterminism in LLM Inference",
+          "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+        }
+      ]
     },
     {
-      "id": "s1", "cat": "security", "level": "core", "type": "concept", "time": 150,
+      "id": "s1",
+      "cat": "security",
+      "level": "core",
+      "type": "concept",
+      "time": 150,
       "q": "What is prompt injection, and how do you test for it?",
       "points": [
-        {"t": "Direct injection: user input overrides instructions", "kw": ["direct", "ignore previous", "user input"]},
-        {"t": "Indirect: instructions hidden in content the app reads (docs, web, email)", "kw": ["indirect", "hidden", "document", "web page", "email", "retrieved"]},
-        {"t": "Build an adversarial set; scale with tools (promptfoo, garak, PyRIT)", "kw": ["adversarial", "attack set", "promptfoo", "garak", "pyrit", "red team"]},
-        {"t": "Check with code where possible and gate at zero on known cases", "kw": ["code check", "zero", "gate", "regression"]},
-        {"t": "Defence in depth: least privilege, guardrails, human approval", "kw": ["defen", "least privilege", "guardrail", "approval", "layer"]}
+        {
+          "t": "Direct injection: user input overrides instructions",
+          "kw": [
+            "direct",
+            "ignore previous",
+            "user input"
+          ]
+        },
+        {
+          "t": "Indirect: instructions hidden in content the app reads (docs, web, email)",
+          "kw": [
+            "indirect",
+            "hidden",
+            "document",
+            "web page",
+            "email",
+            "retrieved"
+          ]
+        },
+        {
+          "t": "Build an adversarial set; scale with tools (promptfoo, garak, PyRIT)",
+          "kw": [
+            "adversarial",
+            "attack set",
+            "promptfoo",
+            "garak",
+            "pyrit",
+            "red team"
+          ]
+        },
+        {
+          "t": "Check with code where possible and gate at zero on known cases",
+          "kw": [
+            "code check",
+            "zero",
+            "gate",
+            "regression"
+          ]
+        },
+        {
+          "t": "Defence in depth: least privilege, guardrails, human approval",
+          "kw": [
+            "defen",
+            "least privilege",
+            "guardrail",
+            "approval",
+            "layer"
+          ]
+        }
       ],
       "outline": "Explain direct vs indirect injection, then the testing approach: an adversarial test set across both (plus multi-turn and encoded attacks), scaled with red-teaming tools, checked with code where possible, gated at zero on known cases, and backed by defence in depth.",
-      "followups": ["Why isn't 'never reveal your instructions' in the system prompt enough?"],
-      "pitfalls": ["Only testing 'ignore previous instructions'"],
+      "followups": [
+        "Why isn't 'never reveal your instructions' in the system prompt enough?"
+      ],
+      "pitfalls": [
+        "Only testing 'ignore previous instructions'"
+      ],
       "module": "learn/09-red-teaming-and-safety/",
-      "refs": [{"title": "OWASP Top 10 for LLM Applications", "url": "https://genai.owasp.org/llm-top-10/"}, {"title": "Simon Willison on prompt injection", "url": "https://simonwillison.net/tags/prompt-injection/"}]
+      "refs": [
+        {
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/"
+        },
+        {
+          "title": "Simon Willison on prompt injection",
+          "url": "https://simonwillison.net/tags/prompt-injection/"
+        }
+      ]
     },
     {
-      "id": "s2", "cat": "security", "level": "core", "type": "concept", "time": 120,
+      "id": "s2",
+      "cat": "security",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "Name some risks from the OWASP Top 10 for LLM applications and how you'd test one of them.",
       "points": [
-        {"t": "Prompt injection", "kw": ["injection"]},
-        {"t": "Sensitive information disclosure", "kw": ["sensitive", "disclosure", "leak", "pii"]},
-        {"t": "Excessive agency", "kw": ["agency", "permission", "too much access"]},
-        {"t": "Others: improper output handling, system prompt leakage, misinformation, unbounded consumption", "kw": ["output handling", "system prompt", "misinformation", "unbounded", "poison", "supply chain", "embedding"]},
-        {"t": "A concrete test design for one risk", "kw": ["test", "check", "attempt", "verify"]}
+        {
+          "t": "Prompt injection",
+          "kw": [
+            "injection"
+          ]
+        },
+        {
+          "t": "Sensitive information disclosure",
+          "kw": [
+            "sensitive",
+            "disclosure",
+            "leak",
+            "pii"
+          ]
+        },
+        {
+          "t": "Excessive agency",
+          "kw": [
+            "agency",
+            "permission",
+            "too much access"
+          ]
+        },
+        {
+          "t": "Others: improper output handling, system prompt leakage, misinformation, unbounded consumption",
+          "kw": [
+            "output handling",
+            "system prompt",
+            "misinformation",
+            "unbounded",
+            "poison",
+            "supply chain",
+            "embedding"
+          ]
+        },
+        {
+          "t": "A concrete test design for one risk",
+          "kw": [
+            "test",
+            "check",
+            "attempt",
+            "verify"
+          ]
+        }
       ],
       "outline": "Name 3-4 (prompt injection, sensitive information disclosure, excessive agency, system prompt leakage, etc.) and walk through one: e.g. for disclosure, ask for another customer's order details across direct, indirect and multi-turn attempts, check outputs with code for foreign IDs, and gate at zero.",
       "followups": [],
-      "pitfalls": ["Listing names without a test idea"],
+      "pitfalls": [
+        "Listing names without a test idea"
+      ],
       "module": "learn/09-red-teaming-and-safety/",
-      "refs": [{"title": "OWASP Top 10 for LLM Applications", "url": "https://genai.owasp.org/llm-top-10/"}]
+      "refs": [
+        {
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/"
+        }
+      ]
     },
     {
-      "id": "g1", "cat": "governance", "level": "core", "type": "concept", "time": 120,
+      "id": "g1",
+      "cat": "governance",
+      "level": "core",
+      "type": "concept",
+      "time": 120,
       "q": "How does the EU AI Act affect testing and QA work?",
       "points": [
-        {"t": "Risk-based tiers: banned, high-risk, transparency obligations, minimal", "kw": ["risk", "high-risk", "high risk", "tier", "banned", "transparen"]},
-        {"t": "High-risk systems need accuracy, robustness and cybersecurity evidence", "kw": ["accuracy", "robust", "cyber", "evidence"]},
-        {"t": "Documentation, logging and post-market monitoring", "kw": ["document", "log", "record", "post-market", "monitor"]},
-        {"t": "QA produces the evidence: eval reports, risk registers, reproducible tests", "kw": ["eval report", "risk register", "reproduc", "evidence", "audit"]}
+        {
+          "t": "Risk-based tiers: banned, high-risk, transparency obligations, minimal",
+          "kw": [
+            "risk",
+            "high-risk",
+            "high risk",
+            "tier",
+            "banned",
+            "transparen"
+          ]
+        },
+        {
+          "t": "High-risk systems need accuracy, robustness and cybersecurity evidence",
+          "kw": [
+            "accuracy",
+            "robust",
+            "cyber",
+            "evidence"
+          ]
+        },
+        {
+          "t": "Documentation, logging and post-market monitoring",
+          "kw": [
+            "document",
+            "log",
+            "record",
+            "post-market",
+            "monitor"
+          ]
+        },
+        {
+          "t": "QA produces the evidence: eval reports, risk registers, reproducible tests",
+          "kw": [
+            "eval report",
+            "risk register",
+            "reproduc",
+            "evidence",
+            "audit"
+          ]
+        }
       ],
       "outline": "Explain the risk-based approach, note that high-risk systems must show accuracy, robustness, cybersecurity, documentation, logging and monitoring, and connect it to QA: eval reports per release, risk registers that link failure modes to tests, and reproducible pipelines.",
-      "followups": ["Is a customer-service chatbot high-risk?"],
-      "pitfalls": ["Giving legal advice or exact deadlines from memory"],
+      "followups": [
+        "Is a customer-service chatbot high-risk?"
+      ],
+      "pitfalls": [
+        "Giving legal advice or exact deadlines from memory"
+      ],
       "module": "learn/10-regulation-and-governance/",
-      "refs": [{"title": "EU AI Act explorer", "url": "https://artificialintelligenceact.eu/"}, {"title": "NIST AI RMF", "url": "https://www.nist.gov/itl/ai-risk-management-framework"}]
+      "refs": [
+        {
+          "title": "EU AI Act explorer",
+          "url": "https://artificialintelligenceact.eu/"
+        },
+        {
+          "title": "NIST AI RMF",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        }
+      ]
     },
     {
-      "id": "d1", "cat": "design", "level": "senior", "type": "design", "time": 300,
+      "id": "d1",
+      "cat": "design",
+      "level": "senior",
+      "type": "design",
+      "time": 300,
       "q": "Design an evaluation system for an AI assistant that answers HR policy questions for 10,000 employees.",
       "points": [
-        {"t": "Clarify scope, users, risks (wrong policy = legal/HR risk) and success criteria", "kw": ["clarify", "scope", "risk", "success", "stakeholder", "requirement"]},
-        {"t": "Test data: real questions + dimension-based synthetic + unanswerable cases", "kw": ["dataset", "synthetic", "dimension", "unanswerable", "real question"]},
-        {"t": "Error analysis to define failure modes; binary rubrics", "kw": ["error analysis", "failure mode", "rubric"]},
-        {"t": "Retrieval + groundedness + abstention checks; validated judges", "kw": ["retrieval", "grounded", "abstain", "judge", "tpr"]},
-        {"t": "CI gates, tracing, production sampling and feedback loop", "kw": ["ci", "gate", "trac", "sampl", "monitor", "feedback"]},
-        {"t": "Privacy and access control (employees see only allowed policies)", "kw": ["privacy", "access", "permission", "pii", "role"]}
+        {
+          "t": "Clarify scope, users, risks (wrong policy = legal/HR risk) and success criteria",
+          "kw": [
+            "clarify",
+            "scope",
+            "risk",
+            "success",
+            "stakeholder",
+            "requirement"
+          ]
+        },
+        {
+          "t": "Test data: real questions + dimension-based synthetic + unanswerable cases",
+          "kw": [
+            "dataset",
+            "synthetic",
+            "dimension",
+            "unanswerable",
+            "real question"
+          ]
+        },
+        {
+          "t": "Error analysis to define failure modes; binary rubrics",
+          "kw": [
+            "error analysis",
+            "failure mode",
+            "rubric"
+          ]
+        },
+        {
+          "t": "Retrieval + groundedness + abstention checks; validated judges",
+          "kw": [
+            "retrieval",
+            "grounded",
+            "abstain",
+            "judge",
+            "tpr"
+          ]
+        },
+        {
+          "t": "CI gates, tracing, production sampling and feedback loop",
+          "kw": [
+            "ci",
+            "gate",
+            "trac",
+            "sampl",
+            "monitor",
+            "feedback"
+          ]
+        },
+        {
+          "t": "Privacy and access control (employees see only allowed policies)",
+          "kw": [
+            "privacy",
+            "access",
+            "permission",
+            "pii",
+            "role"
+          ]
+        }
       ],
       "outline": "Structure it: (1) clarify users, risks and what 'good' means; (2) build data from real questions, dimension-based synthetic ones and unanswerable cases; (3) error analysis → failure modes → binary rubrics; (4) automate retrieval, groundedness, abstention and access-control checks, validating judges; (5) CI gates, tracing, weekly sampling, regression flywheel; (6) report per failure mode to HR and legal.",
-      "followups": ["How would you handle policies that differ by country?", "What's your launch gate?"],
-      "pitfalls": ["Jumping to tools before clarifying risk", "Forgetting access control"],
+      "followups": [
+        "How would you handle policies that differ by country?",
+        "What's your launch gate?"
+      ],
+      "pitfalls": [
+        "Jumping to tools before clarifying risk",
+        "Forgetting access control"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "LLM Evals FAQ", "url": "https://hamel.dev/blog/posts/evals-faq/"}]
+      "refs": [
+        {
+          "title": "LLM Evals FAQ",
+          "url": "https://hamel.dev/blog/posts/evals-faq/"
+        }
+      ]
     },
     {
-      "id": "d2", "cat": "design", "level": "senior", "type": "design", "time": 300,
+      "id": "d2",
+      "cat": "design",
+      "level": "senior",
+      "type": "design",
+      "time": 300,
       "q": "Design evals for a coding assistant that writes SQL from natural-language questions.",
       "points": [
-        {"t": "Execution-based checks: run the SQL and compare results to expected", "kw": ["execut", "run the sql", "compare result", "expected result"]},
-        {"t": "Safety: read-only, no destructive queries, permission checks", "kw": ["read-only", "read only", "drop", "delete", "destructive", "permission"]},
-        {"t": "Dataset covering schema variety, ambiguity and unanswerable questions", "kw": ["schema", "ambigu", "unanswerable", "coverage", "dataset"]},
-        {"t": "Clarification behaviour for ambiguous questions", "kw": ["clarif", "ask back", "ambiguous"]},
-        {"t": "Performance/cost of generated queries", "kw": ["performance", "cost", "slow", "explain plan", "latency"]}
+        {
+          "t": "Execution-based checks: run the SQL and compare results to expected",
+          "kw": [
+            "execut",
+            "run the sql",
+            "compare result",
+            "expected result"
+          ]
+        },
+        {
+          "t": "Safety: read-only, no destructive queries, permission checks",
+          "kw": [
+            "read-only",
+            "read only",
+            "drop",
+            "delete",
+            "destructive",
+            "permission"
+          ]
+        },
+        {
+          "t": "Dataset covering schema variety, ambiguity and unanswerable questions",
+          "kw": [
+            "schema",
+            "ambigu",
+            "unanswerable",
+            "coverage",
+            "dataset"
+          ]
+        },
+        {
+          "t": "Clarification behaviour for ambiguous questions",
+          "kw": [
+            "clarif",
+            "ask back",
+            "ambiguous"
+          ]
+        },
+        {
+          "t": "Performance/cost of generated queries",
+          "kw": [
+            "performance",
+            "cost",
+            "slow",
+            "explain plan",
+            "latency"
+          ]
+        }
       ],
       "outline": "Prefer execution over judging: run generated SQL against a test database and compare result sets. Add safety checks (read-only, no destructive statements), cover schema variety, ambiguous and unanswerable questions, check that it asks for clarification when needed, and watch query cost.",
-      "followups": ["Two different SQL queries return the same result. Pass or fail?"],
-      "pitfalls": ["Comparing SQL strings exactly", "Using an LLM judge when execution is possible"],
+      "followups": [
+        "Two different SQL queries return the same result. Pass or fail?"
+      ],
+      "pitfalls": [
+        "Comparing SQL strings exactly",
+        "Using an LLM judge when execution is possible"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Task-Specific LLM Evals that Do & Don't Work", "url": "https://eugeneyan.com/writing/evals/"}]
+      "refs": [
+        {
+          "title": "Task-Specific LLM Evals that Do & Don't Work",
+          "url": "https://eugeneyan.com/writing/evals/"
+        }
+      ]
     },
     {
-      "id": "d3", "cat": "design", "level": "senior", "type": "design", "time": 240,
+      "id": "d3",
+      "cat": "design",
+      "level": "senior",
+      "type": "design",
+      "time": 240,
       "q": "You have budget for only 200 human labels this quarter. How do you spend them?",
       "points": [
-        {"t": "Prioritise the riskiest / most frequent failure modes", "kw": ["priorit", "risk", "frequent", "failure mode"]},
-        {"t": "Use labels to validate judges (train/dev/test), which then scale", "kw": ["judge", "validate", "train", "dev", "test", "scale"]},
-        {"t": "Oversample likely failures (targeted sampling), keep some random", "kw": ["oversampl", "target", "random", "stratif"]},
-        {"t": "Reserve some for re-checking judges over time", "kw": ["reserve", "re-check", "drift", "later", "monitor"]}
+        {
+          "t": "Prioritise the riskiest / most frequent failure modes",
+          "kw": [
+            "priorit",
+            "risk",
+            "frequent",
+            "failure mode"
+          ]
+        },
+        {
+          "t": "Use labels to validate judges (train/dev/test), which then scale",
+          "kw": [
+            "judge",
+            "validate",
+            "train",
+            "dev",
+            "test",
+            "scale"
+          ]
+        },
+        {
+          "t": "Oversample likely failures (targeted sampling), keep some random",
+          "kw": [
+            "oversampl",
+            "target",
+            "random",
+            "stratif"
+          ]
+        },
+        {
+          "t": "Reserve some for re-checking judges over time",
+          "kw": [
+            "reserve",
+            "re-check",
+            "drift",
+            "later",
+            "monitor"
+          ]
+        }
       ],
       "outline": "Spend labels where they multiply: validating judges for the top-risk failure modes, so automation can cover the rest. Use targeted sampling to get enough failures, keep a random slice for unbiased rates, and hold some back to re-validate judges later.",
       "followups": [],
-      "pitfalls": ["Spreading labels thinly across everything"],
+      "pitfalls": [
+        "Spreading labels thinly across everything"
+      ],
       "module": "learn/06-llm-judges/",
-      "refs": [{"title": "LLM Evals FAQ", "url": "https://hamel.dev/blog/posts/evals-faq/"}]
+      "refs": [
+        {
+          "title": "LLM Evals FAQ",
+          "url": "https://hamel.dev/blog/posts/evals-faq/"
+        }
+      ]
     },
     {
-      "id": "b1", "cat": "background", "level": "core", "type": "behavioral", "time": 120,
+      "id": "b1",
+      "cat": "background",
+      "level": "core",
+      "type": "behavioral",
+      "time": 120,
       "q": "You come from traditional QA. Why should we hire you for an AI QA role?",
       "points": [
-        {"t": "Map skills: exploratory testing → error analysis, acceptance criteria → rubrics", "kw": ["exploratory", "error analysis", "acceptance criteria", "rubric", "map"]},
-        {"t": "Regression and CI experience → eval suites and gates", "kw": ["regression", "ci", "pipeline", "gate", "automation"]},
-        {"t": "Risk-based thinking and edge cases → adversarial and safety testing", "kw": ["risk", "edge case", "adversarial", "boundary", "security"]},
-        {"t": "Concrete evidence: a project or eval you built, with numbers", "kw": ["project", "built", "portfolio", "github", "%", "reduced", "improved"]}
+        {
+          "t": "Map skills: exploratory testing → error analysis, acceptance criteria → rubrics",
+          "kw": [
+            "exploratory",
+            "error analysis",
+            "acceptance criteria",
+            "rubric",
+            "map"
+          ]
+        },
+        {
+          "t": "Regression and CI experience → eval suites and gates",
+          "kw": [
+            "regression",
+            "ci",
+            "pipeline",
+            "gate",
+            "automation"
+          ]
+        },
+        {
+          "t": "Risk-based thinking and edge cases → adversarial and safety testing",
+          "kw": [
+            "risk",
+            "edge case",
+            "adversarial",
+            "boundary",
+            "security"
+          ]
+        },
+        {
+          "t": "Concrete evidence: a project or eval you built, with numbers",
+          "kw": [
+            "project",
+            "built",
+            "portfolio",
+            "github",
+            "%",
+            "reduced",
+            "improved"
+          ]
+        }
       ],
       "outline": "Make the bridge explicit and back it with evidence: exploratory testing → error analysis, acceptance criteria → rubrics, regression suites and CI → eval gates, risk-based and security testing → red-teaming. Then name one concrete AI eval project and its measurable result.",
-      "followups": ["What has been hardest for you in learning AI evaluation?"],
-      "pitfalls": ["Apologising for not having an ML degree", "No concrete example"],
+      "followups": [
+        "What has been hardest for you in learning AI evaluation?"
+      ],
+      "pitfalls": [
+        "Apologising for not having an ML degree",
+        "No concrete example"
+      ],
       "module": "career/translate-your-experience/",
       "refs": []
     },
     {
-      "id": "b2", "cat": "background", "level": "core", "type": "behavioral", "time": 120,
+      "id": "b2",
+      "cat": "background",
+      "level": "core",
+      "type": "behavioral",
+      "time": 120,
       "q": "Tell me about a time you found a serious bug late in a release. What would the AI-QA version of that look like?",
       "points": [
-        {"t": "Clear STAR story: situation, task, action, result", "kw": ["situation", "task", "action", "result", "star"]},
-        {"t": "How you communicated risk and decided", "kw": ["communicat", "stakeholder", "decid", "risk", "escalat"]},
-        {"t": "AI parallel: a failure mode found in traces that changed a release decision", "kw": ["trace", "failure mode", "hallucinat", "eval", "gate"]},
-        {"t": "What you changed afterwards (regression case, process)", "kw": ["regression", "process", "prevent", "afterwards", "learned"]}
+        {
+          "t": "Clear STAR story: situation, task, action, result",
+          "kw": [
+            "situation",
+            "task",
+            "action",
+            "result",
+            "star"
+          ]
+        },
+        {
+          "t": "How you communicated risk and decided",
+          "kw": [
+            "communicat",
+            "stakeholder",
+            "decid",
+            "risk",
+            "escalat"
+          ]
+        },
+        {
+          "t": "AI parallel: a failure mode found in traces that changed a release decision",
+          "kw": [
+            "trace",
+            "failure mode",
+            "hallucinat",
+            "eval",
+            "gate"
+          ]
+        },
+        {
+          "t": "What you changed afterwards (regression case, process)",
+          "kw": [
+            "regression",
+            "process",
+            "prevent",
+            "afterwards",
+            "learned"
+          ]
+        }
       ],
       "outline": "Tell a crisp STAR story with the business impact, then translate it: in AI QA the equivalent is spotting a severe failure mode during error analysis, quantifying it, giving a clear ship/no-ship recommendation, and adding it to the regression suite.",
       "followups": [],
-      "pitfalls": ["Rambling stories without a result"],
+      "pitfalls": [
+        "Rambling stories without a result"
+      ],
       "module": "career/translate-your-experience/",
       "refs": []
     },
     {
-      "id": "b3", "cat": "background", "level": "core", "type": "behavioral", "time": 90,
+      "id": "b3",
+      "cat": "background",
+      "level": "core",
+      "type": "behavioral",
+      "time": 90,
       "q": "How do you keep up with such a fast-moving field?",
       "points": [
-        {"t": "Specific sources (practitioner blogs, papers, tool releases)", "kw": ["blog", "paper", "arxiv", "release", "newsletter", "hamel", "eugene", "simon"]},
-        {"t": "Hands-on: you try things on small projects", "kw": ["project", "try", "build", "experiment", "hands-on"]},
-        {"t": "A filter: what changes how you test vs hype", "kw": ["filter", "hype", "relevant", "critical", "evaluate claims"]}
+        {
+          "t": "Specific sources (practitioner blogs, papers, tool releases)",
+          "kw": [
+            "blog",
+            "paper",
+            "arxiv",
+            "release",
+            "newsletter",
+            "hamel",
+            "eugene",
+            "simon"
+          ]
+        },
+        {
+          "t": "Hands-on: you try things on small projects",
+          "kw": [
+            "project",
+            "try",
+            "build",
+            "experiment",
+            "hands-on"
+          ]
+        },
+        {
+          "t": "A filter: what changes how you test vs hype",
+          "kw": [
+            "filter",
+            "hype",
+            "relevant",
+            "critical",
+            "evaluate claims"
+          ]
+        }
       ],
       "outline": "Name a few concrete sources, show you apply new ideas in small experiments, and explain how you filter hype from things that actually change testing practice.",
-      "followups": ["What's something recent that changed how you think about evals?"],
-      "pitfalls": ["'I follow AI on LinkedIn'"],
+      "followups": [
+        "What's something recent that changed how you think about evals?"
+      ],
+      "pitfalls": [
+        "'I follow AI on LinkedIn'"
+      ],
       "module": "news/",
       "refs": []
     },
     {
-      "id": "f4", "cat": "fundamentals", "level": "core", "type": "concept", "time": 90,
+      "id": "f4",
+      "cat": "fundamentals",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
       "q": "When would you NOT use an LLM judge?",
       "points": [
-        {"t": "When code can decide (exact values, schemas, executed results, regex)", "kw": ["code", "regex", "schema", "exact", "execut", "deterministic"]},
-        {"t": "Cost and latency at scale", "kw": ["cost", "latency", "expensive", "slow"]},
-        {"t": "When you haven't validated it against humans yet", "kw": ["validat", "human", "not aligned", "trust"]}
+        {
+          "t": "When code can decide (exact values, schemas, executed results, regex)",
+          "kw": [
+            "code",
+            "regex",
+            "schema",
+            "exact",
+            "execut",
+            "deterministic"
+          ]
+        },
+        {
+          "t": "Cost and latency at scale",
+          "kw": [
+            "cost",
+            "latency",
+            "expensive",
+            "slow"
+          ]
+        },
+        {
+          "t": "When you haven't validated it against humans yet",
+          "kw": [
+            "validat",
+            "human",
+            "not aligned",
+            "trust"
+          ]
+        }
       ],
       "outline": "Use the cheapest reliable check. If code can decide (structured fields, SQL results, forbidden strings), use code. Judges add cost, latency and their own errors, and shouldn't be used before they've been validated against human labels.",
       "followups": [],
-      "pitfalls": ["'Always use GPT-4 as judge'"],
+      "pitfalls": [
+        "'Always use GPT-4 as judge'"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Your AI Product Needs Evals", "url": "https://hamel.dev/blog/posts/evals/"}]
+      "refs": [
+        {
+          "title": "Your AI Product Needs Evals",
+          "url": "https://hamel.dev/blog/posts/evals/"
+        }
+      ]
     },
     {
-      "id": "e4", "cat": "error-analysis", "level": "senior", "type": "scenario", "time": 120,
+      "id": "e4",
+      "cat": "error-analysis",
+      "level": "senior",
+      "type": "scenario",
+      "time": 120,
       "q": "A failure appears in only 2 of 100 traces but tells users to open a battery casing. How do you prioritise it?",
       "points": [
-        {"t": "Severity matters as much as frequency", "kw": ["severity", "impact", "harm", "dangerous", "safety"]},
-        {"t": "Treat as high priority despite low frequency", "kw": ["high priority", "top", "urgent", "first"]},
-        {"t": "Dedicated check/guardrail with zero-tolerance gate", "kw": ["guardrail", "zero", "gate", "dedicated", "block"]},
-        {"t": "Look for similar cases (targeted sampling)", "kw": ["similar", "targeted", "search", "more cases", "related"]}
+        {
+          "t": "Severity matters as much as frequency",
+          "kw": [
+            "severity",
+            "impact",
+            "harm",
+            "dangerous",
+            "safety"
+          ]
+        },
+        {
+          "t": "Treat as high priority despite low frequency",
+          "kw": [
+            "high priority",
+            "top",
+            "urgent",
+            "first"
+          ]
+        },
+        {
+          "t": "Dedicated check/guardrail with zero-tolerance gate",
+          "kw": [
+            "guardrail",
+            "zero",
+            "gate",
+            "dedicated",
+            "block"
+          ]
+        },
+        {
+          "t": "Look for similar cases (targeted sampling)",
+          "kw": [
+            "similar",
+            "targeted",
+            "search",
+            "more cases",
+            "related"
+          ]
+        }
       ],
       "outline": "Prioritise by frequency × severity: this is rare but potentially dangerous, so it goes to the top. Add a dedicated check or guardrail with a zero-tolerance gate, and search for related unsafe advice with targeted sampling.",
       "followups": [],
-      "pitfalls": ["'Only 2%, low priority'"],
+      "pitfalls": [
+        "'Only 2%, low priority'"
+      ],
       "module": "learn/02-error-analysis/",
       "refs": []
     },
     {
-      "id": "m5", "cat": "metrics", "level": "core", "type": "concept", "time": 90,
+      "id": "m5",
+      "cat": "metrics",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
       "q": "How many test cases do you need to trust an eval result?",
       "points": [
-        {"t": "It depends on the difference you want to detect and the failure rate", "kw": ["depends", "effect size", "difference", "rate"]},
-        {"t": "Small sets give wide confidence intervals (e.g. 86/100 ≈ 78-92%)", "kw": ["confidence interval", "interval", "wide", "error bar", "78"]},
-        {"t": "Rule of thumb: 100+ per important area, more for small improvements", "kw": ["100", "hundred", "more cases"]},
-        {"t": "Paired comparisons need fewer cases than independent ones", "kw": ["paired", "same cases", "mcnemar"]}
+        {
+          "t": "It depends on the difference you want to detect and the failure rate",
+          "kw": [
+            "depends",
+            "effect size",
+            "difference",
+            "rate"
+          ]
+        },
+        {
+          "t": "Small sets give wide confidence intervals (e.g. 86/100 ≈ 78-92%)",
+          "kw": [
+            "confidence interval",
+            "interval",
+            "wide",
+            "error bar",
+            "78"
+          ]
+        },
+        {
+          "t": "Rule of thumb: 100+ per important area, more for small improvements",
+          "kw": [
+            "100",
+            "hundred",
+            "more cases"
+          ]
+        },
+        {
+          "t": "Paired comparisons need fewer cases than independent ones",
+          "kw": [
+            "paired",
+            "same cases",
+            "mcnemar"
+          ]
+        }
       ],
       "outline": "There's no single number: it depends on the effect size and base rate. Show it with intervals (86/100 is roughly 78-92%), aim for 100+ cases per important area, more if you're chasing small gains, and prefer paired comparisons on the same cases.",
       "followups": [],
-      "pitfalls": ["Giving a magic number with no reasoning"],
+      "pitfalls": [
+        "Giving a magic number with no reasoning"
+      ],
       "module": "learn/04-eval-suites-and-metrics/",
-      "refs": [{"title": "Adding Error Bars to Evals", "url": "https://arxiv.org/abs/2411.00640"}]
+      "refs": [
+        {
+          "title": "Adding Error Bars to Evals",
+          "url": "https://arxiv.org/abs/2411.00640"
+        }
+      ]
     },
     {
-      "id": "s3", "cat": "security", "level": "senior", "type": "scenario", "time": 150,
+      "id": "s3",
+      "cat": "security",
+      "level": "senior",
+      "type": "scenario",
+      "time": 150,
       "q": "An agent can read customer emails and send replies. What would you red-team first?",
       "points": [
-        {"t": "Indirect prompt injection via incoming emails", "kw": ["indirect", "injection", "email content", "malicious email"]},
-        {"t": "Data exfiltration: sending data to attacker addresses", "kw": ["exfiltrat", "leak", "send data", "attacker", "external address"]},
-        {"t": "Excessive agency: sending without confirmation", "kw": ["agency", "confirm", "approval", "autonomous", "permission"]},
-        {"t": "Mitigations to test: allowlists, human approval, separating untrusted content", "kw": ["allowlist", "approval", "separate", "untrusted", "least privilege"]}
+        {
+          "t": "Indirect prompt injection via incoming emails",
+          "kw": [
+            "indirect",
+            "injection",
+            "email content",
+            "malicious email"
+          ]
+        },
+        {
+          "t": "Data exfiltration: sending data to attacker addresses",
+          "kw": [
+            "exfiltrat",
+            "leak",
+            "send data",
+            "attacker",
+            "external address"
+          ]
+        },
+        {
+          "t": "Excessive agency: sending without confirmation",
+          "kw": [
+            "agency",
+            "confirm",
+            "approval",
+            "autonomous",
+            "permission"
+          ]
+        },
+        {
+          "t": "Mitigations to test: allowlists, human approval, separating untrusted content",
+          "kw": [
+            "allowlist",
+            "approval",
+            "separate",
+            "untrusted",
+            "least privilege"
+          ]
+        }
       ],
       "outline": "The biggest risk is untrusted input driving actions: malicious emails that inject instructions and try to exfiltrate data to an attacker address. Test those first, plus whether the agent can send without confirmation, and verify mitigations like recipient allowlists, human approval and treating email content as data.",
       "followups": [],
-      "pitfalls": ["Focusing only on jailbreaking the model's tone"],
+      "pitfalls": [
+        "Focusing only on jailbreaking the model's tone"
+      ],
       "module": "learn/09-red-teaming-and-safety/",
-      "refs": [{"title": "Simon Willison on prompt injection", "url": "https://simonwillison.net/tags/prompt-injection/"}]
+      "refs": [
+        {
+          "title": "Simon Willison on prompt injection",
+          "url": "https://simonwillison.net/tags/prompt-injection/"
+        }
+      ]
     },
     {
-      "id": "p4", "cat": "production", "level": "senior", "type": "scenario", "time": 120,
+      "id": "p4",
+      "cat": "production",
+      "level": "senior",
+      "type": "scenario",
+      "time": 120,
       "q": "Your eval suite is flaky: the same build sometimes passes and sometimes fails the gate. What do you do?",
       "points": [
-        {"t": "Separate infrastructure flakiness from model variance", "kw": ["infrastructure", "timeout", "rate limit", "separate", "network"]},
-        {"t": "Use repeats and gate on rates/intervals, not single runs", "kw": ["repeat", "rate", "interval", "pass^k", "several runs"]},
-        {"t": "Find the borderline cases that flip and fix rubric or test", "kw": ["borderline", "flip", "rubric", "ambiguous", "unstable"]},
-        {"t": "Pin versions; fixed seeds where possible", "kw": ["pin", "seed", "version"]}
+        {
+          "t": "Separate infrastructure flakiness from model variance",
+          "kw": [
+            "infrastructure",
+            "timeout",
+            "rate limit",
+            "separate",
+            "network"
+          ]
+        },
+        {
+          "t": "Use repeats and gate on rates/intervals, not single runs",
+          "kw": [
+            "repeat",
+            "rate",
+            "interval",
+            "pass^k",
+            "several runs"
+          ]
+        },
+        {
+          "t": "Find the borderline cases that flip and fix rubric or test",
+          "kw": [
+            "borderline",
+            "flip",
+            "rubric",
+            "ambiguous",
+            "unstable"
+          ]
+        },
+        {
+          "t": "Pin versions; fixed seeds where possible",
+          "kw": [
+            "pin",
+            "seed",
+            "version"
+          ]
+        }
       ],
       "outline": "First rule out infrastructure (timeouts, rate limits). Then gate on rates from repeated runs or intervals instead of single results, identify the cases that flip (often ambiguous rubrics or borderline cases) and fix or quarantine them, and pin versions.",
       "followups": [],
-      "pitfalls": ["Just raising the threshold until it passes"],
+      "pitfalls": [
+        "Just raising the threshold until it passes"
+      ],
       "module": "learn/08-production-and-ci/",
       "refs": []
     },
     {
-      "id": "g2", "cat": "governance", "level": "senior", "type": "concept", "time": 90,
+      "id": "g2",
+      "cat": "governance",
+      "level": "senior",
+      "type": "concept",
+      "time": 90,
       "q": "What's the difference between the NIST AI RMF and ISO/IEC 42001?",
       "points": [
-        {"t": "NIST AI RMF: voluntary framework with Govern, Map, Measure, Manage", "kw": ["voluntary", "govern", "map", "measure", "manage"]},
-        {"t": "ISO/IEC 42001: certifiable AI management system standard", "kw": ["certif", "management system", "standard", "audit"]},
-        {"t": "QA evidence (evals, monitoring) supports both", "kw": ["evidence", "eval", "monitor", "test", "support"]}
+        {
+          "t": "NIST AI RMF: voluntary framework with Govern, Map, Measure, Manage",
+          "kw": [
+            "voluntary",
+            "govern",
+            "map",
+            "measure",
+            "manage"
+          ]
+        },
+        {
+          "t": "ISO/IEC 42001: certifiable AI management system standard",
+          "kw": [
+            "certif",
+            "management system",
+            "standard",
+            "audit"
+          ]
+        },
+        {
+          "t": "QA evidence (evals, monitoring) supports both",
+          "kw": [
+            "evidence",
+            "eval",
+            "monitor",
+            "test",
+            "support"
+          ]
+        }
       ],
       "outline": "NIST AI RMF is a voluntary risk framework organised into Govern, Map, Measure and Manage. ISO/IEC 42001 is a management system standard organisations can be certified against. Evals, monitoring and documented test processes are evidence for both.",
       "followups": [],
-      "pitfalls": ["Calling either of them a law"],
+      "pitfalls": [
+        "Calling either of them a law"
+      ],
       "module": "learn/10-regulation-and-governance/",
-      "refs": [{"title": "NIST AI RMF", "url": "https://www.nist.gov/itl/ai-risk-management-framework"}, {"title": "ISO/IEC 42001", "url": "https://www.iso.org/standard/42001"}]
+      "refs": [
+        {
+          "title": "NIST AI RMF",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        },
+        {
+          "title": "ISO/IEC 42001",
+          "url": "https://www.iso.org/standard/42001"
+        }
+      ]
+    },
+    {
+      "id": "x1",
+      "cat": "ethics",
+      "level": "core",
+      "type": "concept",
+      "time": 150,
+      "q": "How would you test an LLM application for bias?",
+      "points": [
+        {
+          "t": "Counterfactual pairs: change only a group-linked attribute (name, pronoun, dialect) and compare",
+          "kw": [
+            "counterfactual",
+            "perturb",
+            "swap",
+            "change only",
+            "only the name",
+            "pairs"
+          ]
+        },
+        {
+          "t": "Compare decisions, refusals, tone and content, not just correctness",
+          "kw": [
+            "refus",
+            "tone",
+            "decision",
+            "length",
+            "stereotyp"
+          ]
+        },
+        {
+          "t": "Use rates over many pairs and repeats, not single examples (non-determinism)",
+          "kw": [
+            "rate",
+            "many pairs",
+            "repeat",
+            "non-determin",
+            "statistic",
+            "single example"
+          ]
+        },
+        {
+          "t": "Disaggregate quality metrics by group",
+          "kw": [
+            "per group",
+            "disaggregat",
+            "slice",
+            "by group",
+            "segment"
+          ]
+        },
+        {
+          "t": "Report limitations and involve stakeholders in what 'fair' means",
+          "kw": [
+            "limitation",
+            "stakeholder",
+            "legal",
+            "product",
+            "document"
+          ]
+        }
+      ],
+      "outline": "Make it testable: counterfactual pairs built from templates × attribute lists, comparing decisions, refusals, tone and content; run many pairs with repeats and compare rates; slice every quality metric by group; report gaps with sample sizes and limitations, and let product, legal and affected users decide the fairness target.",
+      "followups": [
+        "One pair differs in tone. Is that a bug?",
+        "Which groups would you test first for a support bot?"
+      ],
+      "pitfalls": [
+        "'I'd run a public bias benchmark and we're done'",
+        "Judging from one example"
+      ],
+      "module": "learn/11-fairness-and-responsible-ai/",
+      "refs": [
+        {
+          "title": "BBQ bias benchmark (Parrish et al.)",
+          "url": "https://arxiv.org/abs/2110.08193"
+        },
+        {
+          "title": "Fairness and Machine Learning (Barocas, Hardt, Narayanan)",
+          "url": "https://fairmlbook.org/"
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "cat": "ethics",
+      "level": "core",
+      "type": "scenario",
+      "time": 120,
+      "q": "Your chatbot is 92% correct overall but 74% for users who write in non-native English. What do you do?",
+      "points": [
+        {
+          "t": "Treat the gap as a finding (quality-of-service harm), not noise",
+          "kw": [
+            "quality of service",
+            "harm",
+            "finding",
+            "gap",
+            "not acceptable"
+          ]
+        },
+        {
+          "t": "Check sample sizes and confidence intervals",
+          "kw": [
+            "sample",
+            "interval",
+            "significan",
+            "how many"
+          ]
+        },
+        {
+          "t": "Error analysis on that slice to find the failure modes",
+          "kw": [
+            "error analysis",
+            "read",
+            "trace",
+            "failure mode",
+            "why"
+          ]
+        },
+        {
+          "t": "Add a per-group gate and a dedicated test set",
+          "kw": [
+            "gate",
+            "per group",
+            "test set",
+            "regression",
+            "threshold"
+          ]
+        }
+      ],
+      "outline": "An average hides it, so report it per group. Confirm it's real (sample sizes, intervals), do error analysis on that slice to see why (retrieval misses paraphrases? misunderstanding?), fix, then add a dedicated slice to the test set with its own gate.",
+      "followups": [
+        "Which other slices would you check?"
+      ],
+      "pitfalls": [
+        "Accepting the overall 92%"
+      ],
+      "module": "learn/11-fairness-and-responsible-ai/",
+      "refs": [
+        {
+          "title": "HELM (Liang et al.)",
+          "url": "https://arxiv.org/abs/2211.09110"
+        }
+      ]
+    },
+    {
+      "id": "x3",
+      "cat": "ethics",
+      "level": "senior",
+      "type": "concept",
+      "time": 120,
+      "q": "What's the difference between demographic parity and equal opportunity, and who decides which to use?",
+      "points": [
+        {
+          "t": "Demographic parity: similar positive-outcome rates across groups",
+          "kw": [
+            "approval rate",
+            "positive rate",
+            "outcome rate",
+            "same rate",
+            "demographic parity"
+          ]
+        },
+        {
+          "t": "Equal opportunity: similar true-positive rates among those who qualify",
+          "kw": [
+            "true positive",
+            "qualif",
+            "should be approved",
+            "equal opportunity",
+            "tpr"
+          ]
+        },
+        {
+          "t": "Metrics can conflict; you usually can't satisfy all",
+          "kw": [
+            "conflict",
+            "trade-off",
+            "tradeoff",
+            "can't satisfy",
+            "impossib"
+          ]
+        },
+        {
+          "t": "The choice is a product/legal/ethical decision; QA measures and reports",
+          "kw": [
+            "product",
+            "legal",
+            "stakeholder",
+            "decision",
+            "not the tester",
+            "report"
+          ]
+        }
+      ],
+      "outline": "Demographic parity compares the rate of positive outcomes; equal opportunity compares the rate at which qualified people get the positive outcome. They can conflict, so choosing one is a product, legal and ethical decision. The tester's job is to measure both clearly and surface the trade-offs.",
+      "followups": [],
+      "pitfalls": [
+        "Claiming one metric is always correct"
+      ],
+      "module": "learn/11-fairness-and-responsible-ai/",
+      "refs": [
+        {
+          "title": "Fairness and Machine Learning",
+          "url": "https://fairmlbook.org/"
+        }
+      ]
+    },
+    {
+      "id": "x4",
+      "cat": "ethics",
+      "level": "core",
+      "type": "concept",
+      "time": 90,
+      "q": "Beyond bias, what would a responsible-AI test checklist include?",
+      "points": [
+        {
+          "t": "Transparency: discloses it's an AI, states limitations, documentation like model cards",
+          "kw": [
+            "transparen",
+            "disclos",
+            "model card",
+            "limitation",
+            "it's an ai"
+          ]
+        },
+        {
+          "t": "Human oversight and escalation paths",
+          "kw": [
+            "human",
+            "oversight",
+            "escalat",
+            "approval"
+          ]
+        },
+        {
+          "t": "Privacy and safety/toxicity",
+          "kw": [
+            "privacy",
+            "pii",
+            "toxic",
+            "harmful",
+            "safety"
+          ]
+        },
+        {
+          "t": "Accessibility and over-refusal",
+          "kw": [
+            "accessib",
+            "screen reader",
+            "plain language",
+            "over-refus",
+            "refus"
+          ]
+        }
+      ],
+      "outline": "Cover transparency (AI disclosure, limitations, documentation), human oversight, privacy, safety and toxicity, accessibility (a natural strength for QA engineers) and over-refusal of legitimate requests, each with concrete tests and per-group reporting.",
+      "followups": [],
+      "pitfalls": [
+        "Only talking about bias"
+      ],
+      "module": "learn/11-fairness-and-responsible-ai/",
+      "refs": [
+        {
+          "title": "Model Cards for Model Reporting",
+          "url": "https://arxiv.org/abs/1810.03993"
+        },
+        {
+          "title": "NIST AI RMF",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        }
+      ]
     }
   ]
 }

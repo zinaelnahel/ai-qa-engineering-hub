@@ -7,8 +7,8 @@ description: Career toolkit for QA engineers moving into AI QA - mock interview 
 You already have most of the instincts AI teams need: risk thinking, edge cases, regression discipline and a nose for "this looks fine but isn't". This section helps you **prove it** in interviews and on your CV.
 
 <div class="aiqa-cards">
-  <a class="aiqa-tile" href="interview-simulator/"><span class="emoji-big">🎙️</span><strong>Mock interview simulator</strong><span class="aiqa-muted">37 realistic questions, timer, voice answers and a scorecard</span><span class="aiqa-tile-meta"><span class="chip">Most popular</span></span></a>
-  <a class="aiqa-tile" href="skills-check/"><span class="emoji-big">🧭</span><strong>Skills self-check</strong><span class="aiqa-muted">Rate 12 AI QA skills and get your next 3 steps</span><span class="aiqa-tile-meta"><span class="chip">5 min</span></span></a>
+  <a class="aiqa-tile" href="interview-simulator/"><span class="emoji-big">🎙️</span><strong>Mock interview simulator</strong><span class="aiqa-muted">41 realistic questions, timer, voice answers and a scorecard</span><span class="aiqa-tile-meta"><span class="chip">Most popular</span></span></a>
+  <a class="aiqa-tile" href="skills-check/"><span class="emoji-big">🧭</span><strong>Skills self-check</strong><span class="aiqa-muted">Rate 13 AI QA skills and get your next 3 steps</span><span class="aiqa-tile-meta"><span class="chip">5 min</span></span></a>
   <a class="aiqa-tile" href="roadmap/"><span class="emoji-big">🗺️</span><strong>90-day roadmap</strong><span class="aiqa-muted">Roles, what they do and a week-by-week transition plan</span></a>
   <a class="aiqa-tile" href="translate-your-experience/"><span class="emoji-big">🔁</span><strong>Translate your QA experience</strong><span class="aiqa-muted">CV bullets, LinkedIn headline and the "no AI experience" question</span></a>
   <a class="aiqa-tile" href="flashcards/"><span class="emoji-big">🃏</span><strong>Interview flashcards</strong><span class="aiqa-muted">Key terms with spaced repetition</span></a>

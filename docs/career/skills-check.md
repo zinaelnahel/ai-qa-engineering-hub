@@ -1,5 +1,5 @@
 ---
-description: Rate yourself on 12 core AI QA skills and get a personal plan with your next 3 steps.
+description: Rate yourself on 13 core AI QA skills and get a personal plan with your next 3 steps.
 ---
 
 # 🧭 Skills self-check

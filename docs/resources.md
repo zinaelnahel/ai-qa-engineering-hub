@@ -28,6 +28,13 @@ A short, curated list. Quality over quantity.
 - [Why Do Multi-Agent LLM Systems Fail? (MAST)](https://arxiv.org/abs/2503.13657)
 - [Inspect AI](https://inspect.aisi.org.uk/)
 
+## Fairness & responsible AI
+
+- [Fairness and Machine Learning](https://fairmlbook.org/) - Barocas, Hardt & Narayanan
+- [BBQ: A Hand-Built Bias Benchmark for QA](https://arxiv.org/abs/2110.08193)
+- [Holistic Evaluation of Language Models (HELM)](https://arxiv.org/abs/2211.09110)
+- [Model Cards for Model Reporting](https://arxiv.org/abs/1810.03993) · [Datasheets for Datasets](https://arxiv.org/abs/1803.09010)
+
 ## Security & governance
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)

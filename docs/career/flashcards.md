@@ -40,6 +40,10 @@ Short definitions you should be able to say in one breath. Tap a card to flip it
  {"tag": "Security", "front": "Indirect prompt injection", "back": "Malicious instructions hidden in content the app reads (web pages, documents, emails) rather than typed by the user."},
  {"tag": "Security", "front": "Excessive agency", "back": "An AI system with more permissions or autonomy than it needs (OWASP LLM06). Mitigate with least privilege and human approval."},
  {"tag": "Governance", "front": "High-risk AI (EU AI Act)", "back": "Uses such as hiring or credit scoring that must meet strict requirements: risk management, documentation, accuracy, robustness, logging, oversight."},
+ {"tag": "Responsible AI", "front": "Counterfactual testing", "back": "Changing only a group-linked attribute (a name, pronoun or dialect) and comparing decisions, refusals, tone and content across many pairs."},
+ {"tag": "Responsible AI", "front": "Disaggregated evaluation", "back": "Reporting quality metrics per group (language, region, age, accessibility needs) instead of one average that can hide gaps."},
+ {"tag": "Responsible AI", "front": "Quality-of-service harm", "back": "When some groups get a worse experience, e.g. more wrong answers for non-native speakers."},
+ {"tag": "Responsible AI", "front": "Demographic parity vs equal opportunity", "back": "Similar positive-outcome rates across groups vs similar approval rates among those who qualify. They can conflict."},
  {"tag": "Governance", "front": "NIST AI RMF", "back": "A voluntary AI risk framework with four functions: Govern, Map, Measure, Manage."}
 ]
 </script>

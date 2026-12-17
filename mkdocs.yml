@@ -1,5 +1,5 @@
 site_name: AI QA Engineering Hub
-site_description: "Free, hands-on learning material for QA engineers moving into AI QA: LLM evals, LLM judges, RAG and agent testing, red-teaming and interview prep, with references to the original research and practice. No sign-up."
+site_description: "Free, hands-on learning material on AI evals, quality, security and responsible AI, for QA engineers moving into AI QA and anyone interested. Interactive tools, interview prep and references to the original research. No sign-up."
 site_author: Zina El Nahel
 site_url: https://ai-qa-engineering-hub.vercel.app/
 repo_url: https://github.com/zinaelnahel/ai-qa-engineering-hub
@@ -65,6 +65,7 @@ nav:
       - 8. Production, CI & monitoring: learn/08-production-and-ci.md
       - 9. Red-teaming & safety: learn/09-red-teaming-and-safety.md
       - 10. Regulation & governance: learn/10-regulation-and-governance.md
+      - 11. Fairness & responsible AI: learn/11-fairness-and-responsible-ai.md
   - Play:
       - play/index.md
       - Spot the failure: play/spot-the-failure.md

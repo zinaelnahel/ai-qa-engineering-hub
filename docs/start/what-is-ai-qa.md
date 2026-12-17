@@ -39,6 +39,7 @@ mindmap
       Red-teaming
       Prompt injection tests
       Guardrails
+      Fairness & bias
     Monitor
       Tracing
       Sampling production

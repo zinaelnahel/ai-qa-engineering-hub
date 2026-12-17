@@ -8,11 +8,15 @@ Use your browser's search (or the site search above) to jump to a term.
 | **Agent** | An LLM that decides which tools to call, in a loop, to reach a goal. |
 | **Axial coding** | Grouping free-text failure notes into named categories (failure modes). |
 | **Benevolent dictator** | One domain expert who makes the final call on labels, for consistency. |
+| **Counterfactual testing** | Changing only one group-linked attribute (a name, pronoun or dialect) and comparing outputs to detect bias. |
 | **Cohen's kappa** | Agreement between two labellers, corrected for agreement by chance. 1 = perfect, 0 = chance level. |
 | **Context window** | How much text the model can read at once. |
+| **Demographic parity** | A fairness metric: similar rates of positive outcomes across groups. |
+| **Disaggregated evaluation** | Reporting metrics separately per group instead of one overall average. |
 | **Drift** | Production inputs or behaviour slowly changing away from what you tested. |
 | **Embedding** | A list of numbers representing the meaning of text; similar meanings are close together. |
 | **Eval** | A repeatable test that measures some aspect of AI behaviour. |
+| **Equal opportunity** | A fairness metric: similar approval rates among people who qualify, across groups. |
 | **Failure mode** | A named, specific way the system goes wrong ("invents warranty terms"). |
 | **Golden set** | Curated test cases with known good answers. |
 | **Groundedness / faithfulness** | Whether every claim in an answer is supported by the provided sources. |

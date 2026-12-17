@@ -1,6 +1,6 @@
 # About this hub
 
-**AI QA Engineering Hub** is free, hands-on learning material about testing and evaluating AI systems, written for QA engineers and anyone moving into AI QA. It is written and maintained by [Zina El Nahel](https://github.com/zinaelnahel), a Senior QA Engineer working on AI evaluation.
+**AI QA Engineering Hub** is free, hands-on learning material about testing and evaluating AI systems, covering evals, quality, security and responsible AI. It is written for QA engineers moving into AI QA and for anyone interested in these topics. It is written and maintained by [Zina El Nahel](https://github.com/zinaelnahel), a Senior QA Engineer working on AI evaluation.
 
 ## What this is (and isn't)
 

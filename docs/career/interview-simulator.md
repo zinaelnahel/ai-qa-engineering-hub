@@ -1,5 +1,5 @@
 ---
-description: Free AI QA mock interview simulator - 37 realistic questions on evals, LLM judges, RAG, agents, CI and red-teaming, with a timer, voice answers, key-point review and a scorecard.
+description: Free AI QA mock interview simulator - 41 realistic questions on evals, LLM judges, RAG, agents, CI, red-teaming and responsible AI, with a timer, voice answers, key-point review and a scorecard.
 ---
 
 # 🎙️ Mock interview simulator

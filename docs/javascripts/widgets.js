@@ -58,9 +58,9 @@
     ["m1", "Why AI is hard to test"], ["m2", "Error analysis"], ["m3", "Rubrics & agreement"],
     ["m4", "Eval suites & metrics"], ["m5", "Testing RAG"], ["m6", "LLM judges"],
     ["m7", "Agents & multi-turn"], ["m8", "Production & CI"], ["m9", "Red-teaming & safety"],
-    ["m10", "Regulation & governance"]
+    ["m10", "Regulation & governance"], ["m11", "Fairness & responsible AI"]
   ];
-  const SLUGS = ["01-why-ai-is-hard-to-test", "02-error-analysis", "03-rubrics-and-agreement", "04-eval-suites-and-metrics", "05-rag-evaluation", "06-llm-judges", "07-agents-and-multi-turn", "08-production-and-ci", "09-red-teaming-and-safety", "10-regulation-and-governance"];
+  const SLUGS = ["01-why-ai-is-hard-to-test", "02-error-analysis", "03-rubrics-and-agreement", "04-eval-suites-and-metrics", "05-rag-evaluation", "06-llm-judges", "07-agents-and-multi-turn", "08-production-and-ci", "09-red-teaming-and-safety", "10-regulation-and-governance", "11-fairness-and-responsible-ai"];
   const siteRoot = () => (window.__md_scope && window.__md_scope.href) || (location.origin + "/");
   const moduleUrl = (i) => new URL("learn/" + SLUGS[i] + "/", siteRoot()).href;
   const nextModule = () => { const d = store.get("done", {}); const i = MODULES.findIndex(([id]) => !d[id]); return i; };
@@ -108,7 +108,7 @@
     const next = LEVELS.find(([min]) => min > points);
     root.append(
       h("div", { class: "aiqa-progress-head" },
-        h("div", {}, h("span", { class: "lvlname" }, levelFor(points)), h("span", { class: "aiqa-muted" }, "  ·  " + points + " XP  ·  " + count + "/10 modules")),
+        h("div", {}, h("span", { class: "lvlname" }, levelFor(points)), h("span", { class: "aiqa-muted" }, "  ·  " + points + " XP  ·  " + count + "/" + MODULES.length + " modules")),
         h("div", { class: "aiqa-muted" }, next ? (next[0] - points) + " XP to " + next[1] : "Max level reached")),
       bar("Modules completed", count / MODULES.length, "good"),
       h("ol", { class: "aiqa-checklist" }, MODULES.map(([id, title], i) =>
@@ -128,7 +128,7 @@
         href: moduleUrl(i), title: (i + 1) + ". " + title + (done[id] ? " ✓" : ""),
         class: (done[id] ? "done " : "") + (id === cur ? "current" : ""), "aria-label": "Module " + (i + 1)
       }))),
-      h("span", { class: "lvl" }, h("b", {}, levelFor(xp())), " · " + xp() + " XP · " + count + "/10")));
+      h("span", { class: "lvl" }, h("b", {}, levelFor(xp())), " · " + xp() + " XP · " + count + "/" + MODULES.length)));
   }
 
   function mountComplete(root) {
@@ -630,6 +630,7 @@
     ["Evals in CI & production monitoring", "learn/08-production-and-ci/", "production"],
     ["Prompt injection & red-teaming", "learn/09-red-teaming-and-safety/", "security"],
     ["AI regulation & governance", "learn/10-regulation-and-governance/", "governance"],
+    ["Fairness, bias & responsible AI testing", "learn/11-fairness-and-responsible-ai/", "ethics"],
     ["Python for evals (pytest, notebooks, data)", "toolbox/templates/", "fundamentals"]
   ];
   const LEVEL_LABELS = ["New to me", "Know the idea", "Have done it", "Could teach it"];

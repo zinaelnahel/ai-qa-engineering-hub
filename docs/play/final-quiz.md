@@ -1,6 +1,6 @@
 # 🏆 Final boss quiz
 
-Twelve questions across all ten modules. Score 10+ and you're ready to talk evals in an interview.
+Thirteen questions across the modules. Score 10+ and you're ready to talk evals in an interview.
 
 <div data-widget="quiz" data-quiz="final">
 <script type="application/json">
@@ -38,6 +38,9 @@ Twelve questions across all ten modules. Score 10+ and you're ready to talk eval
  {"q": "Which is a high-risk use case under the EU AI Act?",
   "options": ["Spam filter", "Video game NPC", "CV screening for hiring", "Grammar checker"],
   "answer": 2, "why": "Employment-related AI is listed as high-risk."},
+ {"q": "Your bot answers 94% correctly overall but only 71% for customers writing in simple English. What do you report?",
+  "options": ["94%, the overall number", "The per-group results, with the gap as a finding and its own gate", "Nothing, it's above 70%", "Retrain the model"],
+  "answer": 1, "why": "Disaggregated evaluation: an average can hide a quality-of-service harm for one group."},
  {"q": "Production failure found. What now?",
   "options": ["Fix and forget", "Fix, add it as a regression case, and check how often it happens", "Blame the model", "Raise temperature"],
   "answer": 1, "why": "The flywheel: production failures make your test suite stronger."}
