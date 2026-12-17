@@ -75,10 +75,9 @@ flowchart TB
     end
     subgraph s2 [" "]
         direction LR
-        E["5 · Write a rubric &<br/>check agreement"] --> F["6 · Automate: code checks<br/>+ validated judges"] --> G["7 · Gate in CI &<br/>monitor production"] --> H["8 · Fix one thing,<br/>re-run, compare"]
+        E["5 · Write a rubric &<br/>check agreement"] --> F["6 · Automate: code checks<br/>+ validated judges"] --> G["7 · Gate in CI &<br/>monitor production"] --> H["8 · Fix one thing, then<br/>↻ back to step 2"]
     end
     s1 --> s2
-    s2 -. "repeat from step 2" .-> s1
     style C stroke:#84cc16,stroke-width:3px
     style F stroke:#14b8a6,stroke-width:3px
 ```
