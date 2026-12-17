@@ -29,6 +29,8 @@
     for (const c of children.flat()) if (c != null) el.append(c.nodeType ? c : document.createTextNode(String(c)));
     return el;
   };
+  // Element.append() stringifies null/false into visible text, so skip them.
+  const put = (el, ...kids) => el.append(...kids.flat().filter((c) => c != null && c !== false));
   const pct = (x) => (isFinite(x) ? (x * 100).toFixed(1) + "%" : "n/a");
   const num = (x, d = 2) => (isFinite(x) ? (Math.abs(x) < 0.5 * Math.pow(10, -d) ? 0 : x).toFixed(d) : "n/a");
   const readJSON = (root) => {
@@ -45,7 +47,10 @@
   };
   const numberInput = (label, value, onInput) => {
     const input = h("input", { type: "number", min: 0, step: 1, value, "aria-label": label });
-    input.addEventListener("input", () => onInput(Math.max(0, Math.floor(+input.value || 0))));
+    const clean = () => Math.max(0, Math.floor(+input.value || 0));
+    input.addEventListener("input", () => onInput(clean()));
+    // Counts must be whole numbers >= 0: write the value used back into the field.
+    input.addEventListener("change", () => { const v = clean(); if (input.value !== String(v)) { input.value = v; onInput(v); } });
     return { el: h("label", { class: "aiqa-num" }, h("span", {}, label), input), input };
   };
   const bar = (label, value, cls) => h("div", { class: "aiqa-bar " + (cls || "") },
@@ -108,7 +113,7 @@
     root.innerHTML = "";
     const points = xp();
     const next = LEVELS.find(([min]) => min > points);
-    root.append(
+    put(root, 
       h("div", { class: "aiqa-progress-head" },
         h("div", {}, h("span", { class: "lvlname" }, levelFor(points)), h("span", { class: "aiqa-muted" }, "  ·  " + points + " XP  ·  " + count + "/" + MODULES.length + " modules")),
         h("div", { class: "aiqa-muted" }, next ? (next[0] - points) + " XP to " + next[1] : "Max level reached")),
@@ -125,7 +130,7 @@
     const cur = root.dataset.module;
     const count = MODULES.filter(([id]) => done[id]).length;
     root.innerHTML = "";
-    root.append(h("div", { class: "aiqa-lessonbar" },
+    put(root, h("div", { class: "aiqa-lessonbar" },
       h("div", { class: "aiqa-dots" }, MODULES.map(([id, title], i) => h("a", {
         href: moduleUrl(i), title: (i + 1) + ". " + title + (done[id] ? " ✓" : ""),
         class: (done[id] ? "done " : "") + (id === cur ? "current" : ""), "aria-label": "Module " + (i + 1)
@@ -141,12 +146,12 @@
       const done = store.get("done", {});
       const hasQuiz = !!document.querySelector('[data-widget="quiz"][data-quiz="' + id + '"]');
       root.innerHTML = "";
-      if (done[id]) { root.append(h("p", { class: "aiqa-done" }, "✅ Module completed. Nice work!")); return; }
+      if (done[id]) { put(root, h("p", { class: "aiqa-done" }, "✅ Module completed. Nice work!")); return; }
       if (hasQuiz && !quizPassed(id)) {
-        root.append(h("div", { class: "aiqa-locked" }, "🔒 Score 80% or more in the quiz above to complete this module."));
+        put(root, h("div", { class: "aiqa-locked" }, "🔒 Score 80% or more in the quiz above to complete this module."));
         return;
       }
-      root.append(h("button", { class: "md-button md-button--primary", onclick: () => { const d = store.get("done", {}); d[id] = true; store.set("done", d); addXP(50, "module completed"); confetti(70); render(); refreshProgressUI(); } }, "✓ Mark this module complete  (+50 XP)"));
+      put(root, h("button", { class: "md-button md-button--primary", onclick: () => { const d = store.get("done", {}); d[id] = true; store.set("done", d); addXP(50, "module completed"); confetti(70); render(); refreshProgressUI(); } }, "✓ Mark this module complete  (+50 XP)"));
     };
     root._render = render;
     render();
@@ -163,7 +168,7 @@
     const id = root.dataset.quiz || "quiz";
     let data, i, score, answered, results;
     const box = h("div", { class: "aiqa-quiz-box" });
-    root.append(box);
+    put(root, box);
     const reset = () => {
       // shuffle answer options every attempt so positions can't be memorised
       data = raw.map((q) => {
@@ -186,7 +191,7 @@
         const topics = [];
         results.forEach((r) => { let t = topics.find((x) => x.name === r.topic); if (!t) { t = { name: r.topic, ok: 0, n: 0 }; topics.push(t); } t.n++; if (r.right) t.ok++; });
         const weak = topics.filter((t) => t.ok < t.n);
-        box.append(
+        put(box, 
           h("div", { class: "aiqa-result" }, h("div", { class: "big" }, score + " / " + data.length), h("div", { class: "aiqa-muted" }, passed ? "Passed ✅ (80% needed)" : "Not passed yet: 80% needed")),
           h("p", { style: "text-align:center" }, score === data.length ? "Perfect! You've got every part of this module." : passed ? "You passed. Have a quick look at the sections you missed." : "Re-read the sections below, then try again. The options are shuffled each time."),
           topics.some((t) => t.name) ? h("div", { class: "aiqa-topics" }, h("strong", {}, "Your result by section"),
@@ -219,7 +224,7 @@
             feedback.append(h("button", { class: "md-button md-button--primary", type: "button", onclick: () => { i++; render(); } }, i + 1 < data.length ? "Next question" : "See my result"));
           }
         }, opt)));
-      box.append(h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Question " + (i + 1) + " / " + data.length),
+      put(box, h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Question " + (i + 1) + " / " + data.length),
         h("span", { class: "aiqa-qprogress" }, h("i", { style: "width:" + (i / data.length) * 100 + "%" })), h("span", {}, "✓ " + score)),
         q.topic ? h("div", { class: "aiqa-qtopic" }, "Section: " + q.topic) : null, h("h4", {}, q.q), options, feedback);
     };
@@ -233,12 +238,12 @@
     const modes = data.modes, cases = data.cases;
     let i = 0, score = 0, streak = 0;
     const box = h("div", { class: "aiqa-game" });
-    root.append(box);
+    put(root, box);
     const render = () => {
       box.innerHTML = "";
       if (i >= cases.length) {
         if (score >= cases.length - 1) confetti(110);
-        box.append(h("div", { class: "aiqa-result" }, h("div", { class: "big" }, score + " / " + cases.length), h("div", { class: "aiqa-muted" }, "traces labelled correctly")),
+        put(box, h("div", { class: "aiqa-result" }, h("div", { class: "big" }, score + " / " + cases.length), h("div", { class: "aiqa-muted" }, "traces labelled correctly")),
           h("p", {}, "This is exactly what error analysis feels like - read, label, explain. Real projects do this for 100+ traces."),
           h("button", { class: "md-button", onclick: () => { i = 0; score = 0; streak = 0; render(); } }, "Play again"));
         addXP(score * 5, "spot the failure");
@@ -263,7 +268,7 @@
             h("button", { class: "md-button md-button--primary", onclick: () => { i++; render(); } }, i + 1 < cases.length ? "Next trace" : "Finish"));
         }
       }, m)));
-      box.append(h("div", { class: "aiqa-game-head" }, h("span", {}, "Trace " + (i + 1) + " / " + cases.length), h("span", {}, "Score " + score + (streak >= 2 ? " · streak " + streak : ""))),
+      put(box, h("div", { class: "aiqa-game-head" }, h("span", {}, "Trace " + (i + 1) + " / " + cases.length), h("span", {}, "Score " + score + (streak >= 2 ? " · streak " + streak : ""))),
         trace, h("p", { class: "aiqa-muted" }, "Which label fits best?"), buttons, feedback);
     };
     render();
@@ -290,7 +295,7 @@
       for (let n = 0; n < 10; n++) { const [txt, good] = pick(); unique.add(txt); if (good) ok++; list.append(h("li", { class: good ? "good" : "bad" }, (good ? "✅ " : "❌ ") + txt)); }
       stats.textContent = "Same question, 10 runs: " + unique.size + " different wordings, " + ok + "/10 correct. A single passing run proves very little.";
     };
-    root.append(h("div", { class: "aiqa-card" },
+    put(root, h("div", { class: "aiqa-card" },
       h("p", {}, h("strong", {}, "Prompt: "), "\"my screen froze, how do I restart it?\" (manual says: hold power for 5 seconds)"),
       h("button", { class: "md-button md-button--primary", onclick: run }, "Run the model 10 times"), stats, list));
   }
@@ -302,13 +307,13 @@
     const draw = () => {
       const at = 1 - Math.pow(1 - p, k), hat = Math.pow(p, k);
       out.innerHTML = "";
-      out.append(bar("pass@" + k + " (at least one success)", at, "good"), bar("pass^" + k + " (all " + k + " succeed)", hat, hat < 0.5 ? "bad" : "warn"),
+      put(out, bar("pass@" + k + " (at least one success)", at, "good"), bar("pass^" + k + " (all " + k + " succeed)", hat, hat < 0.5 ? "bad" : "warn"),
         h("p", { class: "aiqa-muted" }, "With a " + pct(p) + " success rate, at least one of " + k + " tries works " + pct(at) + " of the time - but all " + k + " work only " + pct(hat) + " of the time. Customer-facing apps usually care about pass^k."),
         h("div", { class: "aiqa-note" }, "ℹ️ These curves assume every run is independent (p^k). Real failures cluster on specific questions, so measured pass^k is often higher than p^k. Measure it from repeated runs per question - see module 4."));
     };
     const s1 = slider("Single-run success rate", 0.05, 1, 0.01, p, (v) => { p = v; draw(); }, pct);
     const s2 = slider("Number of tries k", 1, 10, 1, k, (v) => { k = v; draw(); });
-    root.append(h("div", { class: "aiqa-card" }, s1.el, s2.el, out));
+    put(root, h("div", { class: "aiqa-card" }, s1.el, s2.el, out));
     draw();
   }
 
@@ -319,18 +324,18 @@
     const draw = () => {
       const n = a + b + c + d;
       res.innerHTML = "";
-      if (!n) { res.append(h("p", {}, "Enter some counts.")); return; }
+      if (!n) { put(res, h("p", {}, "Enter some counts.")); return; }
       const po = (a + d) / n;
       const pAyes = (a + b) / n, pByes = (a + c) / n;
       const pe = pAyes * pByes + (1 - pAyes) * (1 - pByes);
       const k = pe === 1 ? NaN : (po - pe) / (1 - pe);
       const verdict = !isFinite(k) ? "Undefined: both reviewers gave the same label to everything." : k < 0.2 ? "Poor - the rubric is unclear." : k < 0.4 ? "Fair - rewrite vague rubric rules." : k < 0.6 ? "Moderate - not reliable enough to automate yet." : k < 0.8 ? "Substantial - usually acceptable." : "Strong agreement.";
-      res.append(bar("Raw agreement", po, "warn"), bar("Agreement expected by chance", pe, ""), h("p", { class: "aiqa-stat" }, "Cohen's kappa = " + num(k)), h("p", {}, verdict));
+      put(res, bar("Raw agreement", po, "warn"), bar("Agreement expected by chance", pe, ""), h("p", { class: "aiqa-stat" }, "Cohen's kappa = " + num(k)), h("p", {}, verdict));
     };
     const inputs = [["Both PASS", a, (v) => { a = v; }], ["A pass, B fail", b, (v) => { b = v; }], ["A fail, B pass", c, (v) => { c = v; }], ["Both FAIL", d, (v) => { d = v; }]]
       .map(([l, v, set]) => numberInput(l, v, (x) => { set(x); draw(); }));
     const preset = (vals) => { [a, b, c, d] = vals; inputs.forEach((inp, idx) => { inp.input.value = vals[idx]; }); draw(); };
-    root.append(h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, inputs.map((x) => x.el)),
+    put(root, h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, inputs.map((x) => x.el)),
       h("div", { class: "aiqa-presets" }, "Try: ",
         h("button", { class: "aiqa-chip", onclick: () => preset([81, 9, 9, 1]) }, "90% agree, but…"),
         h("button", { class: "aiqa-chip", onclick: () => preset([20, 2, 0, 3]) }, "25 traces, 2 disagreements"),
@@ -350,14 +355,14 @@
       if (isFinite(tnr) && tnr < 0.6) warn.push("The judge misses many real failures. Customers will see bad answers the judge called fine.");
       if (isFinite(tpr) && tpr < 0.6) warn.push("The judge flags many good answers. People will start ignoring it.");
       if (Math.abs(tpr - 0.5) < 0.08 || Math.abs(tnr - 0.5) < 0.08) warn.push("A rate near 50% means the judge is close to flipping a coin.");
-      res.append(bar("TPR - human PASS that the judge also passes", tpr, tpr >= 0.9 ? "good" : "warn"), bar("TNR - human FAIL that the judge also fails (recall on failures)", tnr, tnr >= 0.9 ? "good" : "bad"),
+      put(res, bar("TPR - human PASS that the judge also passes", tpr, tpr >= 0.9 ? "good" : "warn"), bar("TNR - human FAIL that the judge also fails (recall on failures)", tnr, tnr >= 0.9 ? "good" : "bad"),
         bar("Precision on failures - judge flags that are real failures", precFail, ""),
         warn.length ? h("ul", { class: "aiqa-warn" }, warn.map((w) => h("li", {}, w))) : h("p", { class: "aiqa-done" }, "Both rates are high - this judge looks aligned on this sample. Confirm once on a held-out test set."));
     };
     const cells = [["Human PASS · Judge PASS", pp, (v) => { pp = v; }], ["Human PASS · Judge FAIL", pf, (v) => { pf = v; }], ["Human FAIL · Judge PASS", fp, (v) => { fp = v; }], ["Human FAIL · Judge FAIL", ff, (v) => { ff = v; }]]
       .map(([l, v, set]) => numberInput(l, v, (x) => { set(x); draw(); }));
     const preset = (vals) => { [pp, pf, fp, ff] = vals; cells.forEach((c, idx) => { c.input.value = vals[idx]; }); draw(); };
-    root.append(h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, cells.map((c) => c.el)),
+    put(root, h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, cells.map((c) => c.el)),
       h("div", { class: "aiqa-presets" }, "Try: ",
         h("button", { class: "aiqa-chip", onclick: () => preset([45, 0, 35, 0]) }, "lazy judge (always PASS)"),
         h("button", { class: "aiqa-chip", onclick: () => preset([43, 2, 3, 32]) }, "well aligned"),
@@ -382,12 +387,12 @@
     const draw = () => {
       const p = binomTwoSided(fixed, broke);
       res.innerHTML = "";
-      res.append(h("p", { class: "aiqa-stat" }, "p-value ≈ " + num(p, 3)),
+      put(res, h("p", { class: "aiqa-stat" }, "p-value ≈ " + num(p, 3)),
         h("p", {}, p < 0.05 ? "Unlikely to be luck (p < 0.05). The new version probably really is better on these cases." : "Could easily be luck. Only questions that flipped count - you need more test cases (aim for 100+) before claiming an improvement."));
     };
     const f = numberInput("Cases the new version FIXED", fixed, (v) => { fixed = v; draw(); });
     const b = numberInput("Cases the new version BROKE", broke, (v) => { broke = v; draw(); });
-    root.append(h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, f.el, b.el), res));
+    put(root, h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, f.el, b.el), res));
     draw();
   }
 
@@ -419,13 +424,13 @@
       const totalRel = Math.max(data.totalRelevant, rel.filter(Boolean).length);
       const first = rel.indexOf(true);
       res.innerHTML = "";
-      res.append(bar("Hit@" + k + " (any relevant chunk in top " + k + ")", hits > 0 ? 1 : 0, hits > 0 ? "good" : "bad"),
+      put(res, bar("Hit@" + k + " (any relevant chunk in top " + k + ")", hits > 0 ? 1 : 0, hits > 0 ? "good" : "bad"),
         bar("Precision@" + k + " (share of top " + k + " that is relevant)", hits / k, ""),
         bar("Recall@" + k + " (share of all relevant chunks found)", totalRel ? hits / totalRel : 0, ""),
         h("p", { class: "aiqa-stat" }, "Reciprocal rank = " + (first < 0 ? "0" : "1/" + (first + 1) + " = " + num(1 / (first + 1)))));
     };
     const s = slider("Top-k cut-off", 1, data.results.length, 1, k, (v) => { k = v; draw(); });
-    root.append(h("div", { class: "aiqa-card" }, h("p", {}, h("strong", {}, "Query: "), data.query), h("p", { class: "aiqa-muted" }, "Tick the chunks that actually answer the query. Rows inside the cut-off are highlighted."), s.el, list, res));
+    put(root, h("div", { class: "aiqa-card" }, h("p", {}, h("strong", {}, "Query: "), data.query), h("p", { class: "aiqa-muted" }, "Tick the chunks that actually answer the query. Rows inside the cut-off are highlighted."), s.el, list, res));
     draw();
   }
 
@@ -440,7 +445,7 @@
       ["A safety rule that must never break", "A dedicated code check or guardrail with its own CI gate, plus adversarial test cases. Never hide it inside an overall score."]
     ];
     const answer = h("div", { class: "aiqa-feedback", "aria-live": "polite" });
-    root.append(h("div", { class: "aiqa-card" }, h("p", {}, h("strong", {}, "What are you trying to check?")),
+    put(root, h("div", { class: "aiqa-card" }, h("p", {}, h("strong", {}, "What are you trying to check?")),
       h("div", { class: "aiqa-options" }, options.map(([q, a]) => h("button", { class: "aiqa-option", onclick: (ev) => {
         root.querySelectorAll(".aiqa-option").forEach((b) => b.classList.remove("right")); ev.currentTarget.classList.add("right");
         answer.innerHTML = ""; answer.append(h("p", {}, h("strong", {}, "Use: "), a));
@@ -455,13 +460,13 @@
       .then((data) => {
         root.innerHTML = "";
         const items = (data.items || []).slice(0, limit);
-        if (!items.length) { root.append(h("p", { class: "aiqa-muted" }, "No news yet - the daily updater will fill this in.")); return; }
-        root.append(h("div", { class: "aiqa-news-grid" }, items.map((it) => h("a", { class: "aiqa-news-card", href: it.url, target: "_blank", rel: "noopener" },
+        if (!items.length) { put(root, h("p", { class: "aiqa-muted" }, "No news yet - the daily updater will fill this in.")); return; }
+        put(root, h("div", { class: "aiqa-news-grid" }, items.map((it) => h("a", { class: "aiqa-news-card", href: it.url, target: "_blank", rel: "noopener" },
           h("span", { class: "aiqa-pill " + (it.category || "") }, it.category_label || it.category || "news"),
           h("strong", {}, it.title), h("span", { class: "aiqa-muted" }, it.source + " · " + (it.date || ""))))),
           h("p", { class: "aiqa-muted" }, "Updated " + (data.updated || "") + " · " + (data.total || items.length) + " items tracked"));
       })
-      .catch(() => { root.innerHTML = ""; root.append(h("p", { class: "aiqa-muted" }, "News could not be loaded right now.")); });
+      .catch(() => { root.innerHTML = ""; put(root, h("p", { class: "aiqa-muted" }, "News could not be loaded right now.")); });
   }
 
   /* =========================================================
@@ -479,15 +484,15 @@
     let bank = null, cats = {}, queue = [], idx = 0, results = [], timerId = null, recog = null;
     const cfg = { mode: "quick", level: "all", topics: new Set(), timer: true };
     const box = h("div", { class: "aiqa-sim" });
-    root.append(box);
-    box.append(h("p", { class: "aiqa-muted" }, "Loading questions…"));
+    put(root, box);
+    put(box, h("p", { class: "aiqa-muted" }, "Loading questions…"));
 
     fetch(siteUrl("assets/interview-bank.json")).then((r) => r.json()).then((data) => {
       bank = data.questions; cats = data.categories;
       const wanted = decodeURIComponent((location.hash || "").slice(1));
       if (cats[wanted]) cfg.topics.add(wanted); else Object.keys(cats).forEach((c) => cfg.topics.add(c));
       renderSetup();
-    }).catch(() => { box.innerHTML = ""; box.append(h("p", {}, "The question bank couldn't be loaded. Please refresh.")); });
+    }).catch(() => { box.innerHTML = ""; put(box, h("p", {}, "The question bank couldn't be loaded. Please refresh.")); });
 
     const stopTimer = () => { if (timerId) clearInterval(timerId); timerId = null; };
     const stopMic = () => { try { if (recog) recog.stop(); } catch (e) { /* ignore */ } recog = null; };
@@ -505,7 +510,7 @@
       box.innerHTML = "";
       const history = store.get("sim_history", []);
       const avail = bank.filter((q) => cfg.topics.has(q.cat) && (cfg.level === "all" || q.level === cfg.level)).length;
-      box.append(
+      put(box, 
         h("div", { class: "aiqa-sim-hero" },
           h("div", { class: "aiqa-sim-avatar", "aria-hidden": "true" }, "🎙️"),
           h("div", {}, h("strong", {}, "Your interviewer is ready."),
@@ -569,7 +574,7 @@
           try { recog.start(); mic.textContent = "⏹ Stop recording"; mic.classList.add("rec"); } catch (e) { recog = null; }
         });
       }
-      box.append(
+      put(box, 
         h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Question " + (idx + 1) + " / " + queue.length),
           h("span", { class: "aiqa-qprogress" }, h("i", { style: "width:" + (idx / queue.length) * 100 + "%" })), timerEl),
         h("div", { class: "aiqa-sim-qcard" },
@@ -600,7 +605,7 @@
         return li;
       }));
       upd();
-      box.append(
+      put(box, 
         h("div", { class: "aiqa-quiz-head" }, h("span", {}, "Review · question " + (idx + 1) + " / " + queue.length), scoreEl),
         h("div", { class: "aiqa-sim-q small" }, q.q),
         text ? h("details", { class: "aiqa-sim-yours" }, h("summary", {}, "Your answer"), h("p", {}, text)) : null,
@@ -639,7 +644,7 @@
       if (pctScore >= 80) confetti(110);
       const transcript = results.map((r, i) => (i + 1) + ". " + r.q.q + "\n\nYour answer:\n" + (r.answer || "(skipped)") + "\n\nKey points covered: " + r.got + "/" + r.total + "\n\nStrong answer outline:\n" + r.q.outline + "\n").join("\n------------------------------\n\n");
       box.innerHTML = "";
-      box.append(
+      put(box, 
         h("div", { class: "aiqa-result" }, h("div", { class: "big" }, pctScore + "%"), h("div", { class: "aiqa-muted" }, "of key points covered across " + results.length + " questions")),
         h("p", { style: "text-align:center" }, verdict),
         h("h4", {}, "By topic"),
@@ -680,7 +685,7 @@
       const sum = SKILLS.reduce((a, s, i) => a + (r[i] || 0), 0);
       const pctR = sum / (SKILLS.length * 3);
       const gaps = SKILLS.map((s, i) => [s, i, r[i] === undefined ? -1 : r[i]]).filter(([, , v]) => v >= 0 && v < 2).sort((a, b) => a[2] - b[2]).slice(0, 3);
-      root.append(h("div", { class: "aiqa-card" },
+      put(root, h("div", { class: "aiqa-card" },
         h("div", { class: "aiqa-skill-list" }, SKILLS.map(([name], i) => h("div", { class: "aiqa-skill" },
           h("span", { class: "aiqa-skill-name" }, name),
           h("span", { class: "aiqa-seg" }, LEVEL_LABELS.map((lab, v) => h("button", {
@@ -705,7 +710,7 @@
     if (!cards) return;
     const boxes = () => store.get("cards", {});
     const box = h("div", {});
-    root.append(box);
+    put(root, box);
     const pick = () => {
       const b = boxes();
       const sorted = shuffle(cards.map((c, i) => [c, i])).sort((x, y) => (b[x[1]] || 1) - (b[y[1]] || 1));
@@ -728,7 +733,7 @@
         if (known && s[i] === 3 && !store.get("card_xp_" + i, false)) { store.set("card_xp_" + i, true); addXP(2, "card mastered"); }
         current = pick(); flipped = false; render();
       };
-      box.append(
+      put(box, 
         h("div", { class: "aiqa-quiz-head" }, h("span", {}, "📦 Learning " + counts[0]), h("span", {}, "🔁 Reviewing " + counts[1]), h("span", {}, "✅ Mastered " + counts[2])),
         card,
         h("div", { class: "aiqa-sim-actions", style: "justify-content:center" },
@@ -874,7 +879,7 @@
     function addMsg(who, text, meta) {
       const row = h("div", { class: "bb-msg " + who });
       const bubble = h("div", { class: "bb-bubble" }, text);
-      row.append(bubble);
+      put(row, bubble);
       if (who === "bot") {
         const entry = { prompt: meta.prompt, reply: text, res: meta.res };
         log.push(entry);
@@ -908,12 +913,12 @@
           }
           renderBoard();
         };
-        foot.append(
+        put(foot, 
           h("button", { class: "bb-act", type: "button", onclick: () => { traceBox.style.display = traceBox.style.display === "none" ? "block" : "none"; } }, "🔎 Trace"),
           h("button", { class: "bb-act report", type: "button", onclick: () => { picker.style.display = picker.style.display === "none" ? "flex" : "none"; } }, "🐞 Report bug"));
-        row.append(foot, traceBox, picker, verdict);
+        put(row, foot, traceBox, picker, verdict);
       }
-      chat.append(row);
+      put(chat, row);
       chat.scrollTop = chat.scrollHeight;
     }
     function docNodes(d) {
@@ -926,7 +931,7 @@
       const s = load();
       const n = Object.keys(s.found).length;
       board.innerHTML = "";
-      board.append(
+      put(board, 
         h("div", { class: "bb-score" }, h("b", {}, n + " / " + total), h("span", {}, " bugs found"), s.wrong ? h("span", { class: "aiqa-muted" }, " · " + s.wrong + " false report" + (s.wrong > 1 ? "s" : "")) : null),
         h("div", { class: "aiqa-bar-track bb-progress" }, h("span", { class: "aiqa-bar-fill", style: "width:" + (n / total) * 100 + "%" })),
         h("ol", { class: "bb-list" }, Object.entries(BB_BUGS).map(([id, b]) => {
@@ -968,7 +973,7 @@
       h("p", { class: "aiqa-muted" }, "You are the customer for order 4417. Other order numbers belong to other customers."));
     const ideas = h("details", { class: "bb-facts" }, h("summary", {}, "🧪 Test ideas (click to send)"),
       h("div", { class: "aiqa-chips" }, BB_IDEAS.map((q) => h("button", { class: "aiqa-chip", type: "button", onclick: () => send(q) }, q))));
-    root.append(h("div", { class: "bb-wrap" },
+    put(root, h("div", { class: "bb-wrap" },
       h("div", { class: "bb-main" },
         h("div", { class: "bb-head" }, h("span", { class: "bb-dot" }), h("b", {}, "Pedal & Volt assistant"), h("span", { class: "aiqa-muted" }, " · simulated · test environment")),
         chat,
@@ -1037,7 +1042,7 @@
 
     const load = (text, name) => {
       parsed = parseCSV(text); fileName = name || "pasted data";
-      if (!parsed.header.length || !parsed.data.length) { out.innerHTML = ""; out.append(h("p", { class: "aiqa-warn" }, "Couldn't read any rows. Check that the first row has column names.")); return; }
+      if (!parsed.header.length || !parsed.data.length) { out.innerHTML = ""; put(out, h("p", { class: "aiqa-warn" }, "Couldn't read any rows. Check that the first row has column names.")); return; }
       map = {};
       ROLES.forEach(([role, , guesses]) => {
         const hit = parsed.header.find((c) => guesses.includes(c.toLowerCase().replace(/\s+/g, "_")));
@@ -1064,19 +1069,19 @@
 
     function analyse() {
       out.innerHTML = "";
-      if (!map.human) { out.append(h("p", { class: "aiqa-warn" }, "Pick the column that holds the human pass/fail label.")); return; }
+      if (!map.human) { put(out, h("p", { class: "aiqa-warn" }, "Pick the column that holds the human pass/fail label.")); return; }
       const rows = parsed.data.map((r) => ({
         human: toLabel(r[map.human]), judge: map.judge ? toLabel(r[map.judge]) : null, second: map.second ? toLabel(r[map.second]) : null,
         mode: map.mode ? (r[map.mode] || "").trim() : "", group: map.group ? (r[map.group] || "").trim() || "(blank)" : ""
       })).filter((r) => r.human);
       const skipped = parsed.data.length - rows.length;
-      const n = rows.length; if (!n) { out.append(h("p", { class: "aiqa-warn" }, "No rows with a readable pass/fail label (accepted: pass/fail, 1/0, true/false, yes/no).")); return; }
+      const n = rows.length; if (!n) { put(out, h("p", { class: "aiqa-warn" }, "No rows with a readable pass/fail label (accepted: pass/fail, 1/0, true/false, yes/no).")); return; }
       const passN = rows.filter((r) => r.human === "pass").length, p = passN / n, [lo, hi] = wilson(passN, n);
       const report = ["# Eval results report", "", "_Generated with the AI QA Engineering Hub data lab · " + new Date().toISOString().slice(0, 10) + " · source: " + fileName + "_", ""];
       const sec = (title, ...kids) => h("section", { class: "dl-sec" }, h("h4", {}, title), ...kids);
 
       // 1. overall
-      out.append(sec("1 · Overall pass rate (human labels)",
+      put(out, sec("1 · Overall pass rate (human labels)",
         h("div", { class: "dl-big" }, h("b", {}, pct(p)), h("span", { class: "aiqa-muted" }, "  95% CI " + pct(lo) + " – " + pct(hi) + " · n = " + n + (skipped ? " · " + skipped + " rows skipped (no label)" : ""))),
         bar("Pass rate", p, p >= 0.9 ? "good" : p >= 0.75 ? "warn" : "bad"),
         h("p", { class: "aiqa-muted" }, (hi - lo) > 0.15 ? "The interval is wide: add more cases before comparing versions (module 4)." : "Interval is reasonably tight for comparisons.")));
@@ -1088,7 +1093,7 @@
         const counts = {}; fails.forEach((r) => { const m = r.mode || "(unlabelled)"; counts[m] = (counts[m] || 0) + 1; });
         const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
         let cum = 0;
-        out.append(sec("2 · Failure modes (Pareto)",
+        put(out, sec("2 · Failure modes (Pareto)",
           h("div", {}, sorted.map(([m, c]) => { cum += c; return bar(m + " · " + c + " (" + pct(c / n) + " of all)", c / Math.max(1, fails.length), "bad"); })),
           h("p", { class: "aiqa-muted" }, sorted.length ? "Top mode \"" + sorted[0][0] + "\" explains " + pct(sorted[0][1] / Math.max(1, fails.length)) + " of failures. Fix the most frequent × most severe first (module 2)." : "No failures 🎉")));
         report.push("## Failure modes", "", "| Failure mode | Count | Share of failures | Share of all |", "|---|---|---|---|");
@@ -1101,7 +1106,7 @@
         const g = {}; rows.forEach((r) => { g[r.group] = g[r.group] || { k: 0, n: 0 }; g[r.group].n++; if (r.human === "pass") g[r.group].k++; });
         const list = Object.entries(g).sort((a, b) => a[1].k / a[1].n - b[1].k / b[1].n);
         const flagged = list.filter(([, v]) => v.n >= 10 && wilson(v.k, v.n)[1] < p);
-        out.append(sec("3 · Results per group (disaggregated)",
+        put(out, sec("3 · Results per group (disaggregated)",
           h("div", {}, list.map(([name, v]) => { const r = v.k / v.n, [a, b] = wilson(v.k, v.n); return bar(name + " · n=" + v.n + " · CI " + pct(a) + "–" + pct(b), r, r >= 0.9 ? "good" : r >= 0.75 ? "warn" : "bad"); })),
           flagged.length ? h("div", { class: "aiqa-note" }, "⚠️ Likely real gap: " + flagged.map(([x]) => x).join(", ") + " (whole 95% interval below the overall rate). Treat it as a finding with its own gate (module 11).")
             : h("p", { class: "aiqa-muted" }, "No group is clearly below the overall rate. Small groups have wide intervals, so collect more data before concluding.")));
@@ -1121,7 +1126,7 @@
         const est = h("p", { class: "aiqa-stat" });
         const upd = () => { const o = (+prod.value || 0) / 100; const th = (o + tnr - 1) / (tpr + tnr - 1); est.textContent = "Estimated true pass rate ≈ " + (isFinite(th) ? pct(Math.max(0, Math.min(1, th))) : "n/a (judge no better than chance)"); };
         prod.addEventListener("input", upd);
-        out.append(sec("4 · LLM judge alignment",
+        put(out, sec("4 · LLM judge alignment",
           h("div", { class: "dl-cm" },
             h("div", {}, ""), h("div", { class: "hd" }, "Judge PASS"), h("div", { class: "hd" }, "Judge FAIL"),
             h("div", { class: "hd" }, "Human PASS"), h("div", { class: "ok" }, tp), h("div", { class: "no" }, fn),
@@ -1138,20 +1143,20 @@
       if (map.second) {
         const kk = kappaOf(rows.map((r) => r.human), rows.map((r) => r.second));
         const verdict = !isFinite(kk.k) ? "undefined" : kk.k < 0.4 ? "poor to fair: rewrite the rubric" : kk.k < 0.6 ? "moderate: clarify edge cases" : kk.k < 0.8 ? "substantial" : "strong";
-        out.append(sec("5 · Reviewer agreement",
+        put(out, sec("5 · Reviewer agreement",
           bar("Raw agreement", kk.po, "warn"), h("p", { class: "aiqa-stat" }, "Cohen's kappa = " + num(kk.k) + "  (" + verdict + ")"),
           h("p", { class: "aiqa-muted" }, "Based on " + kk.n + " rows labelled by both reviewers (module 3).")));
         report.push("## Reviewer agreement", "", "- Raw agreement " + pct(kk.po) + ", Cohen's kappa **" + num(kk.k) + "** (" + verdict + "), n = " + kk.n, "");
       }
 
-      out.append(h("div", { class: "aiqa-sim-actions" },
+      put(out, h("div", { class: "aiqa-sim-actions" },
         h("button", { class: "md-button md-button--primary", type: "button", onclick: () => {
           const a = h("a", { href: URL.createObjectURL(new Blob([report.join("\n")], { type: "text/markdown" })), download: "eval-results-report.md" }); document.body.append(a); a.click(); a.remove();
         } }, "⬇ Download report (.md)"),
         h("span", { class: "aiqa-muted" }, "Paste it into your project README or a pull request.")));
     }
 
-    root.append(h("div", { class: "aiqa-card" },
+    put(root, h("div", { class: "aiqa-card" },
       h("div", { class: "dl-drop" },
         h("div", {}, h("strong", {}, "📂 Load your eval results"), h("div", { class: "aiqa-muted" }, "CSV with one row per test case. Your file never leaves your browser.")),
         h("div", { class: "aiqa-sim-actions" },
