@@ -1,0 +1,15 @@
+{% extends "main.html" %}
+
+{% block content %}
+  <div class="aiqa-404">
+    <p class="big">🔍</p>
+    <h1>This page wasn't found</h1>
+    <p>The link may be old or mistyped. Every module and lab is still here; try one of these, or use the search at the top.</p>
+    <div class="links">
+      <a class="md-button md-button--primary" href="{{ config.site_url }}">🏠 Home</a>
+      <a class="md-button" href="{{ config.site_url }}start/">🚀 Start here</a>
+      <a class="md-button" href="{{ config.site_url }}learn/">📚 Modules</a>
+      <a class="md-button" href="{{ config.site_url }}play/bug-bash/">🐞 Bug-bash a bot</a>
+    </div>
+  </div>
+{% endblock %}

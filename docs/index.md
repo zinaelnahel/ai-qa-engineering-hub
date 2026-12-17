@@ -68,17 +68,19 @@ description: "Free, hands-on learning material on AI evals, quality, security an
 ## The eval loop in one picture
 
 ```mermaid
-flowchart LR
-    A[Collect realistic<br/>questions] --> B[Run the app &<br/>save full traces]
-    B --> C[Read traces &<br/>label failures]
-    C --> D[Group into<br/>failure modes]
-    D --> E[Write a rubric &<br/>check agreement]
-    E --> F[Automate: code checks<br/>+ validated judges]
-    F --> G[Gate in CI &<br/>monitor production]
-    G --> H[Fix one thing,<br/>re-run, compare]
-    H --> B
-    style C fill:#3f6212,stroke:#a3e635,color:#fff
-    style F fill:#0f766e,stroke:#5eead4,color:#fff
+flowchart TB
+    subgraph s1 [" "]
+        direction LR
+        A["1 · Collect realistic<br/>questions"] --> B["2 · Run the app &<br/>save full traces"] --> C["3 · Read traces &<br/>label failures"] --> D["4 · Group into<br/>failure modes"]
+    end
+    subgraph s2 [" "]
+        direction LR
+        E["5 · Write a rubric &<br/>check agreement"] --> F["6 · Automate: code checks<br/>+ validated judges"] --> G["7 · Gate in CI &<br/>monitor production"] --> H["8 · Fix one thing,<br/>re-run, compare"]
+    end
+    s1 --> s2
+    s2 -. "repeat from step 2" .-> s1
+    style C stroke:#84cc16,stroke-width:3px
+    style F stroke:#14b8a6,stroke-width:3px
 ```
 
 Everything on this site is one part of that loop. If you only remember one thing: **look at your data before you write metrics.**
