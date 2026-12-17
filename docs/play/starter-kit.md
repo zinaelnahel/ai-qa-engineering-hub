@@ -13,7 +13,7 @@ Reading about evals is step one. **Building an eval project you can show** is wh
 flowchart LR
     G[golden.jsonl<br/>20 cases] --> B[bot.py<br/>retrieve → generate]
     B --> C[checks.py<br/>correct · forbidden ·<br/>grounded · abstains]
-    C --> M[metrics.py<br/>hit@k · MRR · CI]
+    C --> M["metrics.py<br/>hit@k · MRR · CI"]
     J[judge.py +<br/>human_labels.csv] --> M
     M --> GT{gates.json}
     GT -->|pass| R[reports/report.md]

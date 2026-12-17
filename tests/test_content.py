@@ -56,3 +56,15 @@ def test_module_has_references_and_review_date(path):
 def test_answers_are_not_always_in_the_same_position():
     positions = [q["answer"] for p in MODULES for q in quiz_of(p.read_text(encoding="utf-8"))[1]]
     assert max(positions.count(k) for k in set(positions)) / len(positions) < 0.9
+
+
+def test_mermaid_labels_with_at_sign_are_quoted():
+    """Mermaid 11 reads '@' as shape syntax; labels containing it must be quoted."""
+    bad = []
+    for p in (ROOT / "docs").rglob("*.md"):
+        for block in re.findall(r"```mermaid\n(.*?)```", p.read_text(encoding="utf-8"), re.S):
+            for line in block.splitlines():
+                for label in re.findall(r"\[([^\]]*)\]", line):
+                    if "@" in label and not label.startswith('"'):
+                        bad.append(f"{p.relative_to(ROOT)}: {label}")
+    assert not bad, bad
