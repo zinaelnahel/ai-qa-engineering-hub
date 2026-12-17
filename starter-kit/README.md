@@ -1,5 +1,9 @@
 # 🧪 AI QA eval starter kit
 
+[![LLM evals](https://github.com/zinaelnahel/ai-qa-eval-starter/actions/workflows/evals.yml/badge.svg)](https://github.com/zinaelnahel/ai-qa-eval-starter/actions/workflows/evals.yml)
+
+> **Start here:** click **Use this template → Create a new repository** (top right) to get your own copy, then follow the quick start and the guided projects below.
+
 A small, complete **LLM evaluation project** you can run in 2 minutes, with **no API keys**, and grow into a portfolio piece.
 It comes from the [AI QA Engineering Hub](https://ai-qa-engineering-hub.vercel.app/) (free learning material on AI evals, quality, security and responsible AI).
 
@@ -75,12 +79,11 @@ Each project ends with something you can show in an interview. Commit as you go.
 
 ## Put it on GitHub
 
-1. Create a new **empty** repository on GitHub (for example `ai-qa-eval-starter`).
-2. In this folder: `git init && git add . && git commit -m "Start AI QA eval project"`
-3. Follow GitHub's "push an existing repository" commands.
-4. The included workflow runs your tests and posts the eval report on every push.
+**Easiest:** click **Use this template → Create a new repository** on [the template repo](https://github.com/zinaelnahel/ai-qa-eval-starter). You get your own copy with the CI workflow ready to run.
 
-In your README, **show your results**: what you found, what you fixed, before/after numbers and remaining limitations. That's what reviewers look for.
+**From the zip:** create an empty repository, then in this folder run `git init && git add . && git commit -m "Start AI QA eval project"` and follow GitHub's "push an existing repository" commands.
+
+The included workflow runs your tests and posts the eval report on every push. In your README, **show your results**: what you found, what you fixed, before/after numbers and remaining limitations. That's what reviewers look for.
 
 ## Licence
 

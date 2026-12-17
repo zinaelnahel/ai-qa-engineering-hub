@@ -6,8 +6,11 @@ description: Download a complete, offline LLM evaluation starter project (RAG bo
 
 Reading about evals is step one. **Building an eval project you can show** is what gets you hired. This starter kit is a small but complete Python project that runs in two minutes, **with no API keys**, and grows into a portfolio piece through three guided projects.
 
-<p><a class="md-button md-button--primary" href="../../assets/ai-qa-eval-starter.zip" download>⬇ Download the starter kit (.zip)</a>
-<a class="md-button" href="https://github.com/zinaelnahel/ai-qa-engineering-hub/tree/main/starter-kit" target="_blank" rel="noopener">View the code on GitHub ↗</a></p>
+<p><a class="md-button md-button--primary" href="https://github.com/zinaelnahel/ai-qa-eval-starter/generate" target="_blank" rel="noopener">⭐ Use this template on GitHub</a>
+<a class="md-button" href="../../assets/ai-qa-eval-starter.zip" download>⬇ Download (.zip)</a>
+<a class="md-button" href="https://github.com/zinaelnahel/ai-qa-eval-starter" target="_blank" rel="noopener">View the repo ↗</a></p>
+
+**Use this template** creates your own copy of the project on GitHub in one click, with the CI workflow ready to run. Prefer to start offline? Download the zip.
 
 ```mermaid
 flowchart LR
@@ -38,7 +41,7 @@ It ships with **realistic bugs** (a wrong-fact answer, a retrieval miss, a judge
 ## Quick start
 
 ```bash
-unzip ai-qa-eval-starter.zip && cd ai-qa-eval-starter
+git clone https://github.com/<you>/<your-copy>.git && cd <your-copy>   # or: unzip ai-qa-eval-starter.zip
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 pytest -q                 # 26 passed, 4 xfailed (the known issues)
@@ -56,4 +59,4 @@ python run_evals.py       # writes reports/report.md
 Full instructions, with "done when" criteria, are in the kit's `README.md`. Stretch goals include plugging in a real model and reporting **pass^k**, and adding **counterfactual fairness pairs**.
 
 !!! tip "Turn it into a portfolio piece"
-    Push it to your own GitHub (steps in the README). The included workflow runs your gates and posts the eval report on every push. In your README, show **what you found, what you fixed, before/after numbers and remaining limitations**. Reviewers look for exactly that. See also [portfolio project ideas](../career/projects.md) and [translating your experience](../career/translate-your-experience.md).
+    Create your copy with **Use this template**, or push the zip to your own GitHub. The included workflow runs your gates and posts the eval report on every push. In your README, show **what you found, what you fixed, before/after numbers and remaining limitations**. Reviewers look for exactly that. See also [portfolio project ideas](../career/projects.md) and [translating your experience](../career/translate-your-experience.md).
