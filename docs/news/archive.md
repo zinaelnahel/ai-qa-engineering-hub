@@ -5,6 +5,8 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[Inspect AI v0.3.291](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291)**  
+  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-17
 - **[Inspect AI v0.3.290](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-14
 - **[Ragas v0.4.4](https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4)**  

@@ -2,26 +2,26 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-17 16:51 UTC · 53 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-18 12:39 UTC · 62 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (15)
 
 - **[Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
+- **[Langfuse v4.101.0](https://github.com/langfuse/langfuse/releases/tag/v4.101.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
+- **[Arize Phoenix arize-phoenix-evals: v5.1.1](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.1)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-17
+- **[Arize Phoenix arize-phoenix-client: v5.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-17
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
 - **[Arize Phoenix arize-phoenix-evals: v5.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-16
 - **[Langfuse v4.99.0](https://github.com/langfuse/langfuse/releases/tag/v4.99.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-15
-- **[Arize Phoenix arize-phoenix-sqlean: v0.2.3](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-15
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-13
-- **[Arize Phoenix arize-phoenix-evals: v5.0.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-12
-- **[Langfuse v4.98.0](https://github.com/langfuse/langfuse/releases/tag/v4.98.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-11
 - **[Inspect AI v0.3.297](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-09
 - **[Inspect AI v0.3.296](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296)**  
@@ -37,8 +37,26 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 
-## Research papers (27)
+## Research papers (36)
 
+- **[Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation](https://arxiv.org/abs/2612.29410v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://arxiv.org/abs/2612.27884v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents](https://arxiv.org/abs/2612.28020v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Negotiation-Based Attacks on Language Model Agents](https://arxiv.org/abs/2612.29325v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness](https://arxiv.org/abs/2612.28946v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](https://arxiv.org/abs/2612.29100v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance](https://arxiv.org/abs/2612.29021v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
 - **[Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents](https://arxiv.org/abs/2612.26127v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-16
 - **[Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947v1)**  
