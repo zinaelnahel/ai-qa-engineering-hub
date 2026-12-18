@@ -71,7 +71,7 @@ Try the **"lazy judge"** preset, then **"well aligned"**.
 
 ## Correcting the estimate
 
-Even a good judge makes mistakes. If you know its TPR and TNR, you can estimate the true pass rate from the judge's observed pass rate. This is the classic Rogan-Gladen correction from epidemiology ([Rogan & Gladen, 1978](https://doi.org/10.1093/oxfordjournals.aje.a112510)), also used in [Husain & Shankar's judge-validation guide](https://github.com/ai-evals-course/evals-skills):
+Even a good judge makes mistakes. If you know its TPR and TNR, you can estimate the true pass rate from the judge's observed pass rate. This is the classic Rogan-Gladen correction from epidemiology ([Rogan & Gladen, 1978](https://pubmed.ncbi.nlm.nih.gov/623091/)), also used in [Husain & Shankar's judge-validation guide](https://github.com/ai-evals-course/evals-skills):
 
 $$
 \hat{\theta} = \frac{p_{\text{judge}} + \text{TNR} - 1}{\text{TPR} + \text{TNR} - 1}
