@@ -3,7 +3,7 @@ module: m7
 number: 7
 minutes: 40
 level: Advanced
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 7 · Agents & multi-turn
@@ -102,4 +102,5 @@ The [Spot the failure game](../play/spot-the-failure.md) includes agent traces w
 
 - [τ-bench: tool-agent-user interaction benchmark](https://arxiv.org/abs/2406.12045)
 - [Why Do Multi-Agent LLM Systems Fail? (MAST)](https://arxiv.org/abs/2503.13657)
+- [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) - security risks specific to agents (December 2025)
 - [Inspect AI](https://inspect.aisi.org.uk/) - UK AI Security Institute's framework, good for agent evals in sandboxes

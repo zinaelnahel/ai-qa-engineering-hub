@@ -3,7 +3,7 @@ module: m2
 number: 2
 minutes: 40
 level: Beginner
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 2 · Error analysis
@@ -67,10 +67,10 @@ xychart-beta
 Frequency is not the only factor: *Unsafe advice* happens only twice but is the most severe. Rank by **frequency × impact**.
 
 ### 5. Stop when you stop learning
-Keep reading until new traces stop revealing new failure modes (called **theoretical saturation**). That's often around 100 traces for a first pass.
+Keep reading until new traces stop revealing new failure modes (called **theoretical saturation**, [source](https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html)). Husain & Shankar suggest starting with about [100 diverse traces](https://hamel.dev/blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html) for a first pass.
 
 ## Who should do this?
-One person with real domain knowledge - often called the **benevolent dictator** - should own the labels for consistency. For an e-bike shop, that might be the support lead, with the QA engineer running the process.
+One person with real domain knowledge - often called the **benevolent dictator** ([source](https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html)) - should own the labels for consistency. For an e-bike shop, that might be the support lead, with the QA engineer running the process.
 
 ## Play with it
 

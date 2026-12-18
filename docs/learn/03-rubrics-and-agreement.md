@@ -3,7 +3,7 @@ module: m3
 number: 3
 minutes: 35
 level: Beginner
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 3 · Rubrics & agreement
@@ -52,7 +52,7 @@ $$
 - \(p_o\) = how often the reviewers actually agree
 - \(p_e\) = how often they would agree by chance, given how often each says PASS
 
-Rough guide: below 0.4 = rewrite the rubric · 0.4-0.6 = moderate · 0.6-0.8 = substantial · above 0.8 = strong.
+Rough guide, using the classic [Landis & Koch (1977)](https://doi.org/10.2307/2529310) scale: below 0.4 = rewrite the rubric · 0.41-0.60 = moderate · 0.61-0.80 = substantial · above 0.80 = almost perfect. Many teams treat about 0.6 as the minimum before automating a rubric. [McHugh (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/) argues this scale is too lenient for high-stakes work: on her stricter scale 0.60-0.79 is only *moderate* and 0.80+ is *strong*. For safety or compliance rules, aim higher.
 
 ## Try it
 
@@ -60,7 +60,7 @@ Two reviewers labelled the same traces. Enter how they agreed and disagreed:
 
 <div data-widget="kappa"></div>
 
-Click **"90% agree, but…"**: 90% raw agreement, yet kappa is close to zero. The reviewers basically never agree on the *failures* - the cases that matter.
+Click **"82% agree, but…"**: each reviewer passes 90% of answers and they agree on 82% of them, yet kappa is 0. The reviewers never agree on the *failures* - the cases that matter.
 
 ## The workflow
 
@@ -107,4 +107,5 @@ sequenceDiagram
 ## References & further reading
 
 - [Creating an LLM-as-a-Judge That Drives Business Results](https://hamel.dev/blog/posts/llm-judge/) - Hamel Husain (critique shadowing)
-- [Interrater reliability: the kappa statistic](https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/) - McHugh, plain-language explanation
+- [Interrater reliability: the kappa statistic](https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/) - McHugh, plain-language explanation and a stricter interpretation scale
+- [The measurement of observer agreement for categorical data](https://doi.org/10.2307/2529310) - Landis & Koch (1977), the origin of the moderate / substantial / almost perfect bands

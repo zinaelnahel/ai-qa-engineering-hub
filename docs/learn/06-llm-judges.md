@@ -3,7 +3,7 @@ module: m6
 number: 6
 minutes: 45
 level: Intermediate
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 6 · LLM judges you can trust
@@ -58,7 +58,7 @@ Asking for the reason **before** the verdict helps the model think first.
 
 ## Measuring alignment
 
-Compare the judge's verdicts with human labels on the **test** split:
+Split your human labels roughly 20% train / 40% dev / 40% test, following [Husain & Shankar's judge-validation guide](https://github.com/ai-evals-course/evals-skills), and aim for about [100-200 labelled examples per failure mode](https://hamel.dev/blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html). Then compare the judge's verdicts with human labels on the **test** split:
 
 - **TPR (true positive rate)** - of the answers humans say PASS, how many does the judge pass?
 - **TNR (true negative rate)** - of the answers humans say FAIL, how many does the judge fail?
@@ -71,7 +71,7 @@ Try the **"lazy judge"** preset, then **"well aligned"**.
 
 ## Correcting the estimate
 
-Even a good judge makes mistakes. If you know its TPR and TNR, you can estimate the true pass rate from the judge's observed pass rate:
+Even a good judge makes mistakes. If you know its TPR and TNR, you can estimate the true pass rate from the judge's observed pass rate. This is the classic Rogan-Gladen correction from epidemiology ([Rogan & Gladen, 1978](https://pubmed.ncbi.nlm.nih.gov/623091/)), also used in [Husain & Shankar's judge-validation guide](https://github.com/ai-evals-course/evals-skills):
 
 $$
 \hat{\theta} = \frac{p_{\text{judge}} + \text{TNR} - 1}{\text{TPR} + \text{TNR} - 1}

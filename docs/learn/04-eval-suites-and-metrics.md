@@ -3,7 +3,7 @@ module: m4
 number: 4
 minutes: 45
 level: Intermediate
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 4 · Eval suites & metrics
@@ -60,7 +60,7 @@ A bot that is right 75% of the time looks fine on one run, but answers 3 users i
     \widehat{\text{pass}^k} = \frac{\binom{c}{k}}{\binom{n}{k}}
     $$
 
-    then average over all questions. This is the estimator popularised by τ-bench. Look at the per-question results as well as the average: the questions with low pass^k are your next error-analysis targets.
+    then average over all questions. This is the estimator popularised by [τ-bench](https://arxiv.org/abs/2406.12045). Look at the per-question results as well as the average: the questions with low pass^k are your next error-analysis targets.
 
 ## Comparing two versions honestly
 
@@ -75,7 +75,7 @@ With 4 fixed and 0 broken, p ≈ 0.125 - it could still be luck. You'd need more
 !!! tip "Practical rules"
     - Aim for **100+ cases** per important area before claiming small improvements.
     - Always compare on the **same** cases (paired), with the **same** model version pinned.
-    - Report a **confidence interval**, not just a percentage: 86/100 is roughly 78-91%.
+    - Report a **confidence interval**, not just a percentage: 86/100 is roughly 78-91% (95% Wilson interval; see [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640)).
 
 !!! warning "Common mistakes"
     - Using an LLM judge for something a regex could check.

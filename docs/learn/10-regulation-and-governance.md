@@ -3,7 +3,7 @@ module: m10
 number: 10
 minutes: 30
 level: Beginner
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 10 · Regulation & governance
@@ -29,6 +29,19 @@ flowchart TB
     style L fill:#3f6212,stroke:#a3e635,color:#fff
     style M fill:#047857,stroke:#34d399,color:#fff
 ```
+
+!!! note "When it applies (as of December 2026)"
+    The Act entered into force on 1 August 2024 and applies in stages. The [Digital Omnibus on AI](https://digital-strategy.ec.europa.eu/en/faqs/digital-package), in force since 27 July 2026, moved the high-risk deadlines ([summary](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act)):
+
+    | Date | What applies |
+    |---|---|
+    | 2 Feb 2025 | Banned (unacceptable-risk) practices; AI literacy |
+    | 2 Aug 2025 | Obligations for general-purpose AI models |
+    | 2 Aug 2026 | Transparency duties (e.g. telling users they're talking to an AI); providers of existing generative systems had until 2 Dec 2026 for content marking |
+    | 2 Dec 2027 | High-risk systems listed in Annex III (e.g. hiring, credit scoring) |
+    | 2 Aug 2028 | High-risk AI inside regulated products (Annex I, e.g. medical devices) |
+
+    The Omnibus also added a new ban on certain harmful generative-AI practices. Dates can still change: check the official text.
 
 There are separate obligations for providers of **general-purpose AI models** (documentation, copyright policy, and for the most capable models, evaluations and adversarial testing).
 
@@ -92,4 +105,5 @@ An international **management system standard** for AI - like ISO 27001 for secu
 - [EU AI Act - official text and explorer](https://artificialintelligenceact.eu/)
 - [European Commission: AI Act overview](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Digital Omnibus on AI - European Commission FAQ](https://digital-strategy.ec.europa.eu/en/faqs/digital-package) - the 2026 amendments and new dates
 - [ISO/IEC 42001](https://www.iso.org/standard/42001)
