@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "categories": {
     "fundamentals": "Fundamentals",
     "error-analysis": "Error analysis",
@@ -458,7 +458,7 @@
           ]
         }
       ],
-      "outline": "Raw agreement is misleading with imbalanced labels. Compute Cohen's kappa; below ~0.6 the rubric probably needs work. Review disagreements, add edge cases to the rubric, and re-measure on new traces.",
+      "outline": "Raw agreement is misleading with imbalanced labels. Compute Cohen's kappa; below ~0.6 (moderate or worse on the Landis & Koch scale) the rubric probably needs work. Review disagreements, add edge cases to the rubric, and re-measure on new traces.",
       "followups": [
         "What kappa would you accept before automating with a judge?"
       ],
@@ -470,6 +470,10 @@
         {
           "title": "Interrater reliability: the kappa statistic (McHugh)",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/"
+        },
+        {
+          "title": "Landis & Koch (1977): The measurement of observer agreement",
+          "url": "https://doi.org/10.2307/2529310"
         }
       ]
     },
@@ -855,8 +859,12 @@
       "module": "learn/06-llm-judges/",
       "refs": [
         {
-          "title": "LLM Evals FAQ",
-          "url": "https://hamel.dev/blog/posts/evals-faq/"
+          "title": "Rogan & Gladen (1978): Estimating prevalence from the results of a screening test",
+          "url": "https://doi.org/10.1093/oxfordjournals.aje.a112510"
+        },
+        {
+          "title": "Judge validation guide (Husain & Shankar)",
+          "url": "https://github.com/ai-evals-course/evals-skills"
         }
       ]
     },
@@ -1040,8 +1048,8 @@
       "module": "learn/05-rag-evaluation/",
       "refs": [
         {
-          "title": "Evaluating the Retrieval Component in LLM-Based QA",
-          "url": "https://arxiv.org/abs/2406.06458"
+          "title": "The TREC-8 Question Answering Track Report (Voorhees), the evaluation that popularised MRR",
+          "url": "https://trec.nist.gov/pubs/trec8/papers/qa_report.pdf"
         }
       ]
     },
@@ -1432,8 +1440,12 @@
       "module": "learn/08-production-and-ci/",
       "refs": [
         {
-          "title": "Defeating Nondeterminism in LLM Inference",
-          "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+          "title": "OpenTelemetry GenAI semantic conventions (log model and version per call)",
+          "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+        },
+        {
+          "title": "Adding Error Bars to Evals (Miller)",
+          "url": "https://arxiv.org/abs/2411.00640"
         }
       ]
     },

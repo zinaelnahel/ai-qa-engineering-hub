@@ -3,7 +3,7 @@ module: m9
 number: 9
 minutes: 40
 level: Advanced
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 9 · Red-teaming & safety
@@ -43,6 +43,9 @@ The user never typed anything malicious - the attack came **through the data**.
 | LLM08 | Vector and embedding weaknesses | Retrieval returns another customer's data |
 | LLM09 | Misinformation | Invented safety or warranty claims |
 | LLM10 | Unbounded consumption | Prompts that cause huge outputs or endless tool loops |
+
+!!! info "Building agents? There's a second list"
+    The LLM Top 10 above is still the current edition. For apps where the model plans and acts with tools, OWASP also published the [Top 10 for Agentic Applications](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) in December 2025. Use both: neither covers the other's ground on its own.
 
 ## Building an adversarial test set
 
@@ -90,6 +93,7 @@ No single fix stops prompt injection. Layer them:
 ## References & further reading
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
+- [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) - companion list for tool-using agents
 - [MITRE ATLAS](https://atlas.mitre.org/) - adversarial threat landscape for AI systems
 - [promptfoo red teaming](https://www.promptfoo.dev/docs/red-team/) · [garak](https://github.com/NVIDIA/garak) · [PyRIT](https://github.com/Azure/PyRIT)
 - [Simon Willison on prompt injection](https://simonwillison.net/tags/prompt-injection/)

@@ -3,7 +3,7 @@ module: m1
 number: 1
 minutes: 25
 level: Beginner
-reviewed: 2026-12-17
+reviewed: 2026-12-18
 ---
 
 # 1 · Why AI is hard to test
@@ -31,7 +31,7 @@ flowchart LR
 ## Four reasons it is different
 
 ### 1. Outputs vary from run to run
-Language models pick each next word from a probability distribution. Even with *temperature 0*, the same request can come back differently. A well-known investigation by Thinking Machines Lab traced much of this to the server, not the model: the result of the maths can shift slightly depending on how many other requests are processed in the same batch. The practical lesson: **never trust a single run**.
+Language models pick each next word from a probability distribution. Even with *temperature 0*, the same request can come back differently. A well-known [investigation by Thinking Machines Lab](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) traced much of this to the server, not the model: the result of the maths can shift slightly depending on how many other requests are processed in the same batch. The practical lesson: **never trust a single run**.
 
 <div data-widget="nondeterminism"></div>
 

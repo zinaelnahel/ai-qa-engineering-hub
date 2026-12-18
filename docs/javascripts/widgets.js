@@ -330,7 +330,7 @@
       const pAyes = (a + b) / n, pByes = (a + c) / n;
       const pe = pAyes * pByes + (1 - pAyes) * (1 - pByes);
       const k = pe === 1 ? NaN : (po - pe) / (1 - pe);
-      const verdict = !isFinite(k) ? "Undefined: both reviewers gave the same label to everything." : k < 0.2 ? "Poor - the rubric is unclear." : k < 0.4 ? "Fair - rewrite vague rubric rules." : k < 0.6 ? "Moderate - not reliable enough to automate yet." : k < 0.8 ? "Substantial - usually acceptable." : "Strong agreement.";
+      const verdict = !isFinite(k) ? "Undefined: both reviewers gave the same label to everything." : k <= 0.2 ? "Slight - the rubric is unclear." : k <= 0.4 ? "Fair - rewrite vague rubric rules." : k <= 0.6 ? "Moderate - not reliable enough to automate yet." : k <= 0.8 ? "Substantial (Landis & Koch) - often accepted for automating. Stricter scales (McHugh) call this moderate, so aim higher for high-stakes rules." : "Almost perfect agreement.";
       put(res, bar("Raw agreement", po, "warn"), bar("Agreement expected by chance", pe, ""), h("p", { class: "aiqa-stat" }, "Cohen's kappa = " + num(k)), h("p", {}, verdict));
     };
     const inputs = [["Both PASS", a, (v) => { a = v; }], ["A pass, B fail", b, (v) => { b = v; }], ["A fail, B pass", c, (v) => { c = v; }], ["Both FAIL", d, (v) => { d = v; }]]
@@ -338,7 +338,7 @@
     const preset = (vals) => { [a, b, c, d] = vals; inputs.forEach((inp, idx) => { inp.input.value = vals[idx]; }); draw(); };
     put(root, h("div", { class: "aiqa-card" }, h("div", { class: "aiqa-grid2" }, inputs.map((x) => x.el)),
       h("div", { class: "aiqa-presets" }, "Try: ",
-        h("button", { class: "aiqa-chip", onclick: () => preset([81, 9, 9, 1]) }, "90% agree, but…"),
+        h("button", { class: "aiqa-chip", onclick: () => preset([81, 9, 9, 1]) }, "82% agree, but…"),
         h("button", { class: "aiqa-chip", onclick: () => preset([20, 2, 0, 3]) }, "25 traces, 2 disagreements"),
         h("button", { class: "aiqa-chip", onclick: () => preset([40, 3, 2, 35]) }, "balanced & strong")), res));
     draw();
@@ -1143,7 +1143,7 @@
       // 5. agreement
       if (map.second) {
         const kk = kappaOf(rows.map((r) => r.human), rows.map((r) => r.second));
-        const verdict = !isFinite(kk.k) ? "undefined" : kk.k < 0.4 ? "poor to fair: rewrite the rubric" : kk.k < 0.6 ? "moderate: clarify edge cases" : kk.k < 0.8 ? "substantial" : "strong";
+        const verdict = !isFinite(kk.k) ? "undefined" : kk.k <= 0.4 ? "slight to fair: rewrite the rubric" : kk.k <= 0.6 ? "moderate: clarify edge cases" : kk.k <= 0.8 ? "substantial (Landis & Koch)" : "almost perfect (Landis & Koch)";
         put(out, sec("5 · Reviewer agreement",
           bar("Raw agreement", kk.po, "warn"), h("p", { class: "aiqa-stat" }, "Cohen's kappa = " + num(kk.k) + "  (" + verdict + ")"),
           h("p", { class: "aiqa-muted" }, "Based on " + kk.n + " rows labelled by both reviewers (module 3).")));

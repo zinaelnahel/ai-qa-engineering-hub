@@ -18,7 +18,7 @@ Short definitions you should be able to say in one breath. Tap a card to flip it
  {"tag": "Error analysis", "front": "Theoretical saturation", "back": "The point where reading more traces stops revealing new failure modes."},
  {"tag": "Error analysis", "front": "Failure mode", "back": "A specific, named way the system fails, e.g. 'invents warranty terms'. Prioritise by frequency × severity."},
  {"tag": "Rubrics", "front": "Binary rubric", "back": "A pass/fail rule with definition, examples and edge cases. More consistent and actionable than 1-5 scales."},
- {"tag": "Statistics", "front": "Cohen's kappa", "back": "Agreement between two labellers corrected for chance. ~0.6+ is substantial; raw agreement can be misleading on imbalanced data."},
+ {"tag": "Statistics", "front": "Cohen's kappa", "back": "Agreement between two labellers corrected for chance. ~0.6+ is substantial on the Landis & Koch scale (stricter scales want 0.8+); raw agreement can be misleading on imbalanced data."},
  {"tag": "Statistics", "front": "pass@k", "back": "Probability that at least one of k attempts succeeds. Fits 'human picks the best' use cases."},
  {"tag": "Statistics", "front": "pass^k", "back": "Probability that all k attempts succeed: a reliability measure for customer-facing apps. Measure from repeated runs per question."},
  {"tag": "Statistics", "front": "McNemar's test", "back": "A paired test for pass/fail results on the same cases. Uses only the cases that flipped (fixed vs broken)."},
