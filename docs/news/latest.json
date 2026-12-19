@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 12:39 UTC",
- "total": 165,
+ "updated": "2026-12-19 11:59 UTC",
+ "total": 170,
  "items": [
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.2.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
+   "date": "2026-12-19",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-19",
+   "category_label": "Tool release"
+  },
   {
    "title": "Langfuse v4.100.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",
@@ -121,16 +131,6 @@
    "score": 3,
    "first_seen": "2026-12-17",
    "category_label": "Article"
-  },
-  {
-   "title": "Arize Phoenix arize-phoenix-evals: v5.1.1",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.1",
-   "date": "2026-12-17",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 3,
-   "first_seen": "2026-12-18",
-   "category_label": "Tool release"
   },
   {
    "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",

@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-18 12:39 UTC",
+ "updated": "2026-12-19 11:59 UTC",
  "items": [
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.2.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
+   "date": "2026-12-19",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.1.2",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.2",
+   "date": "2026-12-18",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.1.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0",
+   "date": "2026-12-18",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 7,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-otel: v0.17.4",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.4",
+   "date": "2026-12-18",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-client: v5.1.1",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.1",
+   "date": "2026-12-18",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-19"
+  },
   {
    "title": "Langfuse v4.100.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0",

@@ -5,6 +5,10 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
+  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
+- **[promptfoo code-scan-action: 0.2.3](https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3)**  
+  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 - **[Inspect AI v0.3.291](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-17
 - **[Inspect AI v0.3.290](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290)**  

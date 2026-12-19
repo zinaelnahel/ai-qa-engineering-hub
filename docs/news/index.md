@@ -2,22 +2,22 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-18 12:39 UTC · 62 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-19 11:59 UTC · 61 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (15)
+## Tool releases (14)
 
+- **[Arize Phoenix arize-phoenix: v23.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-19
+- **[Arize Phoenix arize-phoenix-evals: v5.1.2](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.2)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-18
+- **[Arize Phoenix arize-phoenix: v23.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-18
 - **[Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
 - **[Langfuse v4.101.0](https://github.com/langfuse/langfuse/releases/tag/v4.101.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
-- **[Arize Phoenix arize-phoenix-evals: v5.1.1](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.1)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-17
-- **[Arize Phoenix arize-phoenix-client: v5.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-17
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
-- **[Arize Phoenix arize-phoenix-evals: v5.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-16
 - **[Langfuse v4.99.0](https://github.com/langfuse/langfuse/releases/tag/v4.99.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-15
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
@@ -34,8 +34,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
-- **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
-  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 
 ## Research papers (36)
 
