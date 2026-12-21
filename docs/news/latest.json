@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 11:59 UTC",
- "total": 170,
+ "updated": "2026-12-21 15:09 UTC",
+ "total": 175,
  "items": [
   {
    "title": "Arize Phoenix arize-phoenix: v23.2.0",
@@ -11,6 +11,36 @@
    "score": 3,
    "first_seen": "2026-12-19",
    "category_label": "Tool release"
+  },
+  {
+   "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+   "url": "https://arxiv.org/abs/2612.30044v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-21",
+   "category_label": "Research"
+  },
+  {
+   "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+   "url": "https://arxiv.org/abs/2612.29935v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-21",
+   "category_label": "Research"
+  },
+  {
+   "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+   "url": "https://arxiv.org/abs/2612.30999v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-21",
+   "category_label": "Research"
   },
   {
    "title": "Langfuse v4.100.0",
@@ -31,6 +61,16 @@
    "score": 14,
    "first_seen": "2026-12-17",
    "category_label": "Article"
+  },
+  {
+   "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.29683v1",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-21",
+   "category_label": "Research"
   },
   {
    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
@@ -100,6 +140,16 @@
    "category": "research",
    "score": 7,
    "first_seen": "2026-12-18",
+   "category_label": "Research"
+  },
+  {
+   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+   "url": "https://arxiv.org/abs/2612.29610v1",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-21",
    "category_label": "Research"
   },
   {
@@ -186,56 +236,6 @@
    "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
    "url": "https://arxiv.org/abs/2612.25066v1",
    "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 11,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
-   "url": "https://arxiv.org/abs/2612.23993v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 11,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
-   "url": "https://arxiv.org/abs/2612.25451v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
-   "url": "https://arxiv.org/abs/2612.24087v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
-   "url": "https://arxiv.org/abs/2612.25475v1",
-   "date": "2026-12-15",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-17",
-   "category_label": "Research"
-  },
-  {
-   "title": "SIEVE: Scalable Interpretability & EValuation Engine",
-   "url": "https://arxiv.org/abs/2612.24307v1",
-   "date": "2026-12-14",
    "source": "arXiv",
    "category": "research",
    "score": 11,

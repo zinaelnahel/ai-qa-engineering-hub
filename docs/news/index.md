@@ -2,7 +2,7 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-19 11:59 UTC · 61 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-21 15:09 UTC · 66 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (14)
 
@@ -35,8 +35,16 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
 
-## Research papers (36)
+## Research papers (41)
 
+- **[How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations](https://arxiv.org/abs/2612.30044v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-18
+- **[Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage](https://arxiv.org/abs/2612.29935v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-18
+- **[Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters](https://arxiv.org/abs/2612.30999v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-18
+- **[When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving](https://arxiv.org/abs/2612.29683v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
 - **[Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
 - **[Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation](https://arxiv.org/abs/2612.29410v1)**  
@@ -50,6 +58,8 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
 - **[Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness](https://arxiv.org/abs/2612.28946v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
+- **[Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](https://arxiv.org/abs/2612.29610v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17
 - **[Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](https://arxiv.org/abs/2612.29100v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-17

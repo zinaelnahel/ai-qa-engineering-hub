@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:59 UTC",
+ "updated": "2026-12-21 15:09 UTC",
  "items": [
   {
    "title": "Arize Phoenix arize-phoenix: v23.2.0",
@@ -9,6 +9,15 @@
    "category": "tools",
    "score": 3,
    "first_seen": "2026-12-19"
+  },
+  {
+   "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+   "url": "https://arxiv.org/abs/2612.30044v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Arize Phoenix arize-phoenix-evals: v5.1.2",
@@ -27,6 +36,24 @@
    "category": "tools",
    "score": 7,
    "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+   "url": "https://arxiv.org/abs/2612.29935v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+   "url": "https://arxiv.org/abs/2612.30999v1",
+   "date": "2026-12-18",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Arize Phoenix arize-phoenix-otel: v0.17.4",
@@ -63,6 +90,15 @@
    "category": "blogs",
    "score": 14,
    "first_seen": "2026-12-17"
+  },
+  {
+   "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.29683v1",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
@@ -126,6 +162,15 @@
    "category": "research",
    "score": 7,
    "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+   "url": "https://arxiv.org/abs/2612.29610v1",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Langfuse v4.101.0",
