@@ -2,11 +2,15 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-22 13:56 UTC · 79 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-23 13:42 UTC · 86 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (14)
 
+- **[Langfuse v4.104.0](https://github.com/langfuse/langfuse/releases/tag/v4.104.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-23
 - **[Langfuse v4.102.0](https://github.com/langfuse/langfuse/releases/tag/v4.102.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-22
+- **[Langfuse v4.103.0](https://github.com/langfuse/langfuse/releases/tag/v4.103.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-22
 - **[Arize Phoenix arize-phoenix: v23.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-19
@@ -14,10 +18,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-18
 - **[Arize Phoenix arize-phoenix: v23.1.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-18
-- **[Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
-- **[Langfuse v4.101.0](https://github.com/langfuse/langfuse/releases/tag/v4.101.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-17
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
@@ -35,11 +35,25 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
 
-## Research papers (54)
+## Research papers (62)
 
+- **[Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents](https://arxiv.org/abs/2612.36512v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-22
+- **[AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents](https://arxiv.org/abs/2612.36688v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-22
+- **[PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-22
+- **[LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models](https://arxiv.org/abs/2612.37295v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-22
+- **[Aligning Rule-Governed Agents and Their Evaluation](https://arxiv.org/abs/2612.36294v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-22
 - **[Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](https://arxiv.org/abs/2612.35119v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
 - **[REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents](https://arxiv.org/abs/2612.34437v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
+- **[FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
+- **[Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
 - **[Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction](https://arxiv.org/abs/2612.34602v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
@@ -50,6 +64,8 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
 - **[Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming](https://arxiv.org/abs/2612.35217v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
+- **[When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model](https://arxiv.org/abs/2612.35770v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-21
 - **[The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement](https://arxiv.org/abs/2612.33596v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-20
@@ -146,7 +162,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
 
-## Articles (9)
+## Articles (8)
 
 - **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**  
   <span class="aiqa-pill blogs">Article</span> Hamel Husain · 2026-12-17
@@ -164,8 +180,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-26
 - **[How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-23
-- **[Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals)**  
-  <span class="aiqa-pill blogs">Article</span> Eugene Yan · 2026-11-22
 
 ## Security (2)
 

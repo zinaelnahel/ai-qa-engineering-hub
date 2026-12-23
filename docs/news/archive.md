@@ -5,6 +5,8 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals)**  
+  <span class="aiqa-pill blogs">Article</span> Eugene Yan · 2026-11-22
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-11-18
 - **[promptfoo code-scan-action: 0.2.3](https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3)**  
@@ -202,5 +204,3 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
   <span class="aiqa-pill tools">Tool release</span> Ragas · 2025-12-23
 - **[AprielGuard: A Guardrail for Safety and Adversarial Robustness in Modern LLM Systems](https://huggingface.co/blog/ServiceNow-AI/aprielguard)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2025-12-23
-- **[Simon Willison Using Claude in Chrome to navigate out the Cloudflare dashboard](https://simonwillison.net/2025/Dec/22/claude-chrome-cloudflare/)**  
-  <span class="aiqa-pill security">Security</span> Simon Willison · 2025-12-22

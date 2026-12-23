@@ -1,16 +1,66 @@
 {
- "updated": "2026-12-22 13:56 UTC",
- "total": 189,
+ "updated": "2026-12-23 13:42 UTC",
+ "total": 198,
  "items": [
   {
-   "title": "Langfuse v4.102.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0",
-   "date": "2026-12-22",
+   "title": "Langfuse v4.104.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+   "date": "2026-12-23",
    "source": "Langfuse",
    "category": "tools",
-   "score": 10,
-   "first_seen": "2026-12-22",
+   "score": 13,
+   "first_seen": "2026-12-23",
    "category_label": "Tool release"
+  },
+  {
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "url": "https://arxiv.org/abs/2612.36512v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+   "url": "https://arxiv.org/abs/2612.36688v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+   "url": "https://arxiv.org/abs/2612.37651v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.37295v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "Aligning Rule-Governed Agents and Their Evaluation",
+   "url": "https://arxiv.org/abs/2612.36294v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
   },
   {
    "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
@@ -30,6 +80,26 @@
    "category": "research",
    "score": 13,
    "first_seen": "2026-12-22",
+   "category_label": "Research"
+  },
+  {
+   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.35728v1",
+   "date": "2026-12-21",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+   "url": "https://arxiv.org/abs/2612.35713v1",
+   "date": "2026-12-21",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-23",
    "category_label": "Research"
   },
   {
@@ -80,6 +150,16 @@
    "category": "research",
    "score": 4,
    "first_seen": "2026-12-22",
+   "category_label": "Research"
+  },
+  {
+   "title": "When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model",
+   "url": "https://arxiv.org/abs/2612.35770v1",
+   "date": "2026-12-21",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-23",
    "category_label": "Research"
   },
   {
@@ -160,86 +240,6 @@
    "category": "research",
    "score": 5,
    "first_seen": "2026-12-21",
-   "category_label": "Research"
-  },
-  {
-   "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
-   "url": "https://arxiv.org/abs/2612.31553v1",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
-   "url": "https://arxiv.org/abs/2612.30999v1",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-21",
-   "category_label": "Research"
-  },
-  {
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "date": "2026-12-17",
-   "source": "Hamel Husain",
-   "category": "blogs",
-   "score": 14,
-   "first_seen": "2026-12-17",
-   "category_label": "Article"
-  },
-  {
-   "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
-   "url": "https://arxiv.org/abs/2612.29683v1",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-21",
-   "category_label": "Research"
-  },
-  {
-   "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2612.28745v1",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-18",
-   "category_label": "Research"
-  },
-  {
-   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-   "url": "https://arxiv.org/abs/2612.29410v1",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-18",
-   "category_label": "Research"
-  },
-  {
-   "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-   "url": "https://arxiv.org/abs/2612.27884v1",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-18",
-   "category_label": "Research"
-  },
-  {
-   "title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.28020v1",
-   "date": "2026-12-17",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-18",
    "category_label": "Research"
   }
  ]
