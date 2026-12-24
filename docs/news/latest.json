@@ -1,15 +1,75 @@
 {
- "updated": "2026-12-23 13:42 UTC",
- "total": 198,
+ "updated": "2026-12-24 13:48 UTC",
+ "total": 204,
  "items": [
   {
-   "title": "Langfuse v4.104.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
-   "date": "2026-12-23",
+   "title": "Langfuse v4.105.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
+   "date": "2026-12-24",
    "source": "Langfuse",
    "category": "tools",
-   "score": 13,
-   "first_seen": "2026-12-23",
+   "score": 11,
+   "first_seen": "2026-12-24",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "url": "https://arxiv.org/abs/2612.38423v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+   "url": "https://arxiv.org/abs/2612.38955v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+   "url": "https://arxiv.org/abs/2612.38990v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+   "url": "https://arxiv.org/abs/2612.38824v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+   "url": "https://arxiv.org/abs/2612.38895v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.3.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
+   "date": "2026-12-23",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-24",
    "category_label": "Tool release"
   },
   {
@@ -30,6 +90,16 @@
    "category": "research",
    "score": 10,
    "first_seen": "2026-12-23",
+   "category_label": "Research"
+  },
+  {
+   "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+   "url": "https://arxiv.org/abs/2612.39317v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-24",
    "category_label": "Research"
   },
   {
@@ -170,76 +240,6 @@
    "category": "research",
    "score": 12,
    "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
-   "url": "https://arxiv.org/abs/2612.33513v1",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns",
-   "url": "https://arxiv.org/abs/2612.33010v1",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "category": "research",
-   "score": 5,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Prompt Injection That Survives Recovery in LLM Agents",
-   "url": "https://arxiv.org/abs/2612.31782v1",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Evaluation Power for Large Language Models: Demonstrations versus Comparisons",
-   "url": "https://arxiv.org/abs/2612.31804v1",
-   "date": "2026-12-19",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Arize Phoenix arize-phoenix: v23.2.0",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
-   "date": "2026-12-19",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 3,
-   "first_seen": "2026-12-19",
-   "category_label": "Tool release"
-  },
-  {
-   "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
-   "url": "https://arxiv.org/abs/2612.30044v1",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-21",
-   "category_label": "Research"
-  },
-  {
-   "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
-   "url": "https://arxiv.org/abs/2612.29935v1",
-   "date": "2026-12-18",
-   "source": "arXiv",
-   "category": "research",
-   "score": 5,
-   "first_seen": "2026-12-21",
    "category_label": "Research"
   }
  ]

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23 13:42 UTC",
+ "updated": "2026-12-24 13:48 UTC",
  "items": [
+  {
+   "title": "Langfuse v4.105.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
+   "date": "2026-12-24",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 11,
+   "first_seen": "2026-12-24"
+  },
   {
    "title": "Langfuse v4.104.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
@@ -9,6 +18,60 @@
    "category": "tools",
    "score": 13,
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "url": "https://arxiv.org/abs/2612.38423v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 11,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+   "url": "https://arxiv.org/abs/2612.38955v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+   "url": "https://arxiv.org/abs/2612.38990v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+   "url": "https://arxiv.org/abs/2612.38824v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+   "url": "https://arxiv.org/abs/2612.38895v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.3.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
+   "date": "2026-12-23",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 4,
+   "first_seen": "2026-12-24"
   },
   {
    "title": "Langfuse v4.102.0",
@@ -45,6 +108,15 @@
    "category": "tools",
    "score": 7,
    "first_seen": "2026-12-23"
+  },
+  {
+   "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+   "url": "https://arxiv.org/abs/2612.39317v1",
+   "date": "2026-12-22",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-24"
   },
   {
    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
@@ -1762,24 +1834,6 @@
    "date": "2026-01-12",
    "source": "Simon Willison",
    "category": "security",
-   "score": 4,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Ragas v0.4.2",
-   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.2",
-   "date": "2025-12-23",
-   "source": "Ragas",
-   "category": "tools",
-   "score": 6,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "AprielGuard: A Guardrail for Safety and Adversarial Robustness in Modern LLM Systems",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/aprielguard",
-   "date": "2025-12-23",
-   "source": "Hugging Face",
-   "category": "blogs",
    "score": 4,
    "first_seen": "2026-12-17"
   }

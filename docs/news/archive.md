@@ -5,6 +5,10 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[Inspect AI v0.3.292](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292)**  
+  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-11-23
+- **[How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals)**  
+  <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-23
 - **[Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals)**  
   <span class="aiqa-pill blogs">Article</span> Eugene Yan · 2026-11-22
 - **[promptfoo 0.126.0](https://github.com/promptfoo/promptfoo/releases/tag/0.126.0)**  
@@ -197,10 +201,3 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
   <span class="aiqa-pill security">Security</span> Simon Willison · 2026-01-12
 - **[Simon Willison Superhuman AI Exfiltrates Emails](https://simonwillison.net/2026/Jan/12/superhuman-ai-exfiltrates-emails/)**  
   <span class="aiqa-pill security">Security</span> Simon Willison · 2026-01-12
-
-## December 2025
-
-- **[Ragas v0.4.2](https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.2)**  
-  <span class="aiqa-pill tools">Tool release</span> Ragas · 2025-12-23
-- **[AprielGuard: A Guardrail for Safety and Adversarial Robustness in Modern LLM Systems](https://huggingface.co/blog/ServiceNow-AI/aprielguard)**  
-  <span class="aiqa-pill blogs">Article</span> Hugging Face · 2025-12-23
