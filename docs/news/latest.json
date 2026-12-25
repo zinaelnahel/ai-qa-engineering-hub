@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-24 13:48 UTC",
- "total": 204,
+ "updated": "2026-12-25 13:41 UTC",
+ "total": 214,
  "items": [
+  {
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "url": "https://arxiv.org/abs/2612.40277v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 13,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.40396v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
   {
    "title": "Langfuse v4.105.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
@@ -11,6 +31,76 @@
    "score": 11,
    "first_seen": "2026-12-24",
    "category_label": "Tool release"
+  },
+  {
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "url": "https://arxiv.org/abs/2612.40648v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+   "url": "https://arxiv.org/abs/2612.41344v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+   "url": "https://arxiv.org/abs/2612.40958v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "https://arxiv.org/abs/2612.41429v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+   "url": "https://arxiv.org/abs/2612.40621v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+   "url": "https://arxiv.org/abs/2612.41074v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
+  },
+  {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-25",
+   "category_label": "Research"
   },
   {
    "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
@@ -30,6 +120,16 @@
    "category": "research",
    "score": 10,
    "first_seen": "2026-12-24",
+   "category_label": "Research"
+  },
+  {
+   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.39937v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25",
    "category_label": "Research"
   },
   {
@@ -139,106 +239,6 @@
    "source": "arXiv",
    "category": "research",
    "score": 13,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
-   "url": "https://arxiv.org/abs/2612.34437v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 13,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.35728v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 11,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-   "url": "https://arxiv.org/abs/2612.35713v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction",
-   "url": "https://arxiv.org/abs/2612.34602v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "HOP-CAT: Higher-Order Profile-Constrained Adaptive Testing for Efficient Multidomain LLM Evaluation",
-   "url": "https://arxiv.org/abs/2612.33769v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
-   "url": "https://arxiv.org/abs/2612.34542v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models",
-   "url": "https://arxiv.org/abs/2612.34443v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
-   "url": "https://arxiv.org/abs/2612.35217v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 4,
-   "first_seen": "2026-12-22",
-   "category_label": "Research"
-  },
-  {
-   "title": "When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model",
-   "url": "https://arxiv.org/abs/2612.35770v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement",
-   "url": "https://arxiv.org/abs/2612.33596v1",
-   "date": "2026-12-20",
-   "source": "arXiv",
-   "category": "research",
-   "score": 12,
    "first_seen": "2026-12-22",
    "category_label": "Research"
   }

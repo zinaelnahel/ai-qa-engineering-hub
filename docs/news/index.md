@@ -2,9 +2,9 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-24 13:48 UTC · 91 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-25 13:41 UTC · 100 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (14)
+## Tool releases (13)
 
 - **[Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-24
@@ -32,14 +32,32 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 - **[DeepEval python-v4.3.6](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
-- **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
-  <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
 
-## Research papers (68)
+## Research papers (78)
 
+- **[Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth](https://arxiv.org/abs/2612.40648v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training](https://arxiv.org/abs/2612.40958v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization](https://arxiv.org/abs/2612.40621v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
 - **[IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines](https://arxiv.org/abs/2612.38423v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-23
 - **[DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation](https://arxiv.org/abs/2612.38955v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-23
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-23
 - **[HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-23

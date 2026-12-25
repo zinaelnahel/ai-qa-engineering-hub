@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24 13:48 UTC",
+ "updated": "2026-12-25 13:41 UTC",
  "items": [
+  {
+   "title": "Improving Attacks on Agents with Adversarial Decision Support",
+   "url": "https://arxiv.org/abs/2612.40277v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 13,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.40396v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-25"
+  },
   {
    "title": "Langfuse v4.105.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
@@ -9,6 +27,69 @@
    "category": "tools",
    "score": 11,
    "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "url": "https://arxiv.org/abs/2612.40648v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+   "url": "https://arxiv.org/abs/2612.41344v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+   "url": "https://arxiv.org/abs/2612.40958v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "https://arxiv.org/abs/2612.41429v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+   "url": "https://arxiv.org/abs/2612.40621v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+   "url": "https://arxiv.org/abs/2612.41074v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-25"
   },
   {
    "title": "Langfuse v4.104.0",
@@ -36,6 +117,15 @@
    "category": "research",
    "score": 10,
    "first_seen": "2026-12-24"
+  },
+  {
+   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.39937v1",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-25"
   },
   {
    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
