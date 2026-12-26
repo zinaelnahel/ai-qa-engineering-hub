@@ -5,6 +5,8 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[DeepEval python-v4.3.6](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6)**  
+  <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-24
 - **[Inspect AI v0.3.292](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292)**  

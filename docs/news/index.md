@@ -2,9 +2,9 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-25 13:41 UTC · 100 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-25 13:41 UTC · 99 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (13)
+## Tool releases (12)
 
 - **[Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-24
@@ -30,8 +30,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
 - **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
-- **[DeepEval python-v4.3.6](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6)**  
-  <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
 
 ## Research papers (78)
 
