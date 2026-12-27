@@ -2,18 +2,18 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-25 13:41 UTC · 99 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-27 13:10 UTC · 98 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (12)
 
+- **[Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
+- **[Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
 - **[Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-24
-- **[Langfuse v4.104.0](https://github.com/langfuse/langfuse/releases/tag/v4.104.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-23
 - **[Arize Phoenix arize-phoenix: v23.3.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-23
-- **[Langfuse v4.102.0](https://github.com/langfuse/langfuse/releases/tag/v4.102.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-22
 - **[Arize Phoenix arize-phoenix: v23.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-19
 - **[Arize Phoenix arize-phoenix-evals: v5.1.2](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.2)**  
@@ -190,7 +190,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
 
-## Articles (7)
+## Articles (6)
 
 - **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**  
   <span class="aiqa-pill blogs">Article</span> Hamel Husain · 2026-12-17
@@ -204,8 +204,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-12-09
 - **[Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-28
-- **[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)**  
-  <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-26
 
 ## Security (2)
 

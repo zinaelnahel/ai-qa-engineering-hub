@@ -5,6 +5,8 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)**  
+  <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-26
 - **[DeepEval python-v4.3.6](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-11-25
 - **[DeepEval python-v4.3.5](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5)**  

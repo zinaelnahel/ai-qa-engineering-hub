@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25 13:41 UTC",
+ "updated": "2026-12-27 13:10 UTC",
  "items": [
+  {
+   "title": "Langfuse v4.106.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+   "date": "2026-12-27",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Langfuse v3.227.3",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v3.227.3",
+   "date": "2026-12-27",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-27"
+  },
   {
    "title": "Improving Attacks on Agents with Adversarial Decision Support",
    "url": "https://arxiv.org/abs/2612.40277v1",

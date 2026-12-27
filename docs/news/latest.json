@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25 13:41 UTC",
- "total": 214,
+ "updated": "2026-12-27 13:10 UTC",
+ "total": 216,
  "items": [
+  {
+   "title": "Langfuse v4.106.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
+   "date": "2026-12-27",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-27",
+   "category_label": "Tool release"
+  },
   {
    "title": "Improving Attacks on Agents with Adversarial Decision Support",
    "url": "https://arxiv.org/abs/2612.40277v1",
@@ -21,16 +31,6 @@
    "score": 12,
    "first_seen": "2026-12-25",
    "category_label": "Research"
-  },
-  {
-   "title": "Langfuse v4.105.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.105.0",
-   "date": "2026-12-24",
-   "source": "Langfuse",
-   "category": "tools",
-   "score": 11,
-   "first_seen": "2026-12-24",
-   "category_label": "Tool release"
   },
   {
    "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
