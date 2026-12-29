@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-27 13:10 UTC",
- "total": 216,
+ "updated": "2026-12-29 14:57 UTC",
+ "total": 232,
  "items": [
+  {
+   "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+   "url": "https://arxiv.org/abs/2612.44367v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+   "url": "https://arxiv.org/abs/2612.45258v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+   "url": "https://arxiv.org/abs/2612.44514v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+   "url": "https://arxiv.org/abs/2612.44501v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+   "url": "https://arxiv.org/abs/2612.44868v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+   "url": "https://arxiv.org/abs/2612.44660v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.4.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
+   "date": "2026-12-28",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-29",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+   "url": "https://arxiv.org/abs/2612.43355v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
   {
    "title": "Langfuse v4.106.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
@@ -11,6 +91,66 @@
    "score": 10,
    "first_seen": "2026-12-27",
    "category_label": "Tool release"
+  },
+  {
+   "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+   "url": "https://arxiv.org/abs/2612.43316v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+   "url": "https://arxiv.org/abs/2612.43636v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+   "url": "https://arxiv.org/abs/2612.43785v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation",
+   "url": "https://arxiv.org/abs/2612.43646v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+   "url": "https://arxiv.org/abs/2612.42974v1",
+   "date": "2026-12-26",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
+   "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.41719v1",
+   "date": "2026-12-25",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
   },
   {
    "title": "Improving Attacks on Agents with Adversarial Decision Support",
@@ -53,6 +193,16 @@
    "category_label": "Research"
   },
   {
+   "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
+   "url": "https://arxiv.org/abs/2612.41462v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29",
+   "category_label": "Research"
+  },
+  {
    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
    "url": "https://arxiv.org/abs/2612.40958v1",
    "date": "2026-12-24",
@@ -90,156 +240,6 @@
    "category": "research",
    "score": 5,
    "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "url": "https://arxiv.org/abs/2612.41397v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 4,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
-   "url": "https://arxiv.org/abs/2612.38423v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 11,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
-   "url": "https://arxiv.org/abs/2612.38955v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-   "url": "https://arxiv.org/abs/2612.39937v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
-   "url": "https://arxiv.org/abs/2612.38990v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
-   "url": "https://arxiv.org/abs/2612.38824v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
-   "url": "https://arxiv.org/abs/2612.38895v1",
-   "date": "2026-12-23",
-   "source": "arXiv",
-   "category": "research",
-   "score": 5,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "Arize Phoenix arize-phoenix: v23.3.0",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
-   "date": "2026-12-23",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 4,
-   "first_seen": "2026-12-24",
-   "category_label": "Tool release"
-  },
-  {
-   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
-   "url": "https://arxiv.org/abs/2612.36512v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
-   "url": "https://arxiv.org/abs/2612.36688v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
-   "url": "https://arxiv.org/abs/2612.39317v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 7,
-   "first_seen": "2026-12-24",
-   "category_label": "Research"
-  },
-  {
-   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
-   "url": "https://arxiv.org/abs/2612.37651v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.37295v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 4,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "Aligning Rule-Governed Agents and Their Evaluation",
-   "url": "https://arxiv.org/abs/2612.36294v1",
-   "date": "2026-12-22",
-   "source": "arXiv",
-   "category": "research",
-   "score": 4,
-   "first_seen": "2026-12-23",
-   "category_label": "Research"
-  },
-  {
-   "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
-   "url": "https://arxiv.org/abs/2612.35119v1",
-   "date": "2026-12-21",
-   "source": "arXiv",
-   "category": "research",
-   "score": 13,
-   "first_seen": "2026-12-22",
    "category_label": "Research"
   }
  ]

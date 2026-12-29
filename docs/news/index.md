@@ -2,10 +2,14 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-27 13:10 UTC · 98 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-29 14:57 UTC · 111 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (12)
 
+- **[Arize Phoenix arize-phoenix: v23.4.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-28
+- **[Arize Phoenix arize-phoenix-otel: v0.17.5](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-28
 - **[Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
 - **[Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3)**  
@@ -14,10 +18,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-24
 - **[Arize Phoenix arize-phoenix: v23.3.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-23
-- **[Arize Phoenix arize-phoenix: v23.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-19
-- **[Arize Phoenix arize-phoenix-evals: v5.1.2](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.2)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-18
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
@@ -31,8 +31,34 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 
-## Research papers (78)
+## Research papers (92)
 
+- **[Agentic AI in System-on-Chip Design and Verification: A Survey](https://arxiv.org/abs/2612.44367v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](https://arxiv.org/abs/2612.45258v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies](https://arxiv.org/abs/2612.44514v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection](https://arxiv.org/abs/2612.44501v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[Polyphony: Recursive Self-Improvement for Agent Red-Teaming](https://arxiv.org/abs/2612.44660v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs](https://arxiv.org/abs/2612.43355v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-27
+- **[Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-27
+- **[CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees](https://arxiv.org/abs/2612.43636v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-27
+- **[Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation](https://arxiv.org/abs/2612.43785v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-27
+- **[Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation](https://arxiv.org/abs/2612.43646v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-27
+- **[MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs](https://arxiv.org/abs/2612.42974v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-26
+- **[Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection](https://arxiv.org/abs/2612.41719v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-25
 - **[Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
 - **[Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection](https://arxiv.org/abs/2612.40396v1)**  
@@ -40,6 +66,8 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth](https://arxiv.org/abs/2612.40648v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
 - **[DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
+- **[Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses](https://arxiv.org/abs/2612.41462v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
 - **[CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training](https://arxiv.org/abs/2612.40958v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-24
@@ -190,7 +218,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-11
 
-## Articles (6)
+## Articles (5)
 
 - **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**  
   <span class="aiqa-pill blogs">Article</span> Hamel Husain · 2026-12-17
@@ -202,8 +230,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-12-10
 - **[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-12-09
-- **[Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)**  
-  <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-28
 
 ## Security (2)
 

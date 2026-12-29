@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-27 13:10 UTC",
+ "updated": "2026-12-29 14:57 UTC",
  "items": [
+  {
+   "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+   "url": "https://arxiv.org/abs/2612.44367v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+   "url": "https://arxiv.org/abs/2612.45258v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+   "url": "https://arxiv.org/abs/2612.44514v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+   "url": "https://arxiv.org/abs/2612.44501v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+   "url": "https://arxiv.org/abs/2612.44868v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+   "url": "https://arxiv.org/abs/2612.44660v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.4.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
+   "date": "2026-12-28",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-otel: v0.17.5",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5",
+   "date": "2026-12-28",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 0,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+   "url": "https://arxiv.org/abs/2612.43355v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-29"
+  },
   {
    "title": "Langfuse v4.106.0",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
@@ -11,6 +92,42 @@
    "first_seen": "2026-12-27"
   },
   {
+   "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+   "url": "https://arxiv.org/abs/2612.43316v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+   "url": "https://arxiv.org/abs/2612.43636v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+   "url": "https://arxiv.org/abs/2612.43785v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation",
+   "url": "https://arxiv.org/abs/2612.43646v1",
+   "date": "2026-12-27",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-29"
+  },
+  {
    "title": "Langfuse v3.227.3",
    "url": "https://github.com/langfuse/langfuse/releases/tag/v3.227.3",
    "date": "2026-12-27",
@@ -18,6 +135,24 @@
    "category": "tools",
    "score": 0,
    "first_seen": "2026-12-27"
+  },
+  {
+   "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+   "url": "https://arxiv.org/abs/2612.42974v1",
+   "date": "2026-12-26",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.41719v1",
+   "date": "2026-12-25",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-29"
   },
   {
    "title": "Improving Attacks on Agents with Adversarial Decision Support",
@@ -63,6 +198,15 @@
    "category": "research",
    "score": 10,
    "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
+   "url": "https://arxiv.org/abs/2612.41462v1",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-29"
   },
   {
    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
