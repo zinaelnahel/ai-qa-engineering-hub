@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-29 14:57 UTC",
- "total": 232,
+ "updated": "2026-12-30 14:15 UTC",
+ "total": 242,
  "items": [
+  {
+   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+   "url": "https://arxiv.org/abs/2612.46545v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
+  {
+   "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+   "url": "https://arxiv.org/abs/2612.46110v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
+  {
+   "title": "Langfuse v4.107.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0",
+   "date": "2026-12-29",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 9,
+   "first_seen": "2026-12-30",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "Inspect AI v0.3.299",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299",
+   "date": "2026-12-29",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-30",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.2.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
+   "date": "2026-12-29",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-30",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+   "url": "https://arxiv.org/abs/2612.46254v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
+  {
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
+  {
+   "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.46006v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
   {
    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
    "url": "https://arxiv.org/abs/2612.44367v1",
@@ -53,6 +133,16 @@
    "category_label": "Research"
   },
   {
+   "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+   "url": "https://arxiv.org/abs/2612.45628v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-30",
+   "category_label": "Research"
+  },
+  {
    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
    "url": "https://arxiv.org/abs/2612.44660v1",
    "date": "2026-12-28",
@@ -63,16 +153,6 @@
    "category_label": "Research"
   },
   {
-   "title": "Arize Phoenix arize-phoenix: v23.4.0",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
-   "date": "2026-12-28",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 0,
-   "first_seen": "2026-12-29",
-   "category_label": "Tool release"
-  },
-  {
    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
    "url": "https://arxiv.org/abs/2612.43355v1",
    "date": "2026-12-27",
@@ -81,16 +161,6 @@
    "score": 12,
    "first_seen": "2026-12-29",
    "category_label": "Research"
-  },
-  {
-   "title": "Langfuse v4.106.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0",
-   "date": "2026-12-27",
-   "source": "Langfuse",
-   "category": "tools",
-   "score": 10,
-   "first_seen": "2026-12-27",
-   "category_label": "Tool release"
   },
   {
    "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
@@ -169,76 +239,6 @@
    "source": "arXiv",
    "category": "research",
    "score": 12,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
-   "url": "https://arxiv.org/abs/2612.40648v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-   "url": "https://arxiv.org/abs/2612.41344v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
-   "url": "https://arxiv.org/abs/2612.41462v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 8,
-   "first_seen": "2026-12-29",
-   "category_label": "Research"
-  },
-  {
-   "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
-   "url": "https://arxiv.org/abs/2612.40958v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-   "url": "https://arxiv.org/abs/2612.41429v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 6,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
-   "url": "https://arxiv.org/abs/2612.40621v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 5,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
-   "url": "https://arxiv.org/abs/2612.41074v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 5,
    "first_seen": "2026-12-25",
    "category_label": "Research"
   }

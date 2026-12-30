@@ -2,37 +2,47 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-29 14:57 UTC · 111 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-30 14:15 UTC · 116 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (12)
 
+- **[Langfuse v4.107.0](https://github.com/langfuse/langfuse/releases/tag/v4.107.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-29
+- **[Inspect AI v0.3.299](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299)**  
+  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-29
+- **[Arize Phoenix arize-phoenix-evals: v5.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-29
+- **[Arize Phoenix arize-phoenix: v23.5.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-29
 - **[Arize Phoenix arize-phoenix: v23.4.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-28
-- **[Arize Phoenix arize-phoenix-otel: v0.17.5](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-28
 - **[Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
 - **[Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
-- **[Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-24
-- **[Arize Phoenix arize-phoenix: v23.3.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-23
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-13
 - **[Inspect AI v0.3.297](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-09
-- **[Inspect AI v0.3.296](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296)**  
-  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-08
 - **[promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
 - **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 
-## Research papers (92)
+## Research papers (98)
 
+- **[ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes](https://arxiv.org/abs/2612.46545v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
+- **[OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading](https://arxiv.org/abs/2612.46110v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
+- **[When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks](https://arxiv.org/abs/2612.46254v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
+- **[Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents](https://arxiv.org/abs/2612.46389v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
+- **[CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection](https://arxiv.org/abs/2612.46006v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
 - **[Agentic AI in System-on-Chip Design and Verification: A Survey](https://arxiv.org/abs/2612.44367v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
 - **[EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](https://arxiv.org/abs/2612.45258v1)**  
@@ -42,6 +52,8 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection](https://arxiv.org/abs/2612.44501v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
 - **[Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
+- **[Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges](https://arxiv.org/abs/2612.45628v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
 - **[Polyphony: Recursive Self-Improvement for Agent Red-Teaming](https://arxiv.org/abs/2612.44660v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-28
@@ -231,9 +243,7 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-12-09
 
-## Security (2)
+## Security (1)
 
 - **[garak v0.18.0](https://github.com/NVIDIA/garak/releases/tag/v0.18.0)**  
   <span class="aiqa-pill security">Security</span> garak · 2026-12-04
-- **[Simon Willison Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)**  
-  <span class="aiqa-pill security">Security</span> Simon Willison · 2026-11-29

@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-29 14:57 UTC",
+ "updated": "2026-12-30 14:15 UTC",
  "items": [
+  {
+   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+   "url": "https://arxiv.org/abs/2612.46545v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+   "url": "https://arxiv.org/abs/2612.46110v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 10,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Langfuse v4.107.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0",
+   "date": "2026-12-29",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 9,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Inspect AI v0.3.299",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299",
+   "date": "2026-12-29",
+   "source": "Inspect AI",
+   "category": "tools",
+   "score": 8,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix-evals: v5.2.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
+   "date": "2026-12-29",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 6,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+   "url": "https://arxiv.org/abs/2612.46254v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.46006v1",
+   "date": "2026-12-29",
+   "source": "arXiv",
+   "category": "research",
+   "score": 4,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Arize Phoenix arize-phoenix: v23.5.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0",
+   "date": "2026-12-29",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 3,
+   "first_seen": "2026-12-30"
+  },
   {
    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
    "url": "https://arxiv.org/abs/2612.44367v1",
@@ -45,6 +126,15 @@
    "category": "research",
    "score": 7,
    "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
+   "url": "https://arxiv.org/abs/2612.45628v1",
+   "date": "2026-12-28",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",

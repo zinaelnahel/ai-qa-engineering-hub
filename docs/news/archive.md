@@ -5,6 +5,8 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## November 2026
 
+- **[Simon Willison Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)**  
+  <span class="aiqa-pill security">Security</span> Simon Willison · 2026-11-29
 - **[Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)**  
   <span class="aiqa-pill blogs">Article</span> Hugging Face · 2026-11-28
 - **[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)**  
