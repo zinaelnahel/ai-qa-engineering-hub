@@ -2,20 +2,20 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-30 14:15 UTC · 116 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2026-12-31 14:27 UTC · 121 items in the last 30 days · [older news](archive.md)*
 
 ## Tool releases (12)
 
+- **[Arize Phoenix @arizeai/phoenix-evals@2.10.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-30
+- **[Arize Phoenix @arizeai/phoenix-client@8.3.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.3.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-30
+- **[Arize Phoenix @arizeai/phoenix-otel@3.1.3](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-otel%403.1.3)**  
+  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-30
 - **[Langfuse v4.107.0](https://github.com/langfuse/langfuse/releases/tag/v4.107.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-29
 - **[Inspect AI v0.3.299](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-29
-- **[Arize Phoenix arize-phoenix-evals: v5.2.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-29
-- **[Arize Phoenix arize-phoenix: v23.5.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-29
-- **[Arize Phoenix arize-phoenix: v23.4.0](https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0)**  
-  <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-28
 - **[Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
 - **[Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3)**  
@@ -31,8 +31,18 @@ New research, tool releases and articles about evaluating, testing and securing 
 - **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
   <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 
-## Research papers (98)
+## Research papers (103)
 
+- **[Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads](https://arxiv.org/abs/2612.47859v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
+- **[Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
+- **[Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems](https://arxiv.org/abs/2612.47646v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
+- **[Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget](https://arxiv.org/abs/2612.49041v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
+- **[SAGA: Self-Improving Agents with Guarantees under Adversarial Validation](https://arxiv.org/abs/2612.47508v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
 - **[ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes](https://arxiv.org/abs/2612.46545v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-29
 - **[OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading](https://arxiv.org/abs/2612.46110v1)**  

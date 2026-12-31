@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-30 14:15 UTC",
- "total": 242,
+ "updated": "2026-12-31 14:27 UTC",
+ "total": 251,
  "items": [
+  {
+   "title": "Arize Phoenix @arizeai/phoenix-evals@2.10.0",
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0",
+   "date": "2026-12-30",
+   "source": "Arize Phoenix",
+   "category": "tools",
+   "score": 10,
+   "first_seen": "2026-12-31",
+   "category_label": "Tool release"
+  },
+  {
+   "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+   "url": "https://arxiv.org/abs/2612.47859v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 9,
+   "first_seen": "2026-12-31",
+   "category_label": "Research"
+  },
+  {
+   "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+   "url": "https://arxiv.org/abs/2612.47747v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2026-12-31",
+   "category_label": "Research"
+  },
+  {
+   "title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
+   "url": "https://arxiv.org/abs/2612.47646v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 7,
+   "first_seen": "2026-12-31",
+   "category_label": "Research"
+  },
+  {
+   "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+   "url": "https://arxiv.org/abs/2612.49041v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2026-12-31",
+   "category_label": "Research"
+  },
+  {
+   "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+   "url": "https://arxiv.org/abs/2612.47508v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 3,
+   "first_seen": "2026-12-31",
+   "category_label": "Research"
+  },
   {
    "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
    "url": "https://arxiv.org/abs/2612.46545v1",
@@ -39,16 +99,6 @@
    "source": "Inspect AI",
    "category": "tools",
    "score": 8,
-   "first_seen": "2026-12-30",
-   "category_label": "Tool release"
-  },
-  {
-   "title": "Arize Phoenix arize-phoenix-evals: v5.2.0",
-   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
-   "date": "2026-12-29",
-   "source": "Arize Phoenix",
-   "category": "tools",
-   "score": 6,
    "first_seen": "2026-12-30",
    "category_label": "Tool release"
   },
@@ -190,56 +240,6 @@
    "category": "research",
    "score": 5,
    "first_seen": "2026-12-29",
-   "category_label": "Research"
-  },
-  {
-   "title": "Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation",
-   "url": "https://arxiv.org/abs/2612.43646v1",
-   "date": "2026-12-27",
-   "source": "arXiv",
-   "category": "research",
-   "score": 3,
-   "first_seen": "2026-12-29",
-   "category_label": "Research"
-  },
-  {
-   "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
-   "url": "https://arxiv.org/abs/2612.42974v1",
-   "date": "2026-12-26",
-   "source": "arXiv",
-   "category": "research",
-   "score": 9,
-   "first_seen": "2026-12-29",
-   "category_label": "Research"
-  },
-  {
-   "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
-   "url": "https://arxiv.org/abs/2612.41719v1",
-   "date": "2026-12-25",
-   "source": "arXiv",
-   "category": "research",
-   "score": 10,
-   "first_seen": "2026-12-29",
-   "category_label": "Research"
-  },
-  {
-   "title": "Improving Attacks on Agents with Adversarial Decision Support",
-   "url": "https://arxiv.org/abs/2612.40277v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 13,
-   "first_seen": "2026-12-25",
-   "category_label": "Research"
-  },
-  {
-   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
-   "url": "https://arxiv.org/abs/2612.40396v1",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "category": "research",
-   "score": 12,
-   "first_seen": "2026-12-25",
    "category_label": "Research"
   }
  ]
