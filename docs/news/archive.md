@@ -3,6 +3,17 @@
 Items older than 30 days (kept for up to a year). Back to [latest news](index.md).
 
 
+## December 2026
+
+- **[Langfuse v4.91.0](https://github.com/langfuse/langfuse/releases/tag/v4.91.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-01
+- **[Inspect AI v0.3.293](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293)**  
+  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-01
+- **[Inspect AI v0.3.294](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294)**  
+  <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-01
+- **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
+  <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
+
 ## November 2026
 
 - **[Simon Willison Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)**  

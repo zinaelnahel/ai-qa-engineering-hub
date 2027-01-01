@@ -2,10 +2,12 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2026-12-31 14:27 UTC · 121 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2027-01-01 14:54 UTC · 124 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (12)
+## Tool releases (11)
 
+- **[Langfuse v4.108.0](https://github.com/langfuse/langfuse/releases/tag/v4.108.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-31
 - **[Arize Phoenix @arizeai/phoenix-evals@2.10.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0)**  
   <span class="aiqa-pill tools">Tool release</span> Arize Phoenix · 2026-12-30
 - **[Arize Phoenix @arizeai/phoenix-client@8.3.0](https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.3.0)**  
@@ -18,8 +20,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-29
 - **[Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
-- **[Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3)**  
-  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-27
 - **[Inspect AI v0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-16
 - **[promptfoo 0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)**  
@@ -28,11 +28,17 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-09
 - **[promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)**  
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
-- **[DeepEval python-v4.3.7](https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7)**  
-  <span class="aiqa-pill tools">Tool release</span> DeepEval · 2026-12-01
 
-## Research papers (103)
+## Research papers (107)
 
+- **[What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure](https://arxiv.org/abs/2612.50644v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-31
+- **[Cross-solver multibody modelling and verification with language-model agents](https://arxiv.org/abs/2612.51172v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-31
+- **[E-CONAN Framework for Evaluating Textual Generative Models](https://arxiv.org/abs/2612.50213v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-31
+- **[Failed Jailbreaks Can Still Break Your LLM](https://arxiv.org/abs/2612.49454v1)**  
+  <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
 - **[Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads](https://arxiv.org/abs/2612.47859v1)**  
   <span class="aiqa-pill research">Research</span> arXiv · 2026-12-30
 - **[Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747v1)**  

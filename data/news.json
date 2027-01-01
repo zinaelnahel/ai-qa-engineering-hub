@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-31 14:27 UTC",
+ "updated": "2027-01-01 14:54 UTC",
  "items": [
+  {
+   "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+   "url": "https://arxiv.org/abs/2612.50644v1",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "category": "research",
+   "score": 8,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Cross-solver multibody modelling and verification with language-model agents",
+   "url": "https://arxiv.org/abs/2612.51172v1",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "category": "research",
+   "score": 6,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+   "url": "https://arxiv.org/abs/2612.50213v1",
+   "date": "2026-12-31",
+   "source": "arXiv",
+   "category": "research",
+   "score": 5,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Langfuse v4.108.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+   "date": "2026-12-31",
+   "source": "Langfuse",
+   "category": "tools",
+   "score": 2,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Failed Jailbreaks Can Still Break Your LLM",
+   "url": "https://arxiv.org/abs/2612.49454v1",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "category": "research",
+   "score": 12,
+   "first_seen": "2027-01-01"
+  },
   {
    "title": "Arize Phoenix @arizeai/phoenix-evals@2.10.0",
    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0",
