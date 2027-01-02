@@ -5,6 +5,10 @@ Items older than 30 days (kept for up to a year). Back to [latest news](index.md
 
 ## December 2026
 
+- **[Langfuse v4.92.0](https://github.com/langfuse/langfuse/releases/tag/v4.92.0)**  
+  <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-02
+- **[promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)**  
+  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
 - **[Langfuse v4.91.0](https://github.com/langfuse/langfuse/releases/tag/v4.91.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-01
 - **[Inspect AI v0.3.293](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293)**  

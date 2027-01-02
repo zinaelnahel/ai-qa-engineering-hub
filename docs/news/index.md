@@ -2,9 +2,9 @@
 
 New research, tool releases and articles about evaluating, testing and securing AI systems. Collected automatically every day from [trusted sources](../about.md); links only, so you read the original.
 
-*Last updated: 2027-01-01 14:54 UTC · 124 items in the last 30 days · [older news](archive.md)*
+*Last updated: 2027-01-01 14:54 UTC · 123 items in the last 30 days · [older news](archive.md)*
 
-## Tool releases (11)
+## Tool releases (10)
 
 - **[Langfuse v4.108.0](https://github.com/langfuse/langfuse/releases/tag/v4.108.0)**  
   <span class="aiqa-pill tools">Tool release</span> Langfuse · 2026-12-31
@@ -26,8 +26,6 @@ New research, tool releases and articles about evaluating, testing and securing 
   <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-13
 - **[Inspect AI v0.3.297](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297)**  
   <span class="aiqa-pill tools">Tool release</span> Inspect AI · 2026-12-09
-- **[promptfoo 0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)**  
-  <span class="aiqa-pill tools">Tool release</span> promptfoo · 2026-12-02
 
 ## Research papers (107)
 
